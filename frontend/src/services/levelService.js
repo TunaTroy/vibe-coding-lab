@@ -24,13 +24,13 @@ export async function fetchLevelsByTense(tenseId) {
   return apiFetch(`/api/tenses/${tenseId}/levels`);
 }
 
-/** Câu hỏi của level — payload.options, KHÔNG kèm đáp án đúng. */
+/** Legacy development teaching endpoint; the play page uses attempts. */
 export async function fetchLevelQuestions(levelId) {
   return apiFetch(`/api/levels/${levelId}/questions`);
 }
 
 /**
- * Nộp bài — backend chấm điểm trong transaction, FE KHÔNG tự tính.
+ * Legacy development teaching submission.
  * @param {string} levelId
  * @param {{ questionId: string, answer: string|number }[]} answers
  * @returns {Promise<import('../types/index').SubmitLevelResult>}
@@ -42,3 +42,20 @@ export async function submitLevel(levelId, answers) {
     body: { levelId, answers },
   });
 }
+
+export const startLevelAttempt = (levelId) =>
+  apiFetch(`/api/levels/${encodeURIComponent(levelId)}/attempts`, { method: "POST" });
+
+export const fetchLevelAttempt = (attemptId) =>
+  apiFetch(`/api/levels/attempts/${encodeURIComponent(attemptId)}`);
+
+export const fetchCompletedLevelAttempts = (tenseId) =>
+  apiFetch(`/api/levels/attempts/completed/${encodeURIComponent(tenseId)}`);
+
+export const saveLevelAnswer = (attemptId, questionId, answer) =>
+  apiFetch(`/api/levels/attempts/${encodeURIComponent(attemptId)}/answers`, {
+    method: "PUT", body: { questionId, answer },
+  });
+
+export const submitLevelAttempt = (attemptId) =>
+  apiFetch(`/api/levels/attempts/${encodeURIComponent(attemptId)}/submit`, { method: "POST" });

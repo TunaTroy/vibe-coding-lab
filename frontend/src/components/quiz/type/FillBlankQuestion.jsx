@@ -2,8 +2,8 @@ import { useRef, useState } from "react";
 
 /* ============================================================
    FILL_BLANK — payload: { sentence: string, hint?: string }
-   answer gửi lên: string — BẮT BUỘC .trim().toLowerCase() trước
-   khi gửi (correctAnswer trong DB luôn lưu dạng thường).
+   answer gửi lên: string. Máy chủ quyết định đáp án đúng từ
+   bản chụp câu hỏi; chuẩn hóa ở giao diện chỉ hỗ trợ nhập liệu.
    Commit khi blur hoặc nhấn Enter; rỗng (sau trim) thì KHÔNG
    commit — user vẫn gõ tiếp được hoặc bỏ qua (tự tính sai như
    MC chưa chọn).
@@ -64,7 +64,7 @@ export default function FillBlankQuestion({ question, selected, locked, onSelect
           onKeyDown={(e) => {
             if (e.key === "Enter" && !draftMode) inputRef.current?.blur();
           }}
-          placeholder="Gõ từ cần điền..."
+          placeholder="Gõ từ hoặc cụm từ cần điền..."
           autoComplete="off"
           className="w-full rounded-xl border-2 border-gold/25 bg-pitch/50 px-4 py-3 text-cream font-semibold
             placeholder:text-cream/30 outline-none transition-all duration-200

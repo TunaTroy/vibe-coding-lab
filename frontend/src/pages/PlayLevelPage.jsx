@@ -1,23 +1,21 @@
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 
 import PageShell from "../components/layout/PageShell";
 import QuestionRenderer from "../components/quiz/QuestionRenderer";
+import { countReviewedCorrect } from "../components/quiz/answerReview";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 import ResultModal from "../components/ui/ResultModal";
 import { useAuth } from "../hooks/useAuth";
 import { getErrorMessage } from "../services/api";
-import { fetchLevelQuestions, submitLevel } from "../services/levelService";
+import { fetchLevelAttempt, saveLevelAnswer, startLevelAttempt, submitLevelAttempt } from "../services/levelService";
 
 /* ============================================================
    PlayLevelPage — flow backend THẬT:
-   1. GET  /api/levels/:id/questions  → { level, questions }
-   2. Chọn đáp án từng câu (FE chỉ GIỮ lựa chọn, không chấm điểm —
-      correctAnswer không bao giờ xuống FE trước khi submit)
-   3. POST /api/levels/:id/submit { levelId, answers:[{questionId, answer:index}] }
-      → backend chấm trong transaction, trả { score, stars,
-        coinAwarded, correctAnswers } — FE KHÔNG tự tính.
+   1. Start/resume a server-owned ten-question attempt.
+   2. Save each answer on the attempt so refresh restores progress.
+   3. Submit the saved attempt for grading and first-pass rewards.
    ============================================================ */
 
 const MAX_STARS = 3; // backend: score≥90→3, ≥70→2, ≥passScore→1
@@ -27,6 +25,7 @@ export default function PlayLevelPage() {
   const { user, logout, refreshUser } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
+  const completedAttemptId = new URLSearchParams(location.search).get("completed");
 
   const [data, setData] = useState(null);
   const [loadError, setLoadError] = useState("");
@@ -37,29 +36,46 @@ export default function PlayLevelPage() {
   const [answers, setAnswers] = useState({}); // { [questionId]: optionIndex }
   const [result, setResult] = useState(null);
   const [retryKey, setRetryKey] = useState(0);
+  const creditedAttempt = useRef(null);
+  const savingAnswer = useRef(false);
 
   useEffect(() => {
     let mounted = true;
     setData(null);
     setLoadError("");
-    fetchLevelQuestions(levelId)
+    (completedAttemptId ? fetchLevelAttempt(completedAttemptId) : startLevelAttempt(levelId))
       .then((res) => {
         if (!mounted) return;
+        if (completedAttemptId && (res.status !== "COMPLETED" || res.level.id !== levelId)) throw new Error("Bài làm này chưa sẵn sàng để xem lại.");
         setData(res);
+        const saved = Object.fromEntries(res.questions.filter((q) => q.answer !== null).map((q) => [q.id, q.answer]));
+        setAnswers(saved);
+        setResult(res.result ?? null);
+        if (res.status === "COMPLETED") {
+          setIndex(0);
+          setPhase("done");
+          return;
+        }
+        const next = res.questions.findIndex((q) => q.answer === null);
+        setIndex(next < 0 ? res.questions.length - 1 : next);
+        setPhase(next < 0 ? "selected" : "answering");
       })
       .catch((err) => mounted && setLoadError(getErrorMessage(err)));
     return () => {
       mounted = false;
     };
-  }, [levelId, retryKey]);
+  }, [levelId, completedAttemptId, retryKey]);
 
-  const resetQuiz = useCallback(() => {
+  const resetQuiz = () => {
     setPhase("answering");
     setIndex(0);
     setAnswers({});
     setResult(null);
     setSubmitError("");
-  }, []);
+    setData(null);
+    if (completedAttemptId) navigate(`/play/${levelId}`, { replace: true, state: location.state });
+    else setRetryKey((key) => key + 1);
+  };
 
   if (!user) return null;
 
@@ -128,28 +144,39 @@ export default function PlayLevelPage() {
   const isLast = index === total - 1;
   const selected = answers[question.id] ?? null;
 
-  const handleSelect = (optionIndex) => {
-    if (phase !== "answering") return;
-    setAnswers((prev) => ({ ...prev, [question.id]: optionIndex }));
-    setSubmitError("");
-    setPhase("selected");
+  const handleSelect = async (optionIndex) => {
+    if (phase !== "answering" || savingAnswer.current) return;
+    savingAnswer.current = true;
+    setPhase("saving");
+    try {
+      await saveLevelAnswer(data.id, question.id, optionIndex);
+      setAnswers((prev) => ({ ...prev, [question.id]: optionIndex }));
+      setSubmitError("");
+      setPhase("selected");
+    } catch (err) {
+      setSubmitError(getErrorMessage(err));
+      setPhase("answering");
+    } finally {
+      savingAnswer.current = false;
+    }
   };
 
   const handleSubmit = async () => {
     setPhase("submitting");
     try {
-      const res = await submitLevel(
-        level.id,
-        questions.map((q) => ({ questionId: q.id, answer: answers[q.id] ?? -1 }))
-      );
+      const completed = await submitLevelAttempt(data.id);
+      const res = completed.result;
+      setData(completed);
       setResult(res);
 
       // Backend đã cộng coin vào DB; cập nhật số dư hiển thị trong phiên
       // (GET /auth/me hiện không trả coinBalance — xem MIGRATION.md)
-      if (res.coinAwarded > 0) {
+      if (res.coinAwarded > 0 && creditedAttempt.current !== data.id) {
+        creditedAttempt.current = data.id;
         refreshUser({ ...user, coinBalance: user.coinBalance + res.coinAwarded });
       }
       setPhase("done");
+      navigate(`/play/${levelId}?completed=${data.id}`, { replace: true, state: location.state });
     } catch (err) {
       setSubmitError(getErrorMessage(err));
       setPhase("selected");
@@ -165,10 +192,8 @@ export default function PlayLevelPage() {
     void handleSubmit();
   };
 
-  // Số câu đúng để hiển thị trong modal — đếm TỪ correctAnswers của backend
-  const correctCount = result
-    ? questions.filter((q) => JSON.stringify(answers[q.id]) === JSON.stringify(result.correctAnswers[q.id])).length
-    : 0;
+  // Dùng kết quả chấm đã lưu để tính cả các cách viết đúng tương đương.
+  const correctCount = result ? countReviewedCorrect(questions) : 0;
 
   const progressPct = total > 0 ? ((index + (phase !== "answering" ? 1 : 0)) / total) * 100 : 0;
 
@@ -204,6 +229,7 @@ export default function PlayLevelPage() {
 
         <Card shine className="p-6 sm:p-8 border-2 border-gold/25">
           <QuestionRenderer
+            key={question.id}
             question={question}
             selected={selected}
             locked={phase !== "answering"}
@@ -247,10 +273,14 @@ export default function PlayLevelPage() {
           maxStars={MAX_STARS}
           correctCount={correctCount}
           totalQuestions={total}
-          coinsEarned={result.coinAwarded}
+          coinsEarned={result.coinAwarded ?? 0}
+          coinReason={result.coinReason}
+          score={result.score}
+          passed={result.passed}
           isWeekendBoost={false}
           onReplay={resetQuiz}
           onContinue={() => navigate(levelListPath)}
+          onReview={() => navigate(`/play/${levelId}/review/${data.id}`, { state: { tenseId: level.tenseId } })}
         />
       )}
     </PageShell>

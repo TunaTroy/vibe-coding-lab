@@ -1,4 +1,3 @@
-process.env.DATABASE_URL = 'postgresql://postgres:postgres@localhost:5432/todo_app';
 process.env.JWT_SECRET = 'test-secret';
 process.env.GOOGLE_CLIENT_ID = 'google-client-id';
 
@@ -130,6 +129,8 @@ describe('HTTP routes', () => {
   it('requires authentication for protected todo routes', async () => {
     await request(app).get('/todos').expect(401);
     await request(app).post('/todos').send({ title: 'Protected todo' }).expect(401);
+    await request(app).get('/api/levels/attempts/completed/tense-id').expect(401);
+    await request(app).get('/api/levels/attempts/attempt-id').expect(401);
   });
 
   it('creates and lists todos for the authenticated user', async () => {

@@ -1,6 +1,7 @@
 import { BossAttemptQuestion, BossQuestion, Prisma, QuestionType } from '@prisma/client';
 import { prisma } from '../config/prisma';
 import { ProgressionService } from './progressionService';
+import { CoinRewardService } from './coinRewardService';
 
 export class BossError extends Error {
   constructor(public readonly status: number, message: string) { super(message); }
@@ -56,7 +57,7 @@ export class BossService {
     const tense = await prisma.tense.findUnique({ where: { id: tenseId } });
     if (!tense) throw new BossError(404, 'Không tìm thấy thì này.');
     const [levels, bosses, levelProgress, bossProgress] = await Promise.all([
-      prisma.level.findMany({ where: { tenseId }, orderBy: { order: 'asc' } }),
+      prisma.level.findMany({ where: { tenseId, ...(tense.code === 'PRESENT_SIMPLE' ? { order: { lte: 5 } } : {}) }, orderBy: { order: 'asc' } }),
       prisma.bossCheckpoint.findMany({ where: { tenseId, published: true }, orderBy: { groupIndex: 'asc' } }),
       prisma.levelProgress.findMany({ where: { userId, level: { tenseId } } }),
       prisma.bossProgress.findMany({ where: { userId, boss: { tenseId } } }),
@@ -141,7 +142,8 @@ export class BossService {
       bossHp: victory ? 0 : 100 - attempt.correctCount * 10,
       totalQuestions: TOTAL,
       currentQuestion: finished ? null : publicQuestion(attempt.questions[attempt.currentPosition - 1]),
-      result: finished ? { score: attempt.correctCount, passed: victory, stars: starsFor(attempt.correctCount, attempt.boss.passThreshold), bossHp: victory ? 0 : 100 - attempt.correctCount * 10 } : null,
+      result: finished ? { score: attempt.correctCount, passed: victory, stars: starsFor(attempt.correctCount, attempt.boss.passThreshold), bossHp: victory ? 0 : 100 - attempt.correctCount * 10,
+        coinAwarded: attempt.coinAwarded, coinReason: attempt.coinReason ?? (attempt.correctCount === 10 ? 'LEGACY_PERFECT' : 'NOT_PERFECT') } : null,
     };
   }
 
@@ -179,11 +181,17 @@ export class BossService {
         const stars = starsFor(count, attempt.boss.passThreshold);
         const passed = count >= attempt.boss.passThreshold;
         const prior = await tx.bossProgress.findUnique({ where: { userId_bossId: { userId, bossId: attempt.bossId } } });
+        const tense = await tx.tense.findUniqueOrThrow({ where: { id: attempt.boss.tenseId } });
+        const reward = await new CoinRewardService(tx).claimConquest({
+          userId, target: 'BOSS', targetId: attempt.bossId, attemptId, tenseCode: tense.code,
+          perfect: count === TOTAL, previouslyPerfect: prior?.bestScore === TOTAL,
+        });
         await tx.bossProgress.upsert({
           where: { userId_bossId: { userId, bossId: attempt.bossId } },
           create: { userId, bossId: attempt.bossId, bestScore: count, bestStars: stars, passedAt: passed ? new Date() : null },
           update: { bestScore: Math.max(prior?.bestScore ?? 0, count), bestStars: Math.max(prior?.bestStars ?? 0, stars), passedAt: prior?.passedAt ?? (passed ? new Date() : null) },
         });
+        await tx.bossAttempt.update({ where: { id: attemptId }, data: { coinAwarded: reward.amount, coinReason: reward.reason } });
       }
       const updated = await tx.bossAttempt.findUniqueOrThrow({ where: { id: attempt.id }, include: { questions: { orderBy: { position: 'asc' } }, boss: true } });
       return this.feedback(updated, updated.questions[question.position - 1], false);
@@ -202,7 +210,8 @@ export class BossService {
       bossHpAfter: passed && question.position === TOTAL ? 0 : 100 - countAtQuestion * 10,
       status: attempt.status, duplicate,
       nextQuestion: completed ? null : publicQuestion(attempt.questions[attempt.currentPosition - 1]),
-      result: completed ? { score: attempt.correctCount, passed, stars: starsFor(attempt.correctCount, attempt.boss.passThreshold), bossHp: passed ? 0 : 100 - attempt.correctCount * 10 } : null,
+      result: completed ? { score: attempt.correctCount, passed, stars: starsFor(attempt.correctCount, attempt.boss.passThreshold), bossHp: passed ? 0 : 100 - attempt.correctCount * 10,
+        coinAwarded: attempt.coinAwarded, coinReason: attempt.coinReason ?? (attempt.correctCount === 10 ? 'LEGACY_PERFECT' : 'NOT_PERFECT') } : null,
     };
   }
 }

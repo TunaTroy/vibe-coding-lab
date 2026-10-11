@@ -80,7 +80,7 @@ describe('LevelService (unit tests)', () => {
         id: 'level1',
         order: 1,
         passScore: 70,
-        coinReward: 50,
+        coinReward: 0,
       });
 
       expect(result.questions).toHaveLength(1);
@@ -316,13 +316,9 @@ describe('LevelService (unit tests)', () => {
         answers: [{ questionId: 'q1', answer: 1 }],
       });
 
-      expect(result.coinAwarded).toBe(50);
-      expect(mockLevelRepository.createCoinTransaction).toHaveBeenCalledWith({
-        userId: 'user1',
-        amount: 50,
-        reason: 'Completed Level 1',
-      });
-      expect(mockLevelRepository.updateUserCoinBalance).toHaveBeenCalledWith('user1', 50);
+      expect(result.coinAwarded).toBe(0);
+      expect(mockLevelRepository.createCoinTransaction).not.toHaveBeenCalled();
+      expect(mockLevelRepository.updateUserCoinBalance).not.toHaveBeenCalled();
     });
 
     it('should NOT award coin on second pass (anti-farming)', async () => {
@@ -401,12 +397,8 @@ describe('LevelService (unit tests)', () => {
         answers: [{ questionId: 'q1', answer: 1 }],
       });
 
-      expect(result.coinAwarded).toBe(50); // Should award coin on first pass
-      expect(mockLevelRepository.createCoinTransaction).toHaveBeenCalledWith({
-        userId: 'user1',
-        amount: 50,
-        reason: 'Completed Level 1',
-      });
+      expect(result.coinAwarded).toBe(0);
+      expect(mockLevelRepository.createCoinTransaction).not.toHaveBeenCalled();
     });
   });
 

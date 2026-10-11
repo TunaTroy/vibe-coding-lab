@@ -1,0 +1,208 @@
+{
+  "curriculum": "PRESENT_SIMPLE",
+  "levelOrder": 1,
+  "reviewStatus": "EDITORIALLY_APPROVED",
+  "published": false,
+  "questions": [
+    {
+      "code": "PS-L1-E01", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "Nora ___ to school with her brother every morning.", "payload": { "options": ["walks", "walked", "walk", "walking"] }, "correctAnswer": 0,
+      "explanation": "Nora là một người; ở thì hiện tại đơn, walk thêm -s thành walks."
+    },
+    {
+      "code": "PS-L1-E02", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "They ___ soccer after school.", "payload": { "options": ["play", "playing", "plays", "played"] }, "correctAnswer": 0,
+      "explanation": "They là chủ ngữ số nhiều nên dùng động từ nguyên mẫu play."
+    },
+    {
+      "code": "PS-L1-E03", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "My dad ___ dinner every evening.", "payload": { "options": ["cooked", "cook", "cooking", "cooks"] }, "correctAnswer": 3,
+      "explanation": "My dad chỉ một người; ở thì hiện tại đơn, cook thêm -s thành cooks."
+    },
+    {
+      "code": "PS-L1-E04", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ my teeth after breakfast.", "payload": { "options": ["brushes", "brushing", "brush", "brushed"] }, "correctAnswer": 2,
+      "explanation": "Với chủ ngữ I, động từ giữ dạng nguyên mẫu brush."
+    },
+    {
+      "code": "PS-L1-E05", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "The dog ___ when someone knocks.", "payload": { "options": ["barking", "bark", "barks", "barked"] }, "correctAnswer": 2,
+      "explanation": "The dog là chủ ngữ số ít; bark thêm -s thành barks."
+    },
+    {
+      "code": "PS-L1-E06", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "We ___ books before bed.", "payload": { "options": ["read", "reading", "reads", "to read"] }, "correctAnswer": 0,
+      "explanation": "Với chủ ngữ we, dùng dạng nguyên mẫu read để nói về thói quen."
+    },
+    {
+      "code": "PS-L1-E07", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "Ben ___ his bike to school on Fridays.", "payload": { "options": ["rides", "rode", "ride", "riding"] }, "correctAnswer": 0,
+      "explanation": "Ben là một người; ride thêm -s thành rides trong thì hiện tại đơn."
+    },
+    {
+      "code": "PS-L1-E08", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "You ___ water after playing outside.", "payload": { "options": ["drink", "drank", "drinks", "drinking"] }, "correctAnswer": 0,
+      "explanation": "Với chủ ngữ you, dùng dạng nguyên mẫu drink."
+    },
+    {
+      "code": "PS-L1-E09", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "Birds ___ in the sky.", "payload": { "options": ["flies", "flying", "fly", "flew"] }, "correctAnswer": 2,
+      "explanation": "Birds là danh từ số nhiều nên động từ giữ dạng nguyên mẫu fly."
+    },
+    {
+      "code": "PS-L1-E10", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "My friends ___ in music class.", "payload": { "options": ["sings", "singing", "sing", "sang"] }, "correctAnswer": 2,
+      "explanation": "My friends là chủ ngữ số nhiều nên dùng sing."
+    },
+    {
+      "code": "PS-L1-E11", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "The moon ___ around Earth.", "payload": { "options": ["moves", "moving", "move", "moved"] }, "correctAnswer": 0,
+      "explanation": "Đây là một sự thật; the moon là chủ ngữ số ít nên move thêm -s thành moves."
+    },
+    {
+      "code": "PS-L1-E12", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "Mia ___ her hands before lunch.", "payload": { "options": ["washed", "washing", "wash", "washes"] }, "correctAnswer": 3,
+      "explanation": "Mia là chủ ngữ số ít; wash kết thúc bằng -sh nên thêm -es thành washes."
+    },
+    {
+      "code": "PS-L1-E13", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "The cats ___ under the table every afternoon.", "payload": { "options": ["sleeps", "sleep", "sleeping", "slept"] }, "correctAnswer": 1,
+      "explanation": "The cats là chủ ngữ số nhiều nên dùng sleep."
+    },
+    {
+      "code": "PS-L1-E14", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "He ___ a red backpack.", "payload": { "options": ["have", "had", "having", "has"] }, "correctAnswer": 3,
+      "explanation": "Với he ở thì hiện tại đơn, have đổi thành has."
+    },
+    {
+      "code": "PS-L1-E15", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ two pencils in my bag.", "payload": { "options": ["have", "having", "had", "has"] }, "correctAnswer": 0,
+      "explanation": "Với I ở thì hiện tại đơn, dùng have."
+    },
+    {
+      "code": "PS-L1-E16", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "Tom and Lily ___ to the library on Mondays.", "payload": { "options": ["goes", "go", "going", "went"] }, "correctAnswer": 1,
+      "explanation": "Tom and Lily là hai người nên dùng dạng nguyên mẫu go."
+    },
+    {
+      "code": "PS-L1-E17", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "___ she like apples?", "payload": { "options": ["Is", "Are", "Do", "Does"] }, "correctAnswer": 3,
+      "explanation": "Câu hỏi hiện tại đơn với she bắt đầu bằng Does; động từ chính like giữ nguyên."
+    },
+    {
+      "code": "PS-L1-E18", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "___ they play basketball on Sundays?", "payload": { "options": ["Is", "Do", "Does", "Are"] }, "correctAnswer": 1,
+      "explanation": "Câu hỏi hiện tại đơn với they bắt đầu bằng Do."
+    },
+    {
+      "code": "PS-L1-E19", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "He ___ not eat meat.", "payload": { "options": ["do", "does", "are", "is"] }, "correctAnswer": 1,
+      "explanation": "Với he, câu phủ định hiện tại đơn dùng does not rồi đến eat nguyên mẫu."
+    },
+    {
+      "code": "PS-L1-E20", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "We ___ not watch TV before school.", "payload": { "options": ["is", "do", "does", "are"] }, "correctAnswer": 1,
+      "explanation": "Với we, câu phủ định hiện tại đơn dùng do not rồi đến watch nguyên mẫu."
+    },
+    {
+      "code": "PS-L1-E21", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "She ___ cartoons on Saturday mornings.", "payload": { "options": ["watch", "watching", "watched", "watches"] }, "correctAnswer": 3,
+      "explanation": "She là chủ ngữ số ít; watch kết thúc bằng -ch nên thêm -es thành watches."
+    },
+    {
+      "code": "PS-L1-E22", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "The bus ___ at our school every morning.", "payload": { "options": ["stop", "stops", "stopping", "stopped"] }, "correctAnswer": 1,
+      "explanation": "The bus là chủ ngữ số ít; stop thêm -s thành stops."
+    },
+    {
+      "code": "PS-L1-E23", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "A fish ___ in water.", "payload": { "options": ["swim", "swims", "swimming", "swam"] }, "correctAnswer": 1,
+      "explanation": "A fish là chủ ngữ số ít; swim thêm -s thành swims."
+    },
+    {
+      "code": "PS-L1-E24", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "My brother ___ English after dinner.", "payload": { "options": ["studies", "studying", "studied", "study"] }, "correctAnswer": 0,
+      "explanation": "My brother là chủ ngữ số ít; study đổi -y thành -ies, thành studies."
+    },
+    {
+      "code": "PS-L1-E25", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "The children ___ their teacher every day.", "payload": { "options": ["help", "helping", "helps", "helped"] }, "correctAnswer": 0,
+      "explanation": "The children là chủ ngữ số nhiều nên dùng help."
+    },
+    {
+      "code": "PS-L1-E26", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "It often ___ in the rainy season.", "payload": { "options": ["rained", "raining", "rain", "rains"] }, "correctAnswer": 3,
+      "explanation": "It là chủ ngữ số ít; rain thêm -s thành rains để nói về điều thường xảy ra."
+    },
+    {
+      "code": "PS-L1-E27", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "Our teacher ___ us new words every week.", "payload": { "options": ["taught", "teaching", "teaches", "teach"] }, "correctAnswer": 2,
+      "explanation": "Our teacher là một người; teach kết thúc bằng -ch nên thêm -es thành teaches."
+    },
+    {
+      "code": "PS-L1-E28", "difficulty": "EASY", "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ to bed at nine o'clock on school nights.", "payload": { "options": ["went", "goes", "going", "go"] }, "correctAnswer": 3,
+      "explanation": "Với I, dùng go để nói về thói quen đi ngủ."
+    },
+    {
+      "code": "PS-L1-M01", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "Before school, Sara ___ her teeth.", "payload": { "options": ["brushes always", "always brushes", "always brush", "always brushing"] }, "correctAnswer": 1,
+      "explanation": "Sara là chủ ngữ số ít nên dùng brushes; trạng từ always đứng trước động từ thường: always brushes."
+    },
+    {
+      "code": "PS-L1-M02", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "At school, one child ___ the door while the others ___ their books.", "payload": { "options": ["open / reads", "open / read", "opens / read", "opens / reads"] }, "correctAnswer": 2,
+      "explanation": "One child là số ít nên dùng opens; the others chỉ nhiều bạn nên dùng read."
+    },
+    {
+      "code": "PS-L1-M03", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "Lily ___ her homework and then ___ TV every evening.", "payload": { "options": ["does / watch", "do / watch", "do / watches", "does / watches"] }, "correctAnswer": 3,
+      "explanation": "Lily là một người; do đổi thành does và watch thêm -es thành watches."
+    },
+    {
+      "code": "PS-L1-M04", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "The books in Maya's bag ___ to her brother.", "payload": { "options": ["belongs", "belonged", "belong", "belonging"] }, "correctAnswer": 2,
+      "explanation": "Chủ ngữ chính là the books, số nhiều; in Maya's bag chỉ vị trí, nên dùng belong."
+    },
+    {
+      "code": "PS-L1-M05", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "On school days, Leo ___ TV before breakfast.", "payload": { "options": ["not watches", "doesn't watches", "doesn't watch", "don't watch"] }, "correctAnswer": 2,
+      "explanation": "Leo là chủ ngữ số ít nên dùng doesn't; sau doesn't, động từ chính giữ nguyên mẫu watch."
+    },
+    {
+      "code": "PS-L1-M06", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "Nina ___ outside on rainy days, but her friends ___ inside.", "payload": { "options": ["doesn't plays / play", "don't play / play", "doesn't play / plays", "doesn't play / play"] }, "correctAnswer": 3,
+      "explanation": "Nina là chủ ngữ số ít nên dùng doesn't play; her friends là số nhiều nên dùng play."
+    },
+    {
+      "code": "PS-L1-M07", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "One of the puppies ___ by the door every night.", "payload": { "options": ["slept", "sleep", "sleeping", "sleeps"] }, "correctAnswer": 3,
+      "explanation": "Chủ ngữ chính là one, tức một chú chó con, nên dùng sleeps."
+    },
+    {
+      "code": "PS-L1-M08", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "The boy and his best friend ___ their bikes after school.", "payload": { "options": ["rode", "ride", "riding", "rides"] }, "correctAnswer": 1,
+      "explanation": "The boy and his best friend chỉ hai người; hai chủ ngữ nối bằng and nên dùng ride."
+    },
+    {
+      "code": "PS-L1-M09", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "My dad ___ my bike when it ___.", "payload": { "options": ["fix / break", "fixes / break", "fixes / breaks", "fix / breaks"] }, "correctAnswer": 2,
+      "explanation": "My dad và it đều là chủ ngữ số ít; fix thêm -es thành fixes, còn break thêm -s thành breaks."
+    },
+    {
+      "code": "PS-L1-M10", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "My mother ___ English, but I ___ French.", "payload": { "options": ["speak / speak", "speaks / speak", "speaks / speaks", "speak / speaks"] }, "correctAnswer": 1,
+      "explanation": "My mother là số ít nên dùng speaks; với I, dùng speak."
+    },
+    {
+      "code": "PS-L1-M11", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "___ your brother and sister ___ breakfast at home?", "payload": { "options": ["Do / eat", "Does / eats", "Do / eats", "Does / eat"] }, "correctAnswer": 0,
+      "explanation": "Your brother and sister là hai người nên dùng Do; sau Do, eat giữ nguyên mẫu."
+    },
+    {
+      "code": "PS-L1-M12", "difficulty": "MEDIUM", "type": "MULTIPLE_CHOICE",
+      "prompt": "Every Saturday, Leo ___ his room and ___ his bike.", "payload": { "options": ["clean / wash", "cleans / wash", "cleans / washes", "clean / washes"] }, "correctAnswer": 2,
+      "explanation": "Leo là một người; clean thêm -s thành cleans và wash thêm -es thành washes."
+    }
+  ]
+}

@@ -81,7 +81,7 @@ describe('Level integration tests', () => {
       id: level.id,
       order: 1,
       passScore: 70,
-      coinReward: 50,
+      coinReward: 0,
     });
 
     expect(result.questions).toHaveLength(1);
@@ -171,7 +171,7 @@ describe('Level integration tests', () => {
 
     expect(result2.score).toBe(100);
     expect(result2.stars).toBe(3); // 100 >= 90
-    expect(result2.coinAwarded).toBe(50);
+    expect(result2.coinAwarded).toBe(0);
 
     // Verify LevelProgress updated with passedAt
     const progress2 = await levelRepository.findLevelProgress(user.id, level.id);
@@ -184,16 +184,11 @@ describe('Level integration tests', () => {
     const transactions = await prisma.coinTransaction.findMany({
       where: { userId: user.id },
     });
-    expect(transactions).toHaveLength(1);
-    expect(transactions[0]).toMatchObject({
-      userId: user.id,
-      amount: 50,
-      reason: 'Completed Level 1',
-    });
+    expect(transactions).toHaveLength(0);
 
     // Verify user coinBalance updated
     const updatedUser = await prisma.user.findUnique({ where: { id: user.id } });
-    expect(updatedUser?.coinBalance).toBe(50);
+    expect(updatedUser?.coinBalance).toBe(0);
   });
 
   it('submitLevel: Second time pass does NOT award Coin (anti-farming)', async () => {
@@ -235,12 +230,12 @@ describe('Level integration tests', () => {
       answers: [{ questionId: question.id, answer: 1 }],
     });
 
-    expect(result1.coinAwarded).toBe(50);
+    expect(result1.coinAwarded).toBe(0);
 
     let transactions = await prisma.coinTransaction.findMany({
       where: { userId: user.id },
     });
-    expect(transactions).toHaveLength(1);
+    expect(transactions).toHaveLength(0);
 
     // Second submission: Pass again but NO Coin
     const result2 = await levelService.submitLevel(user.id, {
@@ -254,11 +249,11 @@ describe('Level integration tests', () => {
     transactions = await prisma.coinTransaction.findMany({
       where: { userId: user.id },
     });
-    expect(transactions).toHaveLength(1); // Still only 1 transaction
+    expect(transactions).toHaveLength(0);
 
     // Verify coinBalance unchanged
     const updatedUser = await prisma.user.findUnique({ where: { id: user.id } });
-    expect(updatedUser?.coinBalance).toBe(50); // Still 50, not 100
+    expect(updatedUser?.coinBalance).toBe(0);
   });
 
   it('submitLevel: Cannot submit to locked level (order > 1 without previous progress)', async () => {
@@ -342,7 +337,7 @@ describe('Level integration tests', () => {
     });
 
     expect(result.score).toBe(100);
-    expect(result.coinAwarded).toBe(50);
+    expect(result.coinAwarded).toBe(0);
 
     // Verify LevelProgress created for Level 2
     const progress2After = await levelRepository.findLevelProgress(user.id, level2.id);

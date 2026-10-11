@@ -8,6 +8,7 @@ import Reveal from "../components/ui/Reveal";
 import { useAuth } from "../hooks/useAuth";
 import { getErrorMessage } from "../services/api";
 import { fetchJourney } from "../services/bossService";
+import { fetchCompletedLevelAttempts } from "../services/levelService";
 import BossJourneyNode from "../components/boss/BossJourneyNode";
 
 /* The server orders LEVEL and BOSS nodes and supplies every unlock state. */
@@ -40,6 +41,7 @@ export default function LevelSelectPage() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
   const [retryKey, setRetryKey] = useState(0);
+  const [completedAttempts, setCompletedAttempts] = useState([]);
 
   useEffect(() => {
     if (!tenseId) return undefined;
@@ -47,10 +49,14 @@ export default function LevelSelectPage() {
     setLoading(true);
     setError("");
     setJourney(null);
+    setCompletedAttempts([]);
     fetchJourney(tenseId)
       .then((res) => mounted && setJourney(res))
       .catch((err) => mounted && setError(getErrorMessage(err)))
       .finally(() => mounted && setLoading(false));
+    fetchCompletedLevelAttempts(tenseId)
+      .then((res) => mounted && setCompletedAttempts(Array.isArray(res) ? res : []))
+      .catch(() => { /* Journey remains usable when history is unavailable. */ });
     return () => {
       mounted = false;
     };
@@ -168,6 +174,18 @@ export default function LevelSelectPage() {
                   </p>
                 )}
               </div>
+              {completedAttempts.some((attempt) => attempt.levelId === level.id) && (
+                <details className="mt-3 rounded-xl border border-gold/20 bg-pitch/40 px-4 py-3">
+                  <summary className="cursor-pointer font-mono text-xs font-bold uppercase tracking-wide text-gold-bright">Xem bài đã làm</summary>
+                  <div className="mt-3 flex flex-col gap-2">
+                    {completedAttempts.filter((attempt) => attempt.levelId === level.id).slice(0, 5).map((attempt) => (
+                      <button key={attempt.id} type="button" onClick={() => navigate(`/play/${level.id}/review/${attempt.id}`, { state: { tenseId } })} className="rounded-lg border border-gold/20 px-3 py-2 text-left text-sm text-cream transition-colors hover:border-gold-bright hover:bg-gold/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-bright">
+                        {new Date(attempt.completedAt).toLocaleDateString("vi-VN")} · {attempt.score} điểm
+                      </button>
+                    ))}
+                  </div>
+                </details>
+              )}
             </Card>
           </Reveal>
         ))}

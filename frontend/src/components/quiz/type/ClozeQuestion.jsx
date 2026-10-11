@@ -17,13 +17,13 @@ import { useState } from "react";
    - Khi TẤT CẢ ô đã điền → onSelect(number[]) → khoá.
    ============================================================ */
 
-function shuffleIndices(n) {
-  const arr = Array.from({ length: n }, (_, i) => i);
-  for (let i = arr.length - 1; i > 0; i--) {
+function shuffleIndices(length) {
+  const indices = Array.from({ length }, (_, i) => i);
+  for (let i = indices.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
+    [indices[i], indices[j]] = [indices[j], indices[i]];
   }
-  return arr;
+  return indices;
 }
 
 export default function ClozeQuestion({ question, selected, locked, onSelect, draftMode = false }) {
@@ -35,8 +35,8 @@ export default function ClozeQuestion({ question, selected, locked, onSelect, dr
   const [choices, setChoices] = useState(() =>
     Array.isArray(selected) && selected.length === numBlanks ? [...selected] : Array(numBlanks).fill(null)
   );
-  // Thứ tự hiển thị ngân hàng: xáo trộn 1 lần, lưu INDEX GỐC
-  const [displayOrder] = useState(() => shuffleIndices(bank.length));
+  // Normal attempts use the saved bank order; Boss draft mode keeps its current display shuffle.
+  const [displayOrder] = useState(() => draftMode ? shuffleIndices(bank.length) : Array.from({ length: bank.length }, (_, i) => i));
   // Đang "cầm": { kind: 'word'|'blank', index } hoặc null
   const [held, setHeld] = useState(null);
 

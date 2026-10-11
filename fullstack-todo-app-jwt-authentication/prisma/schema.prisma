@@ -20,6 +20,17 @@ enum QuestionType {
   TRUE_FALSE_NOT_GIVEN
 }
 
+enum QuestionDifficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum LevelAttemptStatus {
+  ACTIVE
+  COMPLETED
+}
+
 enum BossAttemptStatus {
   ACTIVE
   COMPLETED
@@ -37,8 +48,10 @@ model User {
   todos        Todo[]
   levelProgress LevelProgress[]
   coinTransactions CoinTransaction[]
+  coinConquestClaims CoinConquestClaim[]
   bossProgress BossProgress[]
   bossAttempts BossAttempt[]
+  levelAttempts LevelAttempt[]
 
   @@map("users")
 }
@@ -86,6 +99,7 @@ model Level {
   questions   Question[]
   levelProgress LevelProgress[]
   bossQuestions BossQuestion[]
+  levelAttempts LevelAttempt[]
 
   @@unique([tenseId, order])
 
@@ -100,11 +114,59 @@ model Question {
   payload     Json
   correctAnswer Json       @map("correct_answer")
   order       Int
+  code        String?
+  difficulty  QuestionDifficulty @default(EASY)
+  reviewedAt  DateTime? @map("reviewed_at")
+  published   Boolean @default(false)
   createdAt   DateTime     @default(now()) @map("created_at")
   updatedAt   DateTime     @updatedAt @map("updated_at")
   level       Level        @relation(fields: [levelId], references: [id], onDelete: Cascade)
+  attemptQuestions LevelAttemptQuestion[]
+
+  @@unique([levelId, code])
+  @@index([levelId, published, difficulty])
 
   @@map("questions")
+}
+
+model LevelAttempt {
+  id          String @id @default(cuid())
+  userId      String @map("user_id")
+  levelId     String @map("level_id")
+  status      LevelAttemptStatus @default(ACTIVE)
+  teachingFallback Boolean @default(false) @map("teaching_fallback")
+  score       Int?
+  stars       Int?
+  coinAwarded Int? @map("coin_awarded")
+  coinReason String? @map("coin_reason")
+  startedAt   DateTime @default(now()) @map("started_at")
+  completedAt DateTime? @map("completed_at")
+  user        User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  level       Level @relation(fields: [levelId], references: [id], onDelete: Restrict)
+  questions   LevelAttemptQuestion[]
+
+  @@index([userId, levelId, status])
+  @@map("level_attempts")
+}
+
+model LevelAttemptQuestion {
+  id            String @id @default(cuid())
+  attemptId     String @map("attempt_id")
+  questionId    String @map("question_id")
+  position      Int
+  type          QuestionType
+  prompt        String
+  payload       Json
+  correctAnswer Json @map("correct_answer")
+  difficulty    QuestionDifficulty
+  submittedAnswer Json? @map("submitted_answer")
+  isCorrect     Boolean? @map("is_correct")
+  attempt       LevelAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question      Question @relation(fields: [questionId], references: [id], onDelete: Restrict)
+
+  @@unique([attemptId, position])
+  @@unique([attemptId, questionId])
+  @@map("level_attempt_questions")
 }
 
 model LevelProgress {
@@ -129,10 +191,28 @@ model CoinTransaction {
   userId    String   @map("user_id")
   amount    Int
   reason    String
+  rewardKey String? @unique @map("reward_key")
+  source    String?
+  referenceId String? @map("reference_id")
+  metadata  Json?
   createdAt DateTime @default(now()) @map("created_at")
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@map("coin_transactions")
+}
+
+model CoinConquestClaim {
+  rewardKey String @id @map("reward_key")
+  userId String @map("user_id")
+  targetType String @map("target_type")
+  targetId String @map("target_id")
+  attemptId String? @map("attempt_id")
+  legacy Boolean @default(false)
+  claimedAt DateTime @default(now()) @map("claimed_at")
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, targetType, targetId])
+  @@map("coin_conquest_claims")
 }
 
 model BossCheckpoint {
@@ -201,6 +281,8 @@ model BossAttempt {
   status          BossAttemptStatus @default(ACTIVE)
   currentPosition Int               @default(1) @map("current_position")
   correctCount    Int               @default(0) @map("correct_count")
+  coinAwarded     Int               @default(0) @map("coin_awarded")
+  coinReason      String?           @map("coin_reason")
   version         Int               @default(0)
   startedAt       DateTime          @default(now()) @map("started_at")
   completedAt     DateTime?         @map("completed_at")

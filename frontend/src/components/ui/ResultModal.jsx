@@ -1,5 +1,6 @@
 import Button from "./Button";
 import Card from "./Card";
+import { coinReasonText } from "../../services/coinReason";
 
 /* ============================================================
    ResultModal — refactor từ components/reusable/ResultModal.jsx
@@ -31,11 +32,15 @@ export default function ResultModal({
   correctCount,
   totalQuestions,
   coinsEarned,
+  coinReason,
+  score,
+  passed: passedResult,
   isWeekendBoost,
   onReplay,
   onContinue,
+  onReview,
 }) {
-  const passed = stars > 0;
+  const passed = passedResult ?? stars > 0;
 
   return (
     <div
@@ -73,12 +78,15 @@ export default function ResultModal({
               +{coinsEarned.toLocaleString("vi-VN")}
             </p>
             <p className="mt-0.5 text-[11px] uppercase tracking-wider text-cream/50">
-              Đô la Đạt {isWeekendBoost && <span className="text-crimson font-bold">×2 🔥</span>}
+              Coin chinh phục {isWeekendBoost && <span className="text-crimson font-bold">×2 🔥</span>}
             </p>
           </div>
         </div>
 
+        <p className="mt-3 text-sm font-semibold text-cream">{passed ? "Đã vượt Level" : "Chưa vượt Level"} · {score ?? correctCount * 10}/100 điểm · {stars}/{maxStars} sao</p>
+        <p className="mt-2 rounded-xl border border-gold/30 bg-pitch/60 px-4 py-3 text-sm text-cream" role="status">{coinReasonText(coinReason, coinsEarned)}</p>
         <div className="mt-7 flex flex-col gap-2.5">
+          {onReview && <Button size="lg" onClick={onReview} className="w-full">XEM LẠI BÀI LÀM</Button>}
           <Button size="lg" onClick={onContinue}>
             Tiếp tục hành trình ⚽
           </Button>

@@ -1,4 +1,3 @@
-process.env.DATABASE_URL = 'postgresql://postgres:postgres@localhost:5432/todo_app';
 process.env.JWT_SECRET = 'test-secret';
 
 import { TodoService } from '../services/todoService';

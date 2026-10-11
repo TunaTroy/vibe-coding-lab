@@ -8,6 +8,7 @@ import LevelSelectPage from "../pages/LevelSelectPage";
 import LoginPage from "../pages/LoginPage";
 import NotFoundPage from "../pages/NotFoundPage";
 import PlayLevelPage from "../pages/PlayLevelPage";
+import LevelAttemptReviewPage from "../pages/LevelAttemptReviewPage";
 import ProfilePage from "../pages/ProfilePage";
 import RegisterPage from "../pages/RegisterPage";
 import ShopPage from "../pages/ShopPage";
@@ -81,6 +82,7 @@ export default function App() {
         <Route path="/tenses/:tenseId/levels" element={<LevelSelectPage />} />
         <Route path="/levels" element={<Navigate to="/tenses" replace />} />
         <Route path="/play/:levelId" element={<PlayLevelPage />} />
+        <Route path="/play/:levelId/review/:attemptId" element={<LevelAttemptReviewPage />} />
         <Route path="/todos" element={<TodoPage />} />
         <Route path="/leaderboard" element={<LeaderboardPage />} />
         <Route path="/profile" element={<ProfilePage />} />

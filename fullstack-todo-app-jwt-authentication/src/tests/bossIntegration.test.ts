@@ -139,9 +139,9 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
     const question = await prisma.question.create({ data: { levelId: levelIds[0], order: 1, type: 'MULTIPLE_CHOICE', prompt: 'Q', payload: { options: ['a', 'b'] }, correctAnswer: 1 } });
     const input = { levelId: levelIds[0], answers: [{ questionId: question.id, answer: 1 }] };
     const results = await Promise.all([levelService.submitLevel(userId, input), levelService.submitLevel(userId, input)]);
-    expect(results.map(r => r.coinAwarded).sort()).toEqual([0, 50]);
-    expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(50);
-    expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(1);
+    expect(results.map(r => r.coinAwarded).sort()).toEqual([0, 0]);
+    expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(0);
+    expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(0);
   });
 
   it('creates ten snapshots, exactly two per source, resumes, hides answers and enforces ownership', async () => {
@@ -227,12 +227,15 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
   it.each([[6, false, 0, 40], [7, true, 1, 0], [8, true, 2, 0], [9, true, 3, 0], [10, true, 3, 0]])('grades %i/10 with correct pass, stars and final HP', async (score, passed, stars, hp) => {
     await passSources();
     const { last } = await finish(score as number);
-    expect(last.result).toMatchObject({ score, passed, stars, bossHp: hp });
+    expect(last.result).toMatchObject({ score, passed, stars, bossHp: hp, coinAwarded: score === 10 ? 60 : 0 });
     const progress = await prisma.bossProgress.findUniqueOrThrow({ where: { userId_bossId: { userId, bossId } } });
     expect(progress.bestScore).toBe(score);
     expect(progress.bestStars).toBe(stars);
     expect(Boolean(progress.passedAt)).toBe(passed);
     expect(await new ProgressionService().levelUnlocked(userId, { tenseId, order: 6 })).toBe(passed);
+    expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(score === 10 ? 60 : 0);
+    expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(score === 10 ? 1 : 0);
+    expect(await prisma.coinConquestClaim.count({ where: { userId, targetType: 'BOSS' } })).toBe(score === 10 ? 1 : 0);
   });
 
   it('concurrent final retries update one result and preserve best progress', async () => {
@@ -249,6 +252,18 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
     expect(a.result).toEqual(b.result);
     expect(await prisma.bossProgress.count({ where: { userId, bossId } })).toBe(1);
     expect((await prisma.bossAttempt.findUniqueOrThrow({ where: { id: attempt.id } })).correctCount).toBe(10);
+    expect(a.result).toMatchObject({ coinAwarded: 60, coinReason: 'FIRST_PERFECT' });
+    expect((await service.getAttempt(userId, attempt.id)).result).toEqual(a.result);
+    expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(60);
+    expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(1);
+  });
+
+  it('awards Boss Coin after a prior 7/10 and never pays a replay', async () => {
+    await passSources();
+    expect((await finish(7)).last.result).toMatchObject({ coinAwarded: 0, coinReason: 'NOT_PERFECT' });
+    expect((await finish(10)).last.result).toMatchObject({ coinAwarded: 60, coinReason: 'FIRST_PERFECT' });
+    expect((await finish(10)).last.result).toMatchObject({ coinAwarded: 0, coinReason: 'ALREADY_CLAIMED' });
+    expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(60);
   });
 
   it('allows unlimited retries while preserving the best passed result', async () => {

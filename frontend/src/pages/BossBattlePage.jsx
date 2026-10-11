@@ -7,6 +7,7 @@ import BossIntro from "../components/boss/BossIntro";
 import BossResult from "../components/boss/BossResult";
 import { canConfirmAnswer } from "../components/boss/BattleQuestion";
 import { getErrorMessage } from "../services/api";
+import { useAuth } from "../hooks/useAuth";
 import { fetchBoss, fetchBossAttempt, startBossAttempt, submitBossAnswer } from "../services/bossService";
 import "../components/boss/boss.css";
 
@@ -18,6 +19,8 @@ const forgetAttempt = (bossId) => { try { sessionStorage.removeItem(storageKey(b
 export default function BossBattlePage() {
   const { bossId = "" } = useParams();
   const navigate = useNavigate();
+  const { user, refreshUser } = useAuth();
+  const creditedAttempt = useRef(null);
   const [boss, setBoss] = useState(null);
   const [attempt, setAttempt] = useState(null);
   const [phase, setPhase] = useState("loading");
@@ -156,6 +159,10 @@ export default function BossBattlePage() {
       }, 1050);
 
       if (graded.result) {
+        if (graded.result.coinAwarded > 0 && creditedAttempt.current !== attempt.id) {
+          creditedAttempt.current = attempt.id;
+          if (user) refreshUser({ ...user, coinBalance: (user.coinBalance ?? 0) + graded.result.coinAwarded });
+        }
         setResult(graded.result);
         if (graded.result.passed) {
           schedule(() => {

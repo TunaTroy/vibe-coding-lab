@@ -77,7 +77,7 @@ export class LevelService {
         name: (level as any).name ?? "",
         isBoss: (level as any).isBoss ?? false,
         passScore: level.passScore,
-        coinReward: level.coinReward,
+        coinReward: 0,
       },
       questions: questionsWithoutAnswer,
     };
@@ -160,7 +160,7 @@ export class LevelService {
         // User has played before
         if (!existingProgress.passedAt && score >= level.passScore) {
           // First time passing
-          coinAwarded = level.coinReward;
+          coinAwarded = 0;
           passedAt = new Date();
         } else {
           // Already passed or didn't pass this time
@@ -192,7 +192,7 @@ export class LevelService {
       } else {
         // First time playing
         if (score >= level.passScore) {
-          coinAwarded = level.coinReward;
+          coinAwarded = 0;
           passedAt = new Date();
         }
 
@@ -205,16 +205,7 @@ export class LevelService {
         });
       }
 
-      // Step 6: Insert CoinTransaction if coin awarded
-      if (coinAwarded > 0) {
-        await repository.createCoinTransaction({
-          userId,
-          amount: coinAwarded,
-          reason: `Completed Level ${level.order}`,
-        });
-
-        await repository.updateUserCoinBalance(userId, coinAwarded);
-      }
+      // Teaching-only legacy submissions cannot claim conquest rewards.
 
       // Step 7: Return result with correct answers (only after grading)
       return {
@@ -242,13 +233,14 @@ export class LevelService {
     const levels = tenseId
       ? allLevels.filter((l: any) => l.tenseId === tenseId)
       : allLevels;
+    const visibleLevels = levels.filter((l: any) => l.tense.code !== 'PRESENT_SIMPLE' || l.order <= 5);
 
     const userProgress =
       await this.levelRepository.findAllLevelProgressByUserId(userId);
-    const tenseIds = [...new Set(levels.map(level => level.tenseId))];
+    const tenseIds = [...new Set(visibleLevels.map(level => level.tenseId))];
     const bosses = await prisma.bossCheckpoint.findMany({ where: { tenseId: { in: tenseIds }, published: true } });
     const bossProgress = await prisma.bossProgress.findMany({ where: { userId, bossId: { in: bosses.map(b => b.id) } } });
-    const levelByOrder = new Map(levels.map(level => [`${level.tenseId}:${level.order}`, level]));
+    const levelByOrder = new Map(visibleLevels.map(level => [`${level.tenseId}:${level.order}`, level]));
     const bossByGroup = new Map(bosses.map(boss => [`${boss.tenseId}:${boss.groupIndex}`, boss]));
     const passedBosses = new Set(bossProgress.filter(p => p.passedAt).map(p => p.bossId));
 
@@ -260,7 +252,7 @@ export class LevelService {
     // Calculate isUnlocked for each level
     // Level 1 is always unlocked
     // Level > 1 is unlocked if previous level has passedAt
-    const levelsWithProgress: LevelWithProgress[] = levels.map((level: any) => {
+    const levelsWithProgress: LevelWithProgress[] = visibleLevels.map((level: any) => {
       const progress = progressMap.get(level.id);
       const starsEarned = progress?.stars || 0;
 

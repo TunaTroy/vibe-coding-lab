@@ -96,6 +96,7 @@ const L5 = [
    - Mỗi row tự mang `type`; builder đọc row.type để dựng payload.
    - correctAnswer CHỈ string / number / mảng phẳng — KHÔNG object.
 -------------------------------------------------------------------- */
+// Historical Level 6 content is retained for reference; the seed no longer writes it.
 const L6_REVIEW = [
   // --- Dễ (khởi động) ---
   { type: QuestionType.MULTIPLE_CHOICE, prompt: 'She ___ to school every day.', options: ['go', 'goes', 'going', 'went'], correctAnswer: 1, hint: 'Chủ ngữ số ít (she) → động từ thêm -s/-es.' },
@@ -190,7 +191,7 @@ const LEVELS = [
   { order: 3, name: 'Nối Câu', type: QuestionType.MATCHING, questions: buildQuestions(QuestionType.MATCHING, L3) },
   { order: 4, name: 'Điền Đoạn Văn', type: QuestionType.CLOZE, questions: buildQuestions(QuestionType.CLOZE, L4) },
   { order: 5, name: 'Đúng / Sai / Không Đề Cập', type: QuestionType.TRUE_FALSE_NOT_GIVEN, questions: buildQuestions(QuestionType.TRUE_FALSE_NOT_GIVEN, L5) },
-  { order: 6, name: 'Ôn Tập Tổng Hợp', type: null, isBoss: false, passScore: 70, coinReward: 50, questions: buildMixedQuestions(L6_REVIEW) },
+  // Legacy Level 6 remains in the database; new curriculum ends at BossCheckpoint.
 ];
 
 async function main() {
@@ -258,14 +259,15 @@ async function main() {
     // Preserve question IDs so a learner's open normal level is not invalidated by reseeding.
     const existingQuestions = await prisma.question.findMany({ where: { levelId: level.id } });
     const positions = new Set(existingQuestions.map(question => question.order));
-    if (positions.size !== existingQuestions.length || existingQuestions.some(question => question.order < 1 || question.order > def.questions.length)) {
+    if (positions.size !== existingQuestions.length || existingQuestions.some(question => question.order < 1)) {
       throw new Error(`Level ${def.order} has unexpected question positions; refusing to reseed destructively.`);
     }
     for (const q of def.questions) {
       const existing = existingQuestions.find(question => question.order === q.order);
-      const data = { type: q.type, prompt: q.prompt, payload: q.payload, correctAnswer: q.correctAnswer };
+      const data = { type: q.type, prompt: q.prompt, payload: q.payload, correctAnswer: q.correctAnswer, code: `ps-l${def.order}-${q.order}` };
       if (existing) {
-        await prisma.question.update({ where: { id: existing.id }, data });
+        // Never overwrite editorially reviewed content on a later seed run.
+        if (!existing.reviewedAt && !existing.published) await prisma.question.update({ where: { id: existing.id }, data });
       } else {
         await prisma.question.create({ data: { levelId: level.id, order: q.order, ...data } });
       }
