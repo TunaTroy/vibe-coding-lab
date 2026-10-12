@@ -1,0 +1,244 @@
+{
+  "id": "cmv5ot6ea0004y53zfszkuekq",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmt78ayzk00038jkj21e8qsxi",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 1,
+    "name": "Trắc Nghiệm",
+    "passScore": 70,
+    "coinReward": 10
+  },
+  "questions": [
+    {
+      "id": "cmv5ot6ea0006y53zplnrlbz1",
+      "questionId": "cmv2gn2am0026ybbvn2bh67ft",
+      "position": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "___ your brother and sister ___ breakfast at home?",
+      "payload": {
+        "options": [
+          "Do / eat",
+          "Do / eats",
+          "Does / eat",
+          "Does / eats"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Your brother and sister là hai người nên dùng Do; sau Do, eat giữ nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5ot6ea0007y53znn1uc4sf",
+      "questionId": "cmv2gn2a7000kybbvoeal8mrr",
+      "position": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My friends ___ in music class.",
+      "payload": {
+        "options": [
+          "sang",
+          "singing",
+          "sings",
+          "sing"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "My friends là chủ ngữ số nhiều nên dùng sing."
+      }
+    },
+    {
+      "id": "cmv5ot6ea0008y53zrx6bfbf8",
+      "questionId": "cmv2gn2ai001oybbvqe6nctzj",
+      "position": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "At school, one child ___ the door while the others ___ their books.",
+      "payload": {
+        "options": [
+          "open / reads",
+          "opens / read",
+          "open / read",
+          "opens / reads"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "One child là số ít nên dùng opens; the others chỉ nhiều bạn nên dùng read."
+      }
+    },
+    {
+      "id": "cmv5ot6ea0009y53zmlm3901e",
+      "questionId": "cmv2gn2ag001iybbv0vgbsmuc",
+      "position": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Our teacher ___ us new words every week.",
+      "payload": {
+        "options": [
+          "teaches",
+          "taught",
+          "teach",
+          "teaching"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Our teacher là một người; teach kết thúc bằng -ch nên thêm -es thành teaches."
+      }
+    },
+    {
+      "id": "cmv5ot6ea000ay53ze6z9z3cu",
+      "questionId": "cmv2gn2a9000oybbvsr7rnib4",
+      "position": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Mia ___ her hands before lunch.",
+      "payload": {
+        "options": [
+          "washed",
+          "wash",
+          "washing",
+          "washes"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Mia là chủ ngữ số ít; wash kết thúc bằng -sh nên thêm -es thành washes."
+      }
+    },
+    {
+      "id": "cmv5ot6ea000by53zwvnikps1",
+      "questionId": "cmv2gn2aa000uybbvbqj361r4",
+      "position": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ two pencils in my bag.",
+      "payload": {
+        "options": [
+          "have",
+          "has",
+          "having",
+          "had"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Với I ở thì hiện tại đơn, dùng have."
+      }
+    },
+    {
+      "id": "cmv5ot6ea000cy53zbybkk2ro",
+      "questionId": "cmv2gn2aj001sybbvkgemp5ud",
+      "position": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The books in Maya's bag ___ to her brother.",
+      "payload": {
+        "options": [
+          "belongs",
+          "belong",
+          "belonging",
+          "belonged"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "Chủ ngữ chính là the books, số nhiều; in Maya's bag chỉ vị trí, nên dùng belong."
+      }
+    },
+    {
+      "id": "cmv5ot6ea000dy53zn52kpiir",
+      "questionId": "cmv2gn2a40008ybbveqr1c12q",
+      "position": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ my teeth after breakfast.",
+      "payload": {
+        "options": [
+          "brushing",
+          "brushes",
+          "brushed",
+          "brush"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ I, động từ giữ dạng nguyên mẫu brush."
+      }
+    },
+    {
+      "id": "cmv5ot6ea000ey53z7f813ryt",
+      "questionId": "cmv2gn2ae001aybbv0bui7eab",
+      "position": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "A fish ___ in water.",
+      "payload": {
+        "options": [
+          "swam",
+          "swim",
+          "swims",
+          "swimming"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "A fish là chủ ngữ số ít; swim thêm -s thành swims."
+      }
+    },
+    {
+      "id": "cmv5ot6ea000fy53zr4b168m4",
+      "questionId": "cmv2gn2ad0014ybbvrelcevt5",
+      "position": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "We ___ not watch TV before school.",
+      "payload": {
+        "options": [
+          "is",
+          "are",
+          "does",
+          "do"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Với we, câu phủ định hiện tại đơn dùng do not rồi đến watch nguyên mẫu."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 10,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmv5ot6ea0006y53zplnrlbz1": 0,
+      "cmv5ot6ea0007y53znn1uc4sf": 3,
+      "cmv5ot6ea0008y53zrx6bfbf8": 1,
+      "cmv5ot6ea0009y53zmlm3901e": 0,
+      "cmv5ot6ea000ay53ze6z9z3cu": 3,
+      "cmv5ot6ea000by53zwvnikps1": 0,
+      "cmv5ot6ea000cy53zbybkk2ro": 1,
+      "cmv5ot6ea000dy53zn52kpiir": 3,
+      "cmv5ot6ea000ey53z7f813ryt": 2,
+      "cmv5ot6ea000fy53zr4b168m4": 3
+    }
+  }
+}

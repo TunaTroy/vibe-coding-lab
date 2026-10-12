@@ -1,0 +1,14 @@
+[
+  {
+    "command": "npm test",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run test:matching",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run build",
+    "exitCode": 0
+  }
+]

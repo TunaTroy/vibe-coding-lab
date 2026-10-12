@@ -1,0 +1,5 @@
+{
+  "malformedSegmentPassesReadinessButSnapshotRejects": true,
+  "duplicateTokenTextPassesBoth": true,
+  "scope": "Synthetic in-memory corruptions only; approved draft was not changed and passes stronger checks."
+}

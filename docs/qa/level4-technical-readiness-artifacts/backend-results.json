@@ -1,0 +1,128 @@
+{
+  "scope": "real Express routes/auth/controllers/services with an in-memory Prisma substitute; no database module or real credentials",
+  "checks": [
+    {
+      "id": "legacy-gate-test",
+      "status": "PASS",
+      "details": {
+        "NODE_ENV": "test",
+        "ENABLE_PRESENT_SIMPLE_TEACHING_FALLBACK": "false"
+      }
+    },
+    {
+      "id": "legacy-gate-production",
+      "status": "PASS",
+      "details": {
+        "NODE_ENV": "production",
+        "ENABLE_PRESENT_SIMPLE_TEACHING_FALLBACK": "true"
+      }
+    },
+    {
+      "id": "legacy-pre-submit-explanation-leak",
+      "status": "FAIL",
+      "details": {
+        "severity": "CRITICAL",
+        "authenticatedRole": "STUDENT",
+        "ordinaryUnlockedLearner": true,
+        "httpStatus": 200,
+        "rows": 50,
+        "unpublishedTeachingRows": 10,
+        "topLevelCorrectAnswerAbsent": true,
+        "explanationAndMetadataExposed": true,
+        "reconstructedM08Key": [
+          1,
+          5,
+          2
+        ],
+        "requires": "nonproduction and teaching fallback true",
+        "liveDeployment": "NOT TESTED"
+      }
+    },
+    {
+      "id": "normal-auth-ownership-validation-privacy",
+      "status": "PASS",
+      "details": {
+        "unauthed": 401,
+        "foreignAttempt": 404,
+        "lockedLevel": 403,
+        "incompleteSubmit": 400,
+        "invalidAnswers": 7,
+        "quota": {
+          "EASY": 2,
+          "MEDIUM": 4,
+          "HARD": 4
+        },
+        "blanks": 32,
+        "resumeStable": true
+      }
+    },
+    {
+      "id": "legacy-submit-key-oracle",
+      "status": "FAIL",
+      "details": {
+        "severity": "CRITICAL",
+        "httpStatus": 200,
+        "returnedKeys": 50,
+        "submittedArrays": "empty",
+        "activeNormalAttemptStatus": "ACTIVE",
+        "coinAwarded": 0
+      }
+    },
+    {
+      "id": "whole-passage-score-and-completed-review",
+      "status": "PASS",
+      "details": {
+        "correctBlanks": 31,
+        "totalBlanks": 32,
+        "correctPassages": 9,
+        "score": 90,
+        "coins": 0,
+        "postCompleteMutation": 409
+      }
+    },
+    {
+      "id": "coin-contract",
+      "status": "PASS",
+      "details": {
+        "firstPerfect": 30,
+        "replayPerfect": 0,
+        "nonPerfect": 0,
+        "note": "real reward code with in-memory transaction/unique-claim fake; database race/rollback NOT TESTED"
+      }
+    },
+    {
+      "id": "unpublished-fallback-path",
+      "status": "PASS",
+      "details": {
+        "disabledGate": 409,
+        "enabledFallback": 200,
+        "teachingQuestions": 10,
+        "sanitized": true,
+        "quotaNotEnforcedForTeachingFallback": true,
+        "coins": 0
+      }
+    },
+    {
+      "id": "cloze-shuffle-remap",
+      "status": "PASS",
+      "details": {
+        "snapshots": 4000,
+        "segmentOrderPreserved": true
+      }
+    }
+  ],
+  "imports": {
+    "fullstack-todo-app-jwt-authentication/src/routes/levelRoutes.ts": "0822ecdfd66ede4c093ccce90d6910e9a3a1385c98acefb20594fab5c15758e8",
+    "fullstack-todo-app-jwt-authentication/src/controllers/levelController.ts": "810e0e656514b350296d987a4816b7e795849364a70ee05ba46bedfb8d74028f",
+    "fullstack-todo-app-jwt-authentication/src/validators/authValidators.ts": "cffb8de35e4225a4a8d44c9469aa293525b7e57404afca8b6215cddf2e9b4ae2",
+    "fullstack-todo-app-jwt-authentication/src/middleware/requireAuth.ts": "2f830d9497135e7905190c603b7eb840849622a9f25838cd3c95ad5ec2adca3f",
+    "fullstack-todo-app-jwt-authentication/src/repositories/levelRepository.ts": "53b8afe602a13db371bbb755cf32cda6f6a2dc5e81068aeb339329042c8e3cd2",
+    "fullstack-todo-app-jwt-authentication/src/services/levelService.ts": "c2da1612e2c8e2d812a5c00267639e7aeab306e67155b57f62fd0f5532648481",
+    "fullstack-todo-app-jwt-authentication/src/services/progressionService.ts": "395b9969abbfa6aa725debb7d6fd7c5022bbe8fb0c14df8d26d2d7bffd53b481",
+    "fullstack-todo-app-jwt-authentication/src/controllers/levelAttemptController.ts": "c50b2d7ad422ec7ae9fe28d35637bf233108f10aec4c23dc16dfd775796776b9",
+    "fullstack-todo-app-jwt-authentication/src/services/levelAttemptService.ts": "8a5e01d13efa53702331dd482c8b6f22029ebf6b083a41329788f148e7e747ac",
+    "fullstack-todo-app-jwt-authentication/src/services/coinRewardService.ts": "c738b3d0d52fa2dd4fa263938c8929d07622c4439ded3a846a7922e6525fa34b",
+    "fullstack-todo-app-jwt-authentication/src/services/fillBlankGrading.ts": "623233975ed756c9a771966c29eb34c00260c25b1262a01ff72b468a343912d5"
+  },
+  "draftSha256": "bddf5582599f147efcbed120d7fff0b0adffb7e7203ac44dcf5e364eb93357a7"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "LOGIN-privacy",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "T-rapid",
+    "result": "PASS",
+    "notes": "Double-clicking a right option makes one assignment; no accidental move to the automatically selected next sentence.",
+    "evidence": [
+      "rapid-one-assignment.png"
+    ]
+  },
+  {
+    "id": "P-stale-shuffle",
+    "result": "PASS",
+    "notes": "Browser storage fault injection: a draft bound to different right-option order is discarded after validating the unchanged server snapshot.",
+    "evidence": []
+  },
+  {
+    "id": "P-logout",
+    "result": "PASS",
+    "notes": "Logout in another tab clears persisted drafts and removes the stale learner screen in this tab.",
+    "evidence": [
+      "logout-clears-draft.png"
+    ]
+  },
+  {
+    "id": "P-account",
+    "result": "PASS",
+    "notes": "A second disposable account has no prior learner draft and cannot open locked Level 3.",
+    "evidence": [
+      "other-account-locked.png"
+    ]
+  },
+  {
+    "id": "P-ownership",
+    "result": "PASS",
+    "notes": "Second account cannot read the first account’s completed attempt/review.",
+    "evidence": [
+      "other-account-review-denied.png"
+    ]
+  },
+  {
+    "id": "P-relogin",
+    "result": "PASS",
+    "notes": "Returning to the original account resumes its attempt but does not resurrect the discarded logout draft.",
+    "evidence": []
+  },
+  {
+    "id": "P-old-review",
+    "result": "PASS",
+    "notes": "Opening an older completed review preserves the current active attempt’s draft.",
+    "evidence": []
+  },
+  {
+    "id": "P-completed",
+    "result": "PASS",
+    "notes": "Completed attempt has no draft/edit controls, accurate review and +0 repeated Coin.",
+    "evidence": []
+  },
+  {
+    "id": "I-progression",
+    "result": "PASS",
+    "notes": "Level 4 remains unlocked by the prior Level 3 pass; Level 5/Boss stay locked and were not started.",
+    "evidence": [
+      "journey-final.png"
+    ]
+  }
+]

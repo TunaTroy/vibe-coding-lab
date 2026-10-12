@@ -1,0 +1,60 @@
+// Actual React component interaction checks in installed Chrome; no API/DB.
+const fs = require('fs');
+const path = require('path');
+const { spawnSync } = require('child_process');
+const { pathToFileURL } = require('url');
+const { buildSync } = require('esbuild');
+const frontend = path.resolve(__dirname, '..');
+const output = path.resolve(frontend, '../.local-backups/matching-ux-components');
+fs.mkdirSync(output, { recursive: true });
+const source = String.raw`
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { flushSync } from 'react-dom';
+import Matching from './src/components/quiz/type/MatchingQuestion.jsx';
+import Review from './src/components/quiz/AnswerReviewQuestion.jsx';
+import { syncMatchingDraftUser, readMatchingDraft, writeMatchingDraft, reconcileMatchingDrafts } from './src/services/matchingDrafts.js';
+const container=document.getElementById('root'), root=createRoot(container), checks=[];
+const q={id:'q',type:'MATCHING',prompt:'Four pairs',answer:null,payload:{left:['L2','L4','L1','L3'],right:['R3','R1','R4','R2']}};
+const attempt={id:'a',status:'ACTIVE',teachingFallback:false,level:{id:'l',order:3},questions:[q]};
+const expected=[3,2,1,0];
+let picks, commits=0, release;
+const assert=(value,message)=>{if(!value)throw Error(message);};
+const render=node=>flushSync(()=>root.render(node));
+const left=i=>container.querySelector('[data-matching-left="'+i+'"]');
+const right=i=>container.querySelector('[data-matching-right="'+i+'"]');
+const confirm=()=>[...container.querySelectorAll('button')].find(b=>b.textContent==='Chốt đáp án');
+const click=button=>flushSync(()=>button.click());
+const options={onDraftChange:value=>{picks=value;}};
+const mount=(props={})=>{render(null);render(<Matching question={q} matchingInteraction={options} onSelect={()=>{commits++;}} {...props}/>);};
+const full=()=>expected.forEach((answer,i)=>{click(left(i));click(right(answer));});
+const check=(name,fn)=>{fn();checks.push(name);};
+(async()=>{
+ try {
+  check('fourth choice remains editable without saving',()=>{mount();full();assert(commits===0,'Premature save');assert([...container.querySelectorAll('[data-matching-left]')].every(b=>!b.disabled),'Auto lock');assert(!confirm().disabled,'Not ready');});
+  check('correct final pair after complete; used option clears previous owner',()=>{click(left(3));click(right(3));assert(picks[0]===null&&picks[3]===3,'Move failed');assert(container.textContent.includes('Đã chuyển đáp án'),'No move feedback');click(left(3));click(right(0));click(left(0));click(right(3));assert(JSON.stringify(picks)===JSON.stringify(expected),'Correction failed');});
+  check('edit first pair and clear earlier selection',()=>{click(left(0));click(right(1));assert(picks[2]===null,'Duplicate remained');click(container.querySelector('[aria-label="Xóa ghép câu 1"]'));assert(picks[0]===null,'Clear failed');assert(confirm().disabled,'Incomplete confirmation');click(left(0));click(right(3));click(left(2));click(right(1));});
+  check('rapid same-turn repeated input preserves valid unique indexes',()=>{mount();flushSync(()=>{right(0).click();right(0).click();right(0).click();});const assigned=picks.filter(n=>n!==null);assert(new Set(assigned).size===assigned.length,'Rapid duplicate');assert(picks.length===4,'Bad length');});
+  check('double-click second event does not move the newly assigned option',()=>{mount();click(right(0));flushSync(()=>right(0).dispatchEvent(new MouseEvent('click',{bubbles:true,detail:2})));assert(picks[0]===0&&picks[1]===null,'Double-click moved pair');});
+  check('incomplete selection cannot confirm',()=>{mount();click(right(0));click(confirm());assert(commits===0,'Incomplete save');});
+  check('draft survives component remount with exact shuffled snapshot',()=>{syncMatchingDraftUser('u');mount({matchingInteraction:{onDraftChange:p=>writeMatchingDraft('u',attempt,q,p)}});click(right(3));render(null);reconcileMatchingDrafts('u',attempt);mount({matchingInteraction:{...options,initialDraft:readMatchingDraft('u',attempt,q)}});assert(left(0).textContent.includes('R2'),'Draft not restored');});
+  check('snapshot changes discard stale component draft',()=>{const changed={...q,payload:{...q.payload,right:[...q.payload.right].reverse()}};assert(readMatchingDraft('u',attempt,changed)===null,'Stale shuffled indexes');});
+  check('confirmation sends once while pending',()=>{mount({onSelect:()=>{commits++;return new Promise(resolve=>{release=resolve;});}});full();flushSync(()=>{confirm().click();confirm().click();});assert(commits===1,'Repeated save');assert([...container.querySelectorAll('[data-matching-left]')].every(b=>b.disabled),'Pending edits');});
+  release();await Promise.resolve();await Promise.resolve();
+  check('confirmed answer locks only when parent confirms save',()=>{render(<Matching question={q} selected={expected} locked matchingInteraction={options} onSelect={()=>{commits++;}}/>);assert([...container.querySelectorAll('[data-matching-left]')].every(b=>b.disabled),'Confirmed editable');assert(!confirm(),'Confirmed action remains');});
+  check('legacy Boss draft still supports many-to-one',()=>{mount({question:{...q,payload:{left:['I','He','We','She'],right:['go','goes']}},matchingInteraction:null,draftMode:true,onSelect:value=>{picks=value;}});[0,1,0,1].forEach(n=>click(right(n)));assert(JSON.stringify(picks)==='[0,1,0,1]','Legacy changed');});
+  check('historical duplicate answer remains readable and locked',()=>{mount({selected:[0,1,0,1],locked:true});assert(left(2).textContent.includes(q.payload.right[0]),'Historical label lost');});
+  check('no answer key or explanation rendered before submission',()=>{mount({question:{...q,correctAnswer:expected,payload:{...q.payload,explanation:'PRIVATE KEY'}}});assert(!container.textContent.includes('PRIVATE KEY'),'Leak');});
+  check('completed review uses snapshot labels and shows submitted choices',()=>{render(<Review question={{...q,answer:[2,3,1,0],position:1,review:{correctAnswer:expected,isCorrect:false,explanation:'Giải thích đã hoàn thành.'}}}/>);expected.forEach((n,i)=>assert(container.textContent.includes(q.payload.left[i]+' → '+q.payload.right[n]),'Review wrong'));assert(container.textContent.includes('Câu trả lời của em'),'Missing learner choices');});
+  document.body.dataset.result='PASS';document.body.dataset.count=checks.length;
+  document.getElementById('results').textContent=JSON.stringify({checks});
+ } catch(e){document.body.dataset.result='FAIL';document.getElementById('results').textContent=String(e.stack);}
+})();
+`;
+const bundle=buildSync({stdin:{contents:source,resolveDir:frontend,loader:'jsx'},bundle:true,write:false,jsx:'automatic'});
+const html=path.join(output,'test.html');
+fs.writeFileSync(html,'<!doctype html><meta charset="utf-8"><body><div id="root"></div><pre id="results"></pre><script>'+bundle.outputFiles[0].text.replace(/<\/script/gi,'<\\/script')+'</script></body>');
+const result=spawnSync(process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless','--disable-gpu','--no-first-run','--user-data-dir='+path.join(output,'profile'),'--virtual-time-budget=3000','--dump-dom',pathToFileURL(html).href],{encoding:'utf8',windowsHide:true,timeout:30000,maxBuffer:8*1024*1024});
+fs.writeFileSync(path.join(output,'result.html'),result.stdout||'');
+if(result.status!==0||!result.stdout.includes('data-result="PASS"'))throw Error('Chrome component tests failed: '+(result.stdout.match(/<pre id="results">([\s\S]*?)<\/pre>/)?.[1]||result.stderr));
+console.log('PASS Chrome React component interaction: '+result.stdout.match(/data-count="(\d+)"/)[1]+' checks.');

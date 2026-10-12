@@ -1,0 +1,3475 @@
+[
+  {
+    "at": "2026-10-12T20:42:13.164Z",
+    "method": "GET",
+    "path": "/login",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.177Z",
+    "method": "GET",
+    "path": "/src/main.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.178Z",
+    "method": "GET",
+    "path": "/@vite/client",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.178Z",
+    "method": "GET",
+    "path": "/@react-refresh",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.181Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.182Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.182Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-dom_client.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.183Z",
+    "method": "GET",
+    "path": "/src/app/App.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.184Z",
+    "method": "GET",
+    "path": "/node_modules/vite/dist/client/env.mjs",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.184Z",
+    "method": "GET",
+    "path": "/src/hooks/useAuth.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.185Z",
+    "method": "GET",
+    "path": "/src/index.css",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.186Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-I4MZPW7S.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.195Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-router-dom.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.196Z",
+    "method": "GET",
+    "path": "/src/components/layout/AuthenticatedLayout.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.196Z",
+    "method": "GET",
+    "path": "/src/pages/LeaderboardPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.197Z",
+    "method": "GET",
+    "path": "/src/pages/HomePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.197Z",
+    "method": "GET",
+    "path": "/src/pages/LoginPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.198Z",
+    "method": "GET",
+    "path": "/src/pages/LevelSelectPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.198Z",
+    "method": "GET",
+    "path": "/src/pages/NotFoundPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/ProfilePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/RegisterPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/LevelAttemptReviewPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/PlayLevelPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/TodoPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/TenseSelectPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.199Z",
+    "method": "GET",
+    "path": "/src/pages/WarModePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.200Z",
+    "method": "GET",
+    "path": "/src/services/matchingDrafts.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.200Z",
+    "method": "GET",
+    "path": "/src/pages/ShopPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.200Z",
+    "method": "GET",
+    "path": "/src/services/authService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.200Z",
+    "method": "GET",
+    "path": "/src/pages/BossBattlePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.209Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-XPR23Y44.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.234Z",
+    "method": "GET",
+    "path": "/src/components/layout/SidebarNav.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/components/layout/TopBar.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/components/ui/Button.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/services/leaderboardService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/components/layout/PageShell.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/components/home/LeaderboardWidget.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/services/api.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/components/home/StudyModeCard.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.235Z",
+    "method": "GET",
+    "path": "/src/components/home/UpcomingFeatures.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.239Z",
+    "method": "GET",
+    "path": "/src/components/ui/Card.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.239Z",
+    "method": "GET",
+    "path": "/src/services/levelService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.239Z",
+    "method": "GET",
+    "path": "/src/components/ui/Reveal.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.239Z",
+    "method": "GET",
+    "path": "/src/components/ui/GoogleLoginButton.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/quiz/answerReview.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/quiz/QuestionRenderer.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/todos/TodoList.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/services/bossService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/ui/ResultModal.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossJourneyNode.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/quiz/AnswerReviewQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/ui/Input.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/home/RankingPanel.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/services/todoService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/home/LearningProgress.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossArena.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossCharacter.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossIntro.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossResult.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/boss/boss.css",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.240Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/ClozeQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/FillBlankQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/services/coinReason.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleFeedback.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleHUD.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:13.241Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MatchingQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/css2",
+    "error": "net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "https://fonts.googleapis.com/css2",
+    "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "at": "2026-10-12T20:42:19.343Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 401
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "http://localhost:4100/auth/me",
+    "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  },
+  {
+    "at": "2026-10-12T20:42:19.343Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 401
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "http://localhost:4100/auth/me",
+    "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  },
+  {
+    "at": "2026-10-12T20:42:19.382Z",
+    "method": "GET",
+    "path": "/image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='2'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'%20opacity='0.7'/%3E%3C/svg%3E",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.477Z",
+    "method": "POST",
+    "path": "/auth/login",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.542Z",
+    "method": "GET",
+    "path": "/api/leaderboard/",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.543Z",
+    "method": "GET",
+    "path": "/api/tenses/",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.543Z",
+    "method": "GET",
+    "path": "/api/levels/",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.544Z",
+    "method": "GET",
+    "path": "/api/leaderboard/",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.544Z",
+    "method": "GET",
+    "path": "/api/tenses/",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.549Z",
+    "method": "GET",
+    "path": "/api/levels/",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.606Z",
+    "method": "GET",
+    "path": "/tenses/cmt78ayze00018jkjsjm3u4j9/levels",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/css2",
+    "error": "net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "https://fonts.googleapis.com/css2",
+    "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "at": "2026-10-12T20:42:20.624Z",
+    "method": "GET",
+    "path": "/@vite/client",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.624Z",
+    "method": "GET",
+    "path": "/src/main.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-dom_client.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-router-dom.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/@react-refresh",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-I4MZPW7S.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-XPR23Y44.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.629Z",
+    "method": "GET",
+    "path": "/node_modules/vite/dist/client/env.mjs",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.632Z",
+    "method": "GET",
+    "path": "/src/app/App.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.633Z",
+    "method": "GET",
+    "path": "/src/hooks/useAuth.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.633Z",
+    "method": "GET",
+    "path": "/src/index.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.677Z",
+    "method": "GET",
+    "path": "/src/components/layout/AuthenticatedLayout.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.677Z",
+    "method": "GET",
+    "path": "/src/pages/HomePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/LeaderboardPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/LevelSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/LoginPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/NotFoundPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/PlayLevelPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/LevelAttemptReviewPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/ProfilePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/RegisterPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/ShopPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/TenseSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/TodoPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.684Z",
+    "method": "GET",
+    "path": "/src/pages/WarModePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/pages/BossBattlePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/services/authService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/services/matchingDrafts.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/components/layout/SidebarNav.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/components/layout/TopBar.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/components/layout/PageShell.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/components/home/LeaderboardWidget.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/components/home/LearningProgress.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.685Z",
+    "method": "GET",
+    "path": "/src/components/home/StudyModeCard.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/home/UpcomingFeatures.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/services/leaderboardService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/services/levelService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/home/RankingPanel.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/ui/Button.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/services/api.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/ui/Card.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/ui/Reveal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/services/bossService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossJourneyNode.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/ui/GoogleLoginButton.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/ui/Input.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/quiz/QuestionRenderer.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/quiz/answerReview.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/ui/ResultModal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/quiz/AnswerReviewQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/todos/TodoList.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/services/todoService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossArena.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossCharacter.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.694Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossIntro.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossResult.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/boss/boss.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/ClozeQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/FillBlankQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MatchingQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.695Z",
+    "method": "GET",
+    "path": "/src/services/coinReason.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.698Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleFeedback.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.698Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleHUD.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:20.699Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.699Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.718Z",
+    "method": "GET",
+    "path": "/tenses/cmt78ayze00018jkjsjm3u4j9/image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='2'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'%20opacity='0.7'/%3E%3C/svg%3E",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.719Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.726Z",
+    "method": "GET",
+    "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.726Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.728Z",
+    "method": "GET",
+    "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:20.918Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:20.941Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:23.182Z",
+    "method": "GET",
+    "path": "/play/cmtejaj2x000dwmnk8p2svrja",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/css2",
+    "error": "net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "https://fonts.googleapis.com/css2",
+    "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "at": "2026-10-12T20:42:23.197Z",
+    "method": "GET",
+    "path": "/@vite/client",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.197Z",
+    "method": "GET",
+    "path": "/src/main.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.199Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.199Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.199Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-dom_client.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.200Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-router-dom.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.200Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-I4MZPW7S.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.200Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-XPR23Y44.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.200Z",
+    "method": "GET",
+    "path": "/@react-refresh",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.201Z",
+    "method": "GET",
+    "path": "/node_modules/vite/dist/client/env.mjs",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.201Z",
+    "method": "GET",
+    "path": "/src/app/App.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.202Z",
+    "method": "GET",
+    "path": "/src/hooks/useAuth.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.202Z",
+    "method": "GET",
+    "path": "/src/index.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.254Z",
+    "method": "GET",
+    "path": "/src/components/layout/AuthenticatedLayout.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/HomePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/LeaderboardPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/LevelSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/LoginPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/NotFoundPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/PlayLevelPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/LevelAttemptReviewPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.268Z",
+    "method": "GET",
+    "path": "/src/pages/ProfilePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/pages/RegisterPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/pages/ShopPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/pages/TenseSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/pages/TodoPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/pages/WarModePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/pages/BossBattlePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/services/authService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/services/matchingDrafts.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/components/layout/SidebarNav.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/components/layout/TopBar.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.269Z",
+    "method": "GET",
+    "path": "/src/components/layout/PageShell.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/home/LeaderboardWidget.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/home/LearningProgress.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/home/StudyModeCard.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/home/UpcomingFeatures.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/services/leaderboardService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/services/levelService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/home/RankingPanel.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/ui/Button.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/services/api.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/ui/Card.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/ui/Reveal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/services/bossService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.270Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossJourneyNode.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.280Z",
+    "method": "GET",
+    "path": "/src/components/ui/GoogleLoginButton.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.280Z",
+    "method": "GET",
+    "path": "/src/components/ui/Input.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.281Z",
+    "method": "GET",
+    "path": "/src/components/quiz/QuestionRenderer.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.281Z",
+    "method": "GET",
+    "path": "/src/components/quiz/answerReview.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.282Z",
+    "method": "GET",
+    "path": "/src/components/ui/ResultModal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.282Z",
+    "method": "GET",
+    "path": "/src/components/quiz/AnswerReviewQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.282Z",
+    "method": "GET",
+    "path": "/src/components/todos/TodoList.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.282Z",
+    "method": "GET",
+    "path": "/src/services/todoService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.286Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossArena.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.287Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossCharacter.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.287Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossIntro.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.287Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossResult.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/boss/boss.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/ClozeQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/FillBlankQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MatchingQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.288Z",
+    "method": "GET",
+    "path": "/src/services/coinReason.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.289Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleFeedback.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.289Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleHUD.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:23.301Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.301Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.304Z",
+    "method": "GET",
+    "path": "/favicon.svg",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.322Z",
+    "method": "GET",
+    "path": "/play/image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='2'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'%20opacity='0.7'/%3E%3C/svg%3E",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:23.339Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:23.360Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:24.605Z",
+    "method": "GET",
+    "path": "/play/cmtejaj2x000dwmnk8p2svrja",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/css2",
+    "error": "net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "https://fonts.googleapis.com/css2",
+    "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "at": "2026-10-12T20:42:24.615Z",
+    "method": "GET",
+    "path": "/@vite/client",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.615Z",
+    "method": "GET",
+    "path": "/src/main.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.617Z",
+    "method": "GET",
+    "path": "/@react-refresh",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.617Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.617Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.617Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-dom_client.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.617Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-router-dom.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.617Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-I4MZPW7S.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.618Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-XPR23Y44.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.618Z",
+    "method": "GET",
+    "path": "/node_modules/vite/dist/client/env.mjs",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.618Z",
+    "method": "GET",
+    "path": "/src/app/App.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.620Z",
+    "method": "GET",
+    "path": "/src/hooks/useAuth.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.653Z",
+    "method": "GET",
+    "path": "/src/index.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/components/layout/AuthenticatedLayout.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/HomePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/LeaderboardPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/LevelSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/LoginPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/NotFoundPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/PlayLevelPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/LevelAttemptReviewPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/ProfilePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/RegisterPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/ShopPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/TenseSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/TodoPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.657Z",
+    "method": "GET",
+    "path": "/src/pages/WarModePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/pages/BossBattlePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/services/authService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/services/matchingDrafts.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/layout/SidebarNav.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/layout/TopBar.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/layout/PageShell.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/home/LeaderboardWidget.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/home/LearningProgress.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/home/StudyModeCard.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/home/UpcomingFeatures.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/services/leaderboardService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/services/levelService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/home/RankingPanel.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/ui/Button.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/services/api.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/ui/Card.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/components/ui/Reveal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.658Z",
+    "method": "GET",
+    "path": "/src/services/bossService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossJourneyNode.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/ui/GoogleLoginButton.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/ui/Input.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/quiz/QuestionRenderer.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/quiz/answerReview.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/ui/ResultModal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/quiz/AnswerReviewQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/todos/TodoList.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/services/todoService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossArena.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossCharacter.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossIntro.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.660Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossResult.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/boss/boss.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/ClozeQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/FillBlankQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MatchingQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/services/coinReason.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleFeedback.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.663Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleHUD.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:24.667Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.670Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.675Z",
+    "method": "GET",
+    "path": "/favicon.svg",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.686Z",
+    "method": "GET",
+    "path": "/play/image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='2'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'%20opacity='0.7'/%3E%3C/svg%3E",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:24.683Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:24.688Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:25.854Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:25.856Z",
+    "method": "GET",
+    "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:25.858Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:25.858Z",
+    "method": "GET",
+    "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:25.940Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:25.950Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:29.732Z",
+    "method": "GET",
+    "path": "/play/cmtejaj2x000dwmnk8p2svrja",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/css2",
+    "error": "net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "https://fonts.googleapis.com/css2",
+    "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "at": "2026-10-12T20:42:29.741Z",
+    "method": "GET",
+    "path": "/@vite/client",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.746Z",
+    "method": "GET",
+    "path": "/src/main.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.746Z",
+    "method": "GET",
+    "path": "/@react-refresh",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-dom_client.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-router-dom.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-I4MZPW7S.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-XPR23Y44.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/node_modules/vite/dist/client/env.mjs",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/src/app/App.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/src/hooks/useAuth.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.749Z",
+    "method": "GET",
+    "path": "/src/index.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.790Z",
+    "method": "GET",
+    "path": "/src/components/layout/AuthenticatedLayout.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/HomePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/LeaderboardPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/LevelSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/LoginPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/NotFoundPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/PlayLevelPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/LevelAttemptReviewPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/ProfilePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/RegisterPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/ShopPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/TenseSelectPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/TodoPage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/WarModePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/pages/BossBattlePage.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/services/authService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/services/matchingDrafts.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/components/layout/SidebarNav.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/components/layout/TopBar.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/components/layout/PageShell.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.794Z",
+    "method": "GET",
+    "path": "/src/components/home/LeaderboardWidget.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.795Z",
+    "method": "GET",
+    "path": "/src/components/home/LearningProgress.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.795Z",
+    "method": "GET",
+    "path": "/src/components/home/StudyModeCard.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/home/UpcomingFeatures.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/services/leaderboardService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/services/levelService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/ui/Button.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/home/RankingPanel.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/services/api.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/ui/Card.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/ui/Reveal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/services/bossService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossJourneyNode.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/ui/GoogleLoginButton.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/ui/Input.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/quiz/QuestionRenderer.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/quiz/answerReview.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/quiz/AnswerReviewQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/ui/ResultModal.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/todos/TodoList.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/services/todoService.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossArena.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossCharacter.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossIntro.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossResult.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.798Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/boss/boss.css",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/ClozeQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/FillBlankQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MatchingQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/services/coinReason.js",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleFeedback.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.800Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleHUD.jsx",
+    "port": "4173",
+    "status": 304
+  },
+  {
+    "at": "2026-10-12T20:42:29.808Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.809Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.817Z",
+    "method": "GET",
+    "path": "/favicon.svg",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.821Z",
+    "method": "GET",
+    "path": "/play/image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='2'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'%20opacity='0.7'/%3E%3C/svg%3E",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:29.826Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:29.833Z",
+    "method": "POST",
+    "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "ACTIVE"
+  },
+  {
+    "at": "2026-10-12T20:42:30.843Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:34.290Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:35.618Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:36.925Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "error": "net::ERR_INTERNET_DISCONNECTED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "http://localhost:4100/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+  },
+  {
+    "at": "2026-10-12T20:42:39.965Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:41.986Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:43.764Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:45.564Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:47.397Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:49.198Z",
+    "method": "PUT",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:50.193Z",
+    "method": "POST",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/submit",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "COMPLETED"
+  },
+  {
+    "at": "2026-10-12T20:42:50.208Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "COMPLETED"
+  },
+  {
+    "at": "2026-10-12T20:42:51.276Z",
+    "method": "GET",
+    "path": "/play/cmtejaj2x000dwmnk8p2svrja",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "requestfailed",
+    "path": "/css2",
+    "error": "net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "https://fonts.googleapis.com/css2",
+    "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+  },
+  {
+    "at": "2026-10-12T20:42:51.289Z",
+    "method": "GET",
+    "path": "/src/main.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.289Z",
+    "method": "GET",
+    "path": "/@vite/client",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.289Z",
+    "method": "GET",
+    "path": "/@react-refresh",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.297Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.297Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-dom_client.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.297Z",
+    "method": "GET",
+    "path": "/src/hooks/useAuth.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.297Z",
+    "method": "GET",
+    "path": "/src/app/App.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.297Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.297Z",
+    "method": "GET",
+    "path": "/node_modules/vite/dist/client/env.mjs",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.298Z",
+    "method": "GET",
+    "path": "/src/index.css",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.303Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-I4MZPW7S.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.303Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/react-router-dom.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/HomePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/services/authService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/LevelSelectPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/components/layout/AuthenticatedLayout.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/LeaderboardPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/LoginPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/PlayLevelPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/ProfilePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/services/matchingDrafts.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/NotFoundPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/LevelAttemptReviewPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/ShopPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/WarModePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/RegisterPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/TenseSelectPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.330Z",
+    "method": "GET",
+    "path": "/src/pages/TodoPage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.331Z",
+    "method": "GET",
+    "path": "/src/pages/BossBattlePage.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.331Z",
+    "method": "GET",
+    "path": "/node_modules/.vite/deps/chunk-XPR23Y44.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.333Z",
+    "method": "GET",
+    "path": "/src/components/layout/PageShell.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.333Z",
+    "method": "GET",
+    "path": "/src/components/ui/Reveal.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.333Z",
+    "method": "GET",
+    "path": "/src/services/leaderboardService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.333Z",
+    "method": "GET",
+    "path": "/src/services/bossService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.335Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossJourneyNode.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.335Z",
+    "method": "GET",
+    "path": "/src/components/home/LeaderboardWidget.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.335Z",
+    "method": "GET",
+    "path": "/src/components/layout/TopBar.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/services/api.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/components/ui/Button.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/components/ui/GoogleLoginButton.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/components/ui/Card.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/components/quiz/QuestionRenderer.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/components/layout/SidebarNav.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.336Z",
+    "method": "GET",
+    "path": "/src/components/quiz/answerReview.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/ui/Input.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/ui/ResultModal.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/todos/TodoList.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/services/todoService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/home/StudyModeCard.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossArena.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/home/RankingPanel.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossIntro.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.339Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossResult.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/components/boss/boss.css",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/components/boss/BossCharacter.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/services/levelService.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/components/home/UpcomingFeatures.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/components/quiz/AnswerReviewQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.340Z",
+    "method": "GET",
+    "path": "/src/components/home/LearningProgress.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.372Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/FillBlankQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MatchingQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/ClozeQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/services/coinReason.js",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleHUD.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.373Z",
+    "method": "GET",
+    "path": "/src/components/boss/BattleFeedback.jsx",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.378Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.378Z",
+    "method": "GET",
+    "path": "/auth/me",
+    "port": "4100",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.382Z",
+    "method": "GET",
+    "path": "/favicon.svg",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.392Z",
+    "method": "GET",
+    "path": "/play/image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.9'%20numOctaves='2'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'%20opacity='0.7'/%3E%3C/svg%3E",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "at": "2026-10-12T20:42:51.399Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "COMPLETED"
+  },
+  {
+    "at": "2026-10-12T20:42:51.402Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "COMPLETED"
+  },
+  {
+    "at": "2026-10-12T20:42:52.378Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "COMPLETED"
+  },
+  {
+    "at": "2026-10-12T20:42:52.383Z",
+    "method": "GET",
+    "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+    "port": "4100",
+    "status": 200,
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "attemptStatus": "COMPLETED"
+  },
+  {
+    "at": "2026-10-12T20:43:00.268Z",
+    "method": "GET",
+    "path": "/favicon.svg",
+    "port": "4173",
+    "status": 200
+  },
+  {
+    "type": "console",
+    "severity": "error",
+    "location": "http://localhost:4173/favicon.ico",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  }
+]

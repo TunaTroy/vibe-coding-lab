@@ -1,0 +1,6 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+500 !== 403
+
+    at main (C:\Users\AD\Documents\vibe-coding-lab\docs\qa\level4-technical-readiness-artifacts\audit-backend.cjs:82:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)

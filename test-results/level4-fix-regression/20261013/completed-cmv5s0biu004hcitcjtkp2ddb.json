@@ -1,0 +1,456 @@
+{
+  "id": "cmv5s0biu004hcitcjtkp2ddb",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj37000pwmnk7m2wxvux",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 4,
+    "name": "Điền Đoạn Văn",
+    "passScore": 70,
+    "coinReward": 30
+  },
+  "questions": [
+    {
+      "id": "cmv5s0biu004jcitcxmq7jl1w",
+      "questionId": "cmv5rsoig0026tp1urqhet9gp",
+      "position": 1,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) never + shout; đặt trạng từ trước động từ; (2) be + often; đặt trạng từ sau be; (3) help; (4) do not.",
+      "payload": {
+        "segments": [
+          "Our football coach ",
+          " at us when we make mistakes. The players ",
+          " tired after practice. Their captain, Lan, ",
+          " them put away the balls. She ",
+          " blame anyone for a missed goal."
+        ],
+        "bank": [
+          "doesn't",
+          "often are",
+          "don't",
+          "shouts never",
+          "are often",
+          "helps",
+          "never shouts",
+          "help"
+        ]
+      },
+      "answer": [
+        6,
+        4,
+        5,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          6,
+          4,
+          5,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: never shouts. Our football coach là số ít nên dùng shouts; never đứng trước động từ theo yêu cầu và đã mang nghĩa phủ định.\nÔ 2: are often. The players là số nhiều nên dùng are; often đứng sau be theo yêu cầu.\nÔ 3: helps. Their captain, Lan, chỉ một người nên dùng helps; them chỉ các cầu thủ.\nÔ 4: doesn't. She chỉ Lan ở câu ngay trước nên dùng doesn't với blame nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5s0biv004kcitccvjffmlf",
+      "questionId": "cmv5rsoif001ktp1uf0g5du8a",
+      "position": 2,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) share; (2) grow; (3) usually + visit; đặt trạng từ trước động từ; (4) be.",
+      "payload": {
+        "segments": [
+          "My brother and sister ",
+          " a small garden behind our house. Each of them ",
+          " a different vegetable. Our mother ",
+          " the garden after work. The two children ",
+          " proud when she looks at their plants."
+        ],
+        "bank": [
+          "shares",
+          "is",
+          "grow",
+          "share",
+          "are",
+          "visits usually",
+          "usually visits",
+          "grows"
+        ]
+      },
+      "answer": [
+        3,
+        7,
+        6,
+        4
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          7,
+          6,
+          4
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: share. My brother and sister là hai người nên dùng share.\nÔ 2: grows. Each of them nói về từng người riêng lẻ nên dùng grows.\nÔ 3: usually visits. Our mother là số ít nên dùng visits; đặt usually trước động từ theo yêu cầu.\nÔ 4: are. The two children chỉ anh/em trai và chị/em gái, là số nhiều nên dùng are."
+      }
+    },
+    {
+      "id": "cmv5s0biv004lcitcc2uoh6f6",
+      "questionId": "cmv5rsoif001ytp1ujgbpckzp",
+      "position": 3,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) do; (2) play; (3) be; (4) do not.",
+      "payload": {
+        "segments": [
+          "The girl with two younger brothers ",
+          " her homework at the kitchen table. Her brothers ",
+          " with their toy cars on the floor. She ",
+          " busy with her maths, so they ",
+          " interrupt her until she finishes."
+        ],
+        "bank": [
+          "are",
+          "plays",
+          "does",
+          "is",
+          "doesn't",
+          "play",
+          "do",
+          "don't"
+        ]
+      },
+      "answer": [
+        2,
+        5,
+        3,
+        7
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          5,
+          3,
+          7
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: does. Chủ ngữ chính là the girl, không phải two younger brothers sau with; dùng does trong do her homework.\nÔ 2: play. Her brothers là số nhiều nên dùng play.\nÔ 3: is. She chỉ cô bé nên dùng is trước busy.\nÔ 4: don't. They chỉ hai em trai nên dùng don't với interrupt nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5s0biv004mcitcvovkjg4w",
+      "questionId": "cmv5rsoie0012tp1up4ka5s3l",
+      "position": 4,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) do not; (3) share.",
+      "payload": {
+        "segments": [
+          "",
+          " Hoa have her own crayons? She borrows her sister's crayons instead, so she ",
+          " need a new box. Her sister ",
+          " them with her after school."
+        ],
+        "bank": [
+          "shares",
+          "doesn't",
+          "don't",
+          "Does",
+          "share",
+          "Do"
+        ]
+      },
+      "answer": [
+        3,
+        1,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          1,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: Does. Hoa là số ít nên câu hỏi dùng Does với have nguyên mẫu, không dùng has sau Does.\nÔ 2: doesn't. She chỉ Hoa nên dùng doesn't trước need nguyên mẫu. Hoa mượn bút màu của chị/em gái nên không cần một hộp bút mới.\nÔ 3: shares. Her sister là số ít nên dùng shares. Them chỉ những cây bút màu; her chỉ Hoa."
+      }
+    },
+    {
+      "id": "cmv5s0biv004ncitc6xn8gjds",
+      "questionId": "cmv5rsoie001ctp1uuzp2zfnf",
+      "position": 5,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) check; Who là chủ ngữ, hỏi về một người; (2) write; (3) be.",
+      "payload": {
+        "segments": [
+          "One pupil looks after our class library list. Who ",
+          " it every Friday? Ella does. She ",
+          " the names of new books on it. The list ",
+          " beside the bookcase."
+        ],
+        "bank": [
+          "are",
+          "is",
+          "checks",
+          "writes",
+          "check",
+          "write"
+        ]
+      },
+      "answer": [
+        2,
+        3,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: checks. Đoạn văn nói one pupil nên Who hỏi một người làm chủ ngữ; dùng checks, không đảo do/does.\nÔ 2: writes. She chỉ Ella nên dùng writes. It chỉ danh sách.\nÔ 3: is. The list là số ít nên dùng is; names và books không phải chủ ngữ của câu này."
+      }
+    },
+    {
+      "id": "cmv5s0biv004ocitcrialg3kp",
+      "questionId": "cmv5rsoie001atp1ubdfpmh5w",
+      "position": 6,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) brush; (2) do not; chọn cụm đầy đủ; (3) be.",
+      "payload": {
+        "segments": [
+          "Ben always ",
+          " his teeth before bed. He ",
+          " eat sweets after that. His teeth ",
+          " clean when he goes to sleep."
+        ],
+        "bank": [
+          "does not",
+          "are",
+          "brushes",
+          "do not",
+          "brush",
+          "is"
+        ]
+      },
+      "answer": [
+        2,
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: brushes. Ben là ngôi thứ ba số ít; brush thêm -es. Always đứng trước động từ chính.\nÔ 2: does not. He chỉ Ben nên dùng does not với eat nguyên mẫu.\nÔ 3: are. His teeth là số nhiều nên dùng are. His không làm teeth thành số ít."
+      }
+    },
+    {
+      "id": "cmv5s0biv004pcitcz5zfxrv4",
+      "questionId": "cmv5rsoif001mtp1uqc9akuri",
+      "position": 7,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) play; (2) watch; (3) trợ động từ do trong câu hỏi khẳng định; (4) do not.",
+      "payload": {
+        "segments": [
+          "My brother's friends ",
+          " tennis on Saturdays. My brother ",
+          " them from a bench near the court. Why ",
+          " he stay on the bench? He likes watching, but he ",
+          " enjoy playing tennis himself."
+        ],
+        "bank": [
+          "do",
+          "doesn't",
+          "play",
+          "watches",
+          "don't",
+          "watch",
+          "does",
+          "plays"
+        ]
+      },
+      "answer": [
+        2,
+        3,
+        6,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3,
+          6,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: play. Từ chính của chủ ngữ là friends số nhiều; my brother's chỉ người có những người bạn đó. Dùng play.\nÔ 2: watches. My brother là một người; watch thêm -es thành watches.\nÔ 3: does. He chỉ my brother, không chỉ friends, nên dùng does trong câu hỏi Why.\nÔ 4: doesn't. He vẫn chỉ người anh/em trai nên dùng doesn't với enjoy nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5s0biv004qcitchprvenkr",
+      "questionId": "cmv5rsoid000ktp1uf076z3cd",
+      "position": 8,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) do not; (2) cook; (3) wash.",
+      "payload": {
+        "segments": [
+          "My brother and I ",
+          " watch TV before dinner. Dad ",
+          " the meal, and we help him. After dinner, we ",
+          " the dishes together."
+        ],
+        "bank": [
+          "washes",
+          "wash",
+          "cooks",
+          "doesn't",
+          "don't",
+          "cook"
+        ]
+      },
+      "answer": [
+        4,
+        2,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          4,
+          2,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: don't. My brother and I tương đương we nên dùng don't trước watch.\nÔ 2: cooks. Dad là ngôi thứ ba số ít nên dùng cooks.\nÔ 3: wash. We chỉ người kể và người anh/em trai, nên dùng wash nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5s0biv004rcitc0iv4q4of",
+      "questionId": "cmv5rsoic000etp1u6qnfbywk",
+      "position": 9,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) do; (2) help.",
+      "payload": {
+        "segments": [
+          "Dad ",
+          " the dishes after dinner. I ",
+          " him by putting the clean plates on the shelf."
+        ],
+        "bank": [
+          "helps",
+          "help",
+          "do",
+          "does"
+        ]
+      },
+      "answer": [
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          1
+        ],
+        "isCorrect": false,
+        "explanation": "Ô 1: does. Dad là ngôi thứ ba số ít nên dùng does trong cụm do the dishes.\nÔ 2: help. Với I, dùng help nguyên mẫu. Him chỉ Dad."
+      }
+    },
+    {
+      "id": "cmv5s0biv004scitcrtqt137k",
+      "questionId": "cmv5rsoic0004tp1um68xcb3e",
+      "position": 10,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) read; (2) draw.",
+      "payload": {
+        "segments": [
+          "I ",
+          " comics after school. My sister ",
+          " pictures of the funny animals in my books."
+        ],
+        "bank": [
+          "read",
+          "reads",
+          "draws",
+          "draw"
+        ]
+      },
+      "answer": [
+        1,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          2
+        ],
+        "isCorrect": false,
+        "explanation": "Ô 1: read. I đi với read nguyên mẫu, không thêm -s.\nÔ 2: draws. My sister là một người nên dùng draws; pictures không phải chủ ngữ."
+      }
+    }
+  ],
+  "result": {
+    "score": 80,
+    "stars": 2,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmv5s0biu004jcitcxmq7jl1w": [
+        6,
+        4,
+        5,
+        0
+      ],
+      "cmv5s0biv004kcitccvjffmlf": [
+        3,
+        7,
+        6,
+        4
+      ],
+      "cmv5s0biv004lcitcc2uoh6f6": [
+        2,
+        5,
+        3,
+        7
+      ],
+      "cmv5s0biv004mcitcvovkjg4w": [
+        3,
+        1,
+        0
+      ],
+      "cmv5s0biv004ncitc6xn8gjds": [
+        2,
+        3,
+        1
+      ],
+      "cmv5s0biv004ocitcrialg3kp": [
+        2,
+        0,
+        1
+      ],
+      "cmv5s0biv004pcitcz5zfxrv4": [
+        2,
+        3,
+        6,
+        1
+      ],
+      "cmv5s0biv004qcitchprvenkr": [
+        4,
+        2,
+        1
+      ],
+      "cmv5s0biv004rcitc0iv4q4of": [
+        3,
+        1
+      ],
+      "cmv5s0biv004scitcrtqt137k": [
+        0,
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "version": 1,
+    "userId": "cmv5pudos0000qdtq5y6o5b1p",
+    "attemptId": "cmv5pxdgq001sqdtq47vnxbei",
+    "levelId": "cmtejaj2x000dwmnk8p2svrja",
+    "questionId": "cmv5pxdgq001uqdtqbgs3stku",
+    "snapshot": "[\"MATCHING\",[\"My cousins ___ oranges. (like; khẳng định)\",\"My sister ___ olives. (like; phủ định)\",\"My sister ___ pears. (like; khẳng định)\",\"My cousins ___ lemons. (like; phủ định)\"],[\"likes\",\"does not like\",\"like\",\"do not like\"]]",
+    "picks": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "updatedAt": 1791837749707
+  }
+]

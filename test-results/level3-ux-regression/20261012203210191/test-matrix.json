@@ -1,0 +1,419 @@
+{
+  "totals": {
+    "PASS": 43,
+    "FAIL": 0,
+    "BLOCKED": 1,
+    "NOT TESTED": 2
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "result": "PASS",
+      "notes": "Requested running URL opens in Chrome and unauthenticated access redirects to login.",
+      "evidence": [
+        "01-original-url-login.png"
+      ],
+      "phase": "auth"
+    },
+    {
+      "id": "A02",
+      "result": "PASS",
+      "notes": "Disposable QA user registered through the normal UI on the isolated backend.",
+      "evidence": [
+        "auth-checks.json"
+      ],
+      "phase": "auth"
+    },
+    {
+      "id": "A03",
+      "result": "PASS",
+      "notes": "Present Simple journey loads; Level 3 card is locked for a newly registered learner.",
+      "evidence": [
+        "02-new-user-locked-journey.png"
+      ],
+      "phase": "auth"
+    },
+    {
+      "id": "U1",
+      "result": "PASS",
+      "notes": "Level 1 completed 10/10 through normal UI, +10 Coin; Level 2 unlocked.",
+      "evidence": [
+        "unlock-level1-result.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "U2",
+      "result": "PASS",
+      "notes": "Level 2 completed 10/10 through normal UI, +15 Coin; Level 3 unlocked.",
+      "evidence": [
+        "unlock-level2-result.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "F05",
+      "result": "PASS",
+      "notes": "Scoring rule and layout-neutral help appear before any answer.",
+      "evidence": [
+        "01-scoring-and-instructions.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F03a",
+      "result": "PASS",
+      "notes": "One unfinished pair survives refresh on the same server-validated snapshot.",
+      "evidence": [
+        "03-one-draft-after-refresh.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F03b",
+      "result": "PASS",
+      "notes": "Three pairs survive refresh; incomplete confirmation stays disabled.",
+      "evidence": [
+        "04-three-restored.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F03c",
+      "result": "PASS",
+      "notes": "Leaving for Levels and returning restores the same three-pair draft and attempt.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F01a",
+      "result": "PASS",
+      "notes": "Four choices are ready and editable; no save or submit request occurs.",
+      "evidence": [
+        "05-four-pairs-editable.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F02",
+      "result": "PASS",
+      "notes": "Using an occupied option moves it, clears its old sentence and announces the move.",
+      "evidence": [
+        "06-duplicate-reassigned.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F01b",
+      "result": "PASS",
+      "notes": "Final and first pairs can be changed after completion; clear/reassign and Enter/Space controls work.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F03d",
+      "result": "PASS",
+      "notes": "Complete unconfirmed draft also restores; storage contains only learner picks and public snapshot binding.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F01c",
+      "result": "PASS",
+      "notes": "Deliberate double-click confirmation sends one save, clears draft, locks only after confirmation; no grading yet.",
+      "evidence": [
+        "07-intentionally-confirmed.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F06-mobile",
+      "result": "PASS",
+      "notes": "Real touch taps select a full set at 390×844; active sentence repeated near options; matching/clear/confirm targets ≥44px.",
+      "evidence": [
+        "08-mobile-ready.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "T-offline",
+      "result": "PASS",
+      "notes": "Failed network save preserves editable choices and re-enables the explicit confirmation button.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F06-tablet",
+      "result": "PASS",
+      "notes": "Real tablet touch choices save; no horizontal overflow.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "G-correct",
+      "result": "PASS",
+      "notes": "All four correct pairs count as one correct question.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "G-one-wrong",
+      "result": "PASS",
+      "notes": "Browser request fault injection: exactly one wrong saved index yields zero for the set. This is not a normal UI permutation; normal duplicate selection is prevented.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "G-wrong",
+      "result": "PASS",
+      "notes": "Normal UI swapped and entirely incorrect bijections both receive zero. 7/10 gives +0 Coin.",
+      "evidence": [
+        "11-seven-correct-result.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "H-review",
+      "result": "PASS",
+      "notes": "All ten completed reviews show four correct shuffled pairings, submitted choices, and Vietnamese explanations; completion survives refresh.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "H-desktop",
+      "result": "PASS",
+      "notes": "Completed review fits 1440×900 with enlarged navigation targets.",
+      "evidence": [
+        "review-desktop.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "H-tablet",
+      "result": "PASS",
+      "notes": "Completed review fits 768×1024 with enlarged navigation targets.",
+      "evidence": [
+        "review-tablet.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "H-mobile",
+      "result": "PASS",
+      "notes": "Completed review fits 390×844 with enlarged navigation targets.",
+      "evidence": [
+        "review-mobile.png"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "F07",
+      "result": "PASS",
+      "notes": "Browser requests the configured SVG favicon successfully; no favicon 404.",
+      "evidence": [
+        "fixes-checks.json"
+      ],
+      "phase": "fixes"
+    },
+    {
+      "id": "I-8",
+      "result": "PASS",
+      "notes": "8/10; +0 Coin via actual UI.",
+      "evidence": [
+        "I-8-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "I-9",
+      "result": "PASS",
+      "notes": "9/10; +0 Coin via actual UI.",
+      "evidence": [
+        "I-9-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "I-perfect-first",
+      "result": "PASS",
+      "notes": "10/10; +20 Coin via actual UI.",
+      "evidence": [
+        "I-perfect-first-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "I-perfect-repeat",
+      "result": "PASS",
+      "notes": "10/10; +0 Coin via actual UI.",
+      "evidence": [
+        "I-perfect-repeat-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "T-rapid",
+      "result": "PASS",
+      "notes": "Double-clicking a right option makes one assignment; no accidental move to the automatically selected next sentence.",
+      "evidence": [
+        "rapid-one-assignment.png"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-stale-shuffle",
+      "result": "PASS",
+      "notes": "Browser storage fault injection: a draft bound to different right-option order is discarded after validating the unchanged server snapshot.",
+      "evidence": [
+        "privacy-checks.json"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-logout",
+      "result": "PASS",
+      "notes": "Logout in another tab clears persisted drafts and removes the stale learner screen in this tab.",
+      "evidence": [
+        "logout-clears-draft.png"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-account",
+      "result": "PASS",
+      "notes": "A second disposable account has no prior learner draft and cannot open locked Level 3.",
+      "evidence": [
+        "other-account-locked.png"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-ownership",
+      "result": "PASS",
+      "notes": "Second account cannot read the first account’s completed attempt/review.",
+      "evidence": [
+        "other-account-review-denied.png"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-relogin",
+      "result": "PASS",
+      "notes": "Returning to the original account resumes its attempt but does not resurrect the discarded logout draft.",
+      "evidence": [
+        "privacy-checks.json"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-old-review",
+      "result": "PASS",
+      "notes": "Opening an older completed review preserves the current active attempt’s draft.",
+      "evidence": [
+        "privacy-checks.json"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-completed",
+      "result": "PASS",
+      "notes": "Completed attempt has no draft/edit controls, accurate review and +0 repeated Coin.",
+      "evidence": [
+        "privacy-checks.json"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "I-progression",
+      "result": "PASS",
+      "notes": "Level 4 remains unlocked by the prior Level 3 pass; Level 5/Boss stay locked and were not started.",
+      "evidence": [
+        "journey-final.png"
+      ],
+      "phase": "privacy"
+    },
+    {
+      "id": "P-auth-outage",
+      "result": "PASS",
+      "notes": "An interrupted auth check on refresh hides learner data but retains the draft; after actual session revalidation it restores on the same attempt.",
+      "evidence": [
+        "auth-network-recovered-draft.png"
+      ],
+      "phase": "durability"
+    },
+    {
+      "id": "P-durability-complete",
+      "result": "PASS",
+      "notes": "Recovered draft confirms and grades correctly; completed review accurate and repeat Coin remains zero.",
+      "evidence": [
+        "durability-checks.json"
+      ],
+      "phase": "durability"
+    },
+    {
+      "id": "R-sampling",
+      "result": "PASS",
+      "notes": "All observed attempts have 3/5/2, independent column permutations and no question from either preceding attempt; review mapping assertions passed.",
+      "evidence": [
+        "sampling-summary.json"
+      ]
+    },
+    {
+      "id": "R-answer-privacy",
+      "result": "PASS",
+      "notes": "Each browser-started active attempt was checked: question payload has left/right only, with no correctAnswer, review, explanation or answer-bearing metadata. The approved disk bank was the independent oracle.",
+      "evidence": [
+        "fixes-checks.json",
+        "sampling-summary.json"
+      ]
+    },
+    {
+      "id": "R-console",
+      "result": "PASS",
+      "notes": "No React/page exceptions, unexpected backend 5xx or favicon 404. Deliberate offline/unauthorized cases logged.",
+      "evidence": [
+        "diagnostics-summary.json"
+      ]
+    },
+    {
+      "id": "R-external",
+      "result": "BLOCKED",
+      "notes": "External Google font/sign-in scripts are denied by the execution environment. Password login works; Google OAuth is not an acceptance claim.",
+      "evidence": [
+        "diagnostics-summary.json"
+      ]
+    },
+    {
+      "id": "R-expiry",
+      "result": "NOT TESTED",
+      "notes": "Natural eight-hour JWT expiration was not waited out. Real multi-tab logout and unauthorized recovery were tested; TTL/corrupt drafts have unit coverage.",
+      "evidence": [
+        "privacy-checks.json"
+      ]
+    },
+    {
+      "id": "R-bank-coverage",
+      "result": "NOT TESTED",
+      "notes": "Authored sets not sampled in this real-browser run: PS-L3-E11. The separate component fixture checks all 40 reviews, not 40/40 application sampling.",
+      "evidence": [
+        "sampling-summary.json"
+      ]
+    }
+  ]
+}

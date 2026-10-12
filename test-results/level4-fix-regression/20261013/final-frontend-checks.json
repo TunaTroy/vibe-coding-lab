@@ -1,0 +1,17 @@
+[
+  {
+    "label": "frontend-tests",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "label": "cloze-components",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "label": "frontend-build",
+    "status": "PASS",
+    "exitCode": 0
+  }
+]

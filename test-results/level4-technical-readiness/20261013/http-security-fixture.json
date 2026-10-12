@@ -1,0 +1,60 @@
+{
+  "scope": "Real router, auth middleware, repository, progression and serializers; in-memory Prisma read fixtures. No real login/server/database. Test-signed USER cookie with ephemeral test secret only; no production credentials.",
+  "checks": [
+    {
+      "name": "Unauthenticated legacy denied",
+      "status": 401
+    },
+    {
+      "name": "Invalid session denied",
+      "status": 401
+    },
+    {
+      "name": "Expired session denied",
+      "status": 401
+    },
+    {
+      "name": "Authenticated locked learner denied",
+      "status": 403
+    },
+    {
+      "name": "Fallback disabled closes legacy route",
+      "status": 410
+    },
+    {
+      "name": "Production closes legacy route even with flag",
+      "status": 410
+    },
+    {
+      "name": "Ordinary USER with Level 3 passed retrieves unpublished Cloze payloads",
+      "status": 200,
+      "evidence": {
+        "questionCount": 40,
+        "recoveredCompleteAnswerKeysFromExplanation": 40,
+        "allSourceRowsUnpublished": true,
+        "correctAnswerTopLevelRemoved": true,
+        "explanationExposed": true,
+        "metadataExposed": true,
+        "repositoryWhere": {
+          "levelId": "audit-level"
+        }
+      }
+    },
+    {
+      "name": "Normal active attempt whitelists payload",
+      "status": 200
+    },
+    {
+      "name": "Other learner cannot read active attempt",
+      "status": 404
+    },
+    {
+      "name": "Completed owner receives saved remapped key and explanation",
+      "status": 200
+    },
+    {
+      "name": "Other learner cannot read completed attempt",
+      "status": 404
+    }
+  ]
+}

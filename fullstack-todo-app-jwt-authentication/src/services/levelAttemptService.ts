@@ -82,6 +82,27 @@ export function snapshotQuestion(question: Pick<Question, 'type' | 'payload' | '
     !validFillBlankPolicy(question.payload, question.correctAnswer)) {
     throw new LevelAttemptError(409, 'Fill blank grading policy is invalid.');
   }
+  if (question.type === 'MATCHING') {
+    const p = question.payload && typeof question.payload === 'object' && !Array.isArray(question.payload)
+      ? question.payload as Record<string, unknown> : {};
+    const { left, right } = p;
+    const answer = question.correctAnswer;
+    if (!Array.isArray(left) || !left.length || !Array.isArray(right) || !right.length ||
+      [...left, ...right].some(item => typeof item !== 'string' || !item.trim()) ||
+      !validAnswer('MATCHING', question.payload, answer)) {
+      throw new LevelAttemptError(409, 'Matching question is invalid.');
+    }
+    // Independent permutations; saved indices, never text equality, define the mapping.
+    // Repeated right indices remain supported for historical teaching questions.
+    const leftOrder = shuffledIndices(left.length);
+    const rightOrder = shuffledIndices(right.length);
+    const explanation = snapshotExplanation(question.payload);
+    return {
+      payload: { left: leftOrder.map(i => left[i]), right: rightOrder.map(i => right[i]),
+        ...(explanation ? { explanation } : {}) },
+      correctAnswer: leftOrder.map(i => rightOrder.indexOf((answer as number[])[i])),
+    };
+  }
   if (question.type === 'CLOZE') {
     const p = question.payload && typeof question.payload === 'object' && !Array.isArray(question.payload)
       ? question.payload as Record<string, unknown> : {};

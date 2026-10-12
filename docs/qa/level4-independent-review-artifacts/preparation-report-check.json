@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-10-12T21:32:14.895Z",
+  "reportPath": "docs/qa/present-simple-level4-independent-review.md",
+  "reportSha256": "c8d1d7356b618ae56bd142a98234f533f15ce7d447ef453abb383d56dddd8196",
+  "localLinks": 29,
+  "brokenLinks": [],
+  "checklistCases": 43,
+  "uniqueCaseIds": 43,
+  "groups": {
+    "S": 10,
+    "I": 9,
+    "D": 9,
+    "G": 6,
+    "R": 4,
+    "M": 5
+  },
+  "protectedDocumentsUnchangedSincePreparation": true,
+  "acceptanceTestsRun": false,
+  "databaseAccessed": false
+}

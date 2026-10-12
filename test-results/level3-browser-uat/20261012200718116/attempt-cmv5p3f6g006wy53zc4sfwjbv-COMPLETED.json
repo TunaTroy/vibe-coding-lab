@@ -1,0 +1,454 @@
+{
+  "id": "cmv5p3f6g006wy53zc4sfwjbv",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5p3f6g006yy53zw2k53xaz",
+      "questionId": "cmv5nlp4v001b12otky9me5n1",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Luca ___ the washing-up before school. (do; phủ định)",
+          "We ___ the washing-up during lessons. (do; phủ định)",
+          "Luca ___ the washing-up after dinner. (do; khẳng định)",
+          "We ___ the washing-up together. (do; khẳng định)"
+        ],
+        "right": [
+          "does not do",
+          "do",
+          "do not do",
+          "does"
+        ]
+      },
+      "answer": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Luca ___ the washing-up after dinner. (do; khẳng định) → does. Do là động từ chính; Luca số ít nên dùng does.\nLuca ___ the washing-up before school. (do; phủ định) → does not do. Does là trợ động từ phủ định; do là động từ chính nguyên mẫu.\nWe ___ the washing-up together. (do; khẳng định) → do. We dùng động từ chính do.\nWe ___ the washing-up during lessons. (do; phủ định) → do not do. We dùng trợ động từ do not rồi động từ chính do."
+      }
+    },
+    {
+      "id": "cmv5p3f6g006zy53zb2w1lb0i",
+      "questionId": "cmv5nlp54001x12otld9cc8ty",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My brothers and I ___ chess, and our friends ___ music. (like / enjoy)",
+          "Each of the children ___ chess, and their teacher ___ music. (like / enjoy)",
+          "One of the twins ___ chess, and both twins ___ music. (like / enjoy)",
+          "Mia and Ben ___ chess, and their sister ___ music. (like / enjoy)"
+        ],
+        "right": [
+          "like / enjoy",
+          "like / enjoys",
+          "likes / enjoy",
+          "likes / enjoys"
+        ]
+      },
+      "answer": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "One of the twins ___ chess, and both twins ___ music. (like / enjoy) → likes / enjoy. One là từ chính số ít nên likes; both twins số nhiều nên enjoy.\nEach of the children ___ chess, and their teacher ___ music. (like / enjoy) → likes / enjoys. Each là số ít nên likes; their teacher số ít nên enjoys.\nMia and Ben ___ chess, and their sister ___ music. (like / enjoy) → like / enjoys. Mia and Ben là hai người nên like; their sister số ít nên enjoys.\nMy brothers and I ___ chess, and our friends ___ music. (like / enjoy) → like / enjoy. My brothers and I và our friends đều là chủ ngữ số nhiều: like và enjoy."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0070y53z0pzr883d",
+      "questionId": "cmv5nlp4k000j12otqemhpn4y",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ our toy cars together. (fix)",
+          "My uncle ___ old clocks. (fix)",
+          "Ana ___ a new game every Friday. (try)",
+          "I ___ a new puzzle each week. (try)"
+        ],
+        "right": [
+          "fixes",
+          "try",
+          "fix",
+          "tries"
+        ]
+      },
+      "answer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "My uncle ___ old clocks. (fix) → fixes. Fix tận cùng -x; my uncle số ít nên thêm -es.\nWe ___ our toy cars together. (fix) → fix. We dùng fix nguyên mẫu.\nI ___ a new puzzle each week. (try) → try. I dùng try nguyên mẫu.\nAna ___ a new game every Friday. (try) → tries. Try có phụ âm trước y; Ana số ít nên đổi y thành ies."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0071y53zgxthh2hg",
+      "questionId": "cmv5nlp4g000912ot42d3swhe",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Leo ___ drawing animals. (enjoy)",
+          "My friends ___ our music lessons. (enjoy)",
+          "Nora ___ the piano every evening. (play)",
+          "You ___ chess at lunchtime. (play)"
+        ],
+        "right": [
+          "plays",
+          "play",
+          "enjoys",
+          "enjoy"
+        ]
+      },
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "You ___ chess at lunchtime. (play) → play. You dùng play nguyên mẫu.\nNora ___ the piano every evening. (play) → plays. Trước y trong play là nguyên âm a: thêm -s, không đổi y.\nMy friends ___ our music lessons. (enjoy) → enjoy. My friends số nhiều nên dùng enjoy.\nLeo ___ drawing animals. (enjoy) → enjoys. Trước y trong enjoy là nguyên âm o: Leo enjoys."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0072y53za2nmnp5c",
+      "questionId": "cmv5nlp56002112otvbp2r5zs",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "What ___ the boys with a little sister ___ after school? (do / do)",
+          "What ___ the boy with two sisters ___ after school? (do / do)",
+          "The girls beside the window ___ their homework here. (do; phủ định)",
+          "The girl beside the windows ___ her homework here. (do; phủ định)"
+        ],
+        "right": [
+          "does / do",
+          "do not do",
+          "does not do",
+          "do / do"
+        ]
+      },
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "What ___ the boy with two sisters ___ after school? (do / do) → does / do. Từ chính boy số ít nên trợ động từ là does; do sau chủ ngữ là động từ chính nguyên mẫu.\nWhat ___ the boys with a little sister ___ after school? (do / do) → do / do. Từ chính boys số nhiều nên trợ động từ do; động từ chính cũng là do.\nThe girl beside the windows ___ her homework here. (do; phủ định) → does not do. Từ chính girl số ít; does not là trợ động từ phủ định, do là động từ chính.\nThe girls beside the window ___ their homework here. (do; phủ định) → do not do. Từ chính girls số nhiều; do not rồi động từ chính do."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0073y53zuxcd5gs8",
+      "questionId": "cmv5nlp4v001912otdq8zg26h",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The new art teacher ___ us on Mondays. (help; khẳng định)",
+          "My three best friends ___ in our street. (live; phủ định)",
+          "The two art teachers ___ us on Fridays. (help; khẳng định)",
+          "My best friend ___ in our street. (live; phủ định)"
+        ],
+        "right": [
+          "does not live",
+          "do not live",
+          "help",
+          "helps"
+        ]
+      },
+      "answer": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "The new art teacher ___ us on Mondays. (help; khẳng định) → helps. Từ chính teacher số ít; new và art không đổi số của chủ ngữ.\nThe two art teachers ___ us on Fridays. (help; khẳng định) → help. Two teachers số nhiều nên dùng help.\nMy best friend ___ in our street. (live; phủ định) → does not live. Friend số ít nên dùng does not live.\nMy three best friends ___ in our street. (live; phủ định) → do not live. Three friends số nhiều nên dùng do not live."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0074y53z53wj6vw4",
+      "questionId": "cmv5nlp4o000t12otq2nslwb5",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Zoe ___ a pet. (have; phủ định)",
+          "We ___ a garden. (have; phủ định)",
+          "My brother ___ homework on Sundays. (do; phủ định)",
+          "The twins ___ puzzles before breakfast. (do; phủ định)"
+        ],
+        "right": [
+          "does not do",
+          "do not do",
+          "does not have",
+          "do not have"
+        ]
+      },
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Zoe ___ a pet. (have; phủ định) → does not have. Zoe số ít: does not have; không dùng does not has.\nWe ___ a garden. (have; phủ định) → do not have. We dùng do not have.\nMy brother ___ homework on Sundays. (do; phủ định) → does not do. Does là trợ động từ; do thứ hai là động từ chính nguyên mẫu.\nThe twins ___ puzzles before breakfast. (do; phủ định) → do not do. The twins số nhiều: do not + do nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0075y53znb88wzlb",
+      "questionId": "cmv5nlp50001n12otmzjf50al",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The woman ___ a car. (have; phủ định)",
+          "The children ___ pictures each Friday. (draw; khẳng định)",
+          "The women ___ cars. (have; phủ định)",
+          "The child ___ a picture each Friday. (draw; khẳng định)"
+        ],
+        "right": [
+          "do not have",
+          "does not have",
+          "draw",
+          "draws"
+        ]
+      },
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "The child ___ a picture each Friday. (draw; khẳng định) → draws. The child số ít nên draw thêm -s.\nThe children ___ pictures each Friday. (draw; khẳng định) → draw. Children là số nhiều bất quy tắc của child; dùng draw.\nThe woman ___ a car. (have; phủ định) → does not have. The woman số ít: does not have.\nThe women ___ cars. (have; phủ định) → do not have. Women là số nhiều của woman: do not have."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0076y53zlvzdyv5m",
+      "questionId": "cmv5nlp4l000n12otkmdqebmn",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ a student, and I ___ to school. (be / walk)",
+          "We ___ students, and we ___ to school. (be / walk)",
+          "She ___ a student, and she ___ to school. (be / walk)",
+          "You ___ a student, and your brother ___ to school. (be / walk)"
+        ],
+        "right": [
+          "am / walk",
+          "are / walk",
+          "are / walks",
+          "is / walks"
+        ]
+      },
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "I ___ a student, and I ___ to school. (be / walk) → am / walk. I am; động từ thường với I là walk.\nShe ___ a student, and she ___ to school. (be / walk) → is / walks. She is; walk thêm -s với she.\nWe ___ students, and we ___ to school. (be / walk) → are / walk. We are; walk không thêm -s với we.\nYou ___ a student, and your brother ___ to school. (be / walk) → are / walks. You are; chủ ngữ của walk là your brother số ít nên dùng walks."
+      }
+    },
+    {
+      "id": "cmv5p3f6h0077y53zjyrsrggg",
+      "questionId": "cmv5nlp51001r12oteymwt7l8",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Is your sister in the choir? No, she ___.",
+          "Are you ready, Nam? Yes, I ___.",
+          "Are these your pencils? Yes, they ___.",
+          "Is the art room open? Yes, it ___."
+        ],
+        "right": [
+          "are",
+          "is not",
+          "is",
+          "am"
+        ]
+      },
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Are you ready, Nam? Yes, I ___. → am. Nam trả lời về mình bằng I; I am.\nIs the art room open? Yes, it ___. → is. The art room được thay bằng it; Yes, it is.\nAre these your pencils? Yes, they ___. → are. These pencils số nhiều được thay bằng they; they are.\nIs your sister in the choir? No, she ___. → is not. No yêu cầu phủ định; she is not."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED",
+    "correctAnswers": {
+      "cmv5p3f6g006yy53zw2k53xaz": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "cmv5p3f6g006zy53zb2w1lb0i": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "cmv5p3f6h0070y53z0pzr883d": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "cmv5p3f6h0071y53zgxthh2hg": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "cmv5p3f6h0072y53za2nmnp5c": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "cmv5p3f6h0073y53zuxcd5gs8": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "cmv5p3f6h0074y53z53wj6vw4": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "cmv5p3f6h0075y53znb88wzlb": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "cmv5p3f6h0076y53zlvzdyv5m": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "cmv5p3f6h0077y53zjyrsrggg": [
+        1,
+        3,
+        0,
+        2
+      ]
+    }
+  }
+}

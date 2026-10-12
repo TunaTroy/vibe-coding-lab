@@ -1,0 +1,71 @@
+{
+  "viewport": 768,
+  "width": 768,
+  "targets": [
+    {
+      "label": "Chỗ trống số 1: do",
+      "width": 96,
+      "height": 44
+    },
+    {
+      "label": "Chỗ trống số 2: chooses",
+      "width": 111.078125,
+      "height": 44
+    },
+    {
+      "label": "Chỗ trống số 3: helps",
+      "width": 96,
+      "height": 44
+    },
+    {
+      "label": "Chỗ trống số 4: are",
+      "width": 96,
+      "height": 44
+    },
+    {
+      "label": "chooses, đang ở ô 2",
+      "width": 102.453125,
+      "height": 44
+    },
+    {
+      "label": "are, đang ở ô 4",
+      "width": 60.953125,
+      "height": 44
+    },
+    {
+      "label": "help",
+      "width": 69.921875,
+      "height": 44
+    },
+    {
+      "label": "is",
+      "width": 49.296875,
+      "height": 44
+    },
+    {
+      "label": "do, đang ở ô 1",
+      "width": 55.90625,
+      "height": 44
+    },
+    {
+      "label": "choose",
+      "width": 93.5,
+      "height": 44
+    },
+    {
+      "label": "helps, đang ở ô 3",
+      "width": 78.875,
+      "height": 44
+    },
+    {
+      "label": "does",
+      "width": 74.390625,
+      "height": 44
+    },
+    {
+      "label": "Chốt đáp án",
+      "width": 146.5625,
+      "height": 44
+    }
+  ]
+}

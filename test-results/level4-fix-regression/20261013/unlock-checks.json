@@ -1,0 +1,54 @@
+[
+  {
+    "id": "smoke-5173",
+    "result": "PASS",
+    "notes": "Shared frontend unauthenticated smoke redirects to login; no login/gameplay writes on todo_app.",
+    "evidence": [
+      "shared-5173-login-smoke.png"
+    ]
+  },
+  {
+    "id": "qa-register",
+    "result": "PASS",
+    "notes": "Disposable learner registered through normal UI on isolated clone.",
+    "evidence": []
+  },
+  {
+    "id": "level4-unlock-gate",
+    "result": "PASS",
+    "notes": "New learner cannot start Level 4 before passing Level 3.",
+    "evidence": []
+  },
+  {
+    "id": "prerequisite-1",
+    "result": "PASS",
+    "notes": "Actual UI completed Level 1: 10/10, +10 Coin.",
+    "evidence": [
+      "level1-result.png"
+    ]
+  },
+  {
+    "id": "prerequisite-2",
+    "result": "PASS",
+    "notes": "Actual UI completed Level 2: 10/10, +15 Coin.",
+    "evidence": [
+      "level2-result.png"
+    ]
+  },
+  {
+    "id": "prerequisite-3",
+    "result": "PASS",
+    "notes": "Actual UI completed Level 3: 10/10, +20 Coin.",
+    "evidence": [
+      "level3-result.png"
+    ]
+  },
+  {
+    "id": "level4-unlocked",
+    "result": "PASS",
+    "notes": "Normal Level 1–3 progression completed through UI; Level 4 ready.",
+    "evidence": [
+      "level4-unlocked.png"
+    ]
+  }
+]

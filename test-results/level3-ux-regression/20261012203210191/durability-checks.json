@@ -1,0 +1,22 @@
+[
+  {
+    "id": "LOGIN-durability",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "P-auth-outage",
+    "result": "PASS",
+    "notes": "An interrupted auth check on refresh hides learner data but retains the draft; after actual session revalidation it restores on the same attempt.",
+    "evidence": [
+      "auth-network-recovered-draft.png"
+    ]
+  },
+  {
+    "id": "P-durability-complete",
+    "result": "PASS",
+    "notes": "Recovered draft confirms and grades correctly; completed review accurate and repeat Coin remains zero.",
+    "evidence": []
+  }
+]

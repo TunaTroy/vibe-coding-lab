@@ -1,0 +1,31 @@
+{
+  "redactedFields": 4266,
+  "files": [
+    {
+      "file": "level3-uat-extras-sanitized-trace.zip",
+      "bytes": 608820
+    },
+    {
+      "file": "level3-uat-matching-sanitized-trace.zip",
+      "bytes": 2202047
+    },
+    {
+      "file": "level3-uat-responsive-sanitized-trace.zip",
+      "bytes": 2226663
+    },
+    {
+      "file": "level3-uat-review-sanitized-trace.zip",
+      "bytes": 519600
+    },
+    {
+      "file": "level3-uat-rewards-sanitized-trace.zip",
+      "bytes": 7491616
+    },
+    {
+      "file": "level3-uat-unlock-sanitized-trace.zip",
+      "bytes": 1280439
+    }
+  ],
+  "passwordAndJwtScan": "PASS",
+  "screencast": "One original frame per second per page; all action, DOM and network events retained."
+}

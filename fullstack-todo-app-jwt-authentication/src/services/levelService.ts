@@ -2,6 +2,16 @@ import { LevelRepository } from "../repositories/levelRepository";
 import { prisma } from "../config/prisma";
 import { ProgressionService } from "./progressionService";
 
+// Cloze must have a single, snapshot-owned submission/review boundary. Legacy
+// grading would otherwise reveal source keys while a normal attempt is active.
+export class LegacyClozeUnavailableError extends Error {
+  constructor() { super('Use level attempts for Cloze.'); }
+}
+
+const requireLegacyNonCloze = (level: { order: number }, questions: { type: string }[] = []) => {
+  if (level.order === 4 || questions.some(q => q.type === 'CLOZE')) throw new LegacyClozeUnavailableError();
+};
+
 export interface AnswerInput {
   questionId: string;
   answer: any;
@@ -49,12 +59,14 @@ export class LevelService {
     if (!level) {
       throw new Error("Level not found.");
     }
+    requireLegacyNonCloze(level);
     if (!await new ProgressionService().levelUnlocked(userId, level)) {
       throw new Error("Level not unlocked.");
     }
 
     const questions =
       await this.levelRepository.findQuestionsByLevelId(levelId);
+    requireLegacyNonCloze(level, questions);
 
     // Strip correctAnswer from response
     const questionsWithoutAnswer = questions.map((q) => ({
@@ -62,7 +74,8 @@ export class LevelService {
       levelId: q.levelId,
       type: q.type,
       prompt: q.prompt,
-      payload: q.payload,
+      // Even the opt-in teaching endpoint must not expose Matching explanations or keys.
+      payload: q.type === 'MATCHING' ? { left: q.payload?.left, right: q.payload?.right } : q.payload,
       order: q.order,
     }));
 
@@ -96,6 +109,7 @@ export class LevelService {
       if (!level) {
         throw new Error("Level not found.");
       }
+      requireLegacyNonCloze(level);
 
       // Step 1: Verify unlock permission
       if (!await new ProgressionService(tx).levelUnlocked(userId, level)) {
@@ -108,6 +122,7 @@ export class LevelService {
         throw new Error("Duplicate question IDs.");
       }
       const questions = await repository.findQuestionsByLevelId(input.levelId);
+      requireLegacyNonCloze(level, questions);
       if (questions.length === 0 || questionIds.length !== questions.length ||
           questionIds.some(id => !questions.some(q => q.id === id))) {
         throw new Error("Submission must include each level question exactly once.");

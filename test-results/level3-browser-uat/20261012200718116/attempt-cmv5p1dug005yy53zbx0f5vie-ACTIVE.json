@@ -1,0 +1,241 @@
+{
+  "id": "cmv5p1dug005yy53zbx0f5vie",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5p1dug0060y53zfodtu63w",
+      "questionId": "cmv5nlp4n000r12otyg4oo5h6",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My cousins ___ oranges. (like; khẳng định)",
+          "My sister ___ olives. (like; phủ định)",
+          "My sister ___ pears. (like; khẳng định)",
+          "My cousins ___ lemons. (like; phủ định)"
+        ],
+        "right": [
+          "do not like",
+          "like",
+          "likes",
+          "does not like"
+        ]
+      },
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "cmv5p1dug0061y53zpr3iid1j",
+      "questionId": "cmv5nlp59002712otxstff62c",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ Mai and her brother have pets? Yes, they ___.",
+          "___ each child ready? Yes, everyone ___.",
+          "___ your cousins ready? Yes, they ___.",
+          "___ one of your sisters have a pet? Yes, she ___."
+        ],
+        "right": [
+          "Does / does",
+          "Do / do",
+          "Are / are",
+          "Is / is"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0062y53zz3yqbt8w",
+      "questionId": "cmv5nlp4w001d12ot7hvvilku",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Do you and Mai walk to school? No, we ___.",
+          "Does your brother like soup? No, he ___.",
+          "Does Eva play tennis? Yes, she ___.",
+          "Do your friends draw comics? Yes, they ___."
+        ],
+        "right": [
+          "does",
+          "do not",
+          "does not",
+          "do"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0063y53z68e54kos",
+      "questionId": "cmv5nlp5a002912ot73xzdkem",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Đặt always ngay trước động từ thường; chỉ mệnh đề sau but là phủ định.",
+      "payload": {
+        "left": [
+          "Each of the girls ___ her books, but her brother ___ his. (always / pack; khẳng định / pack; phủ định)",
+          "The girl with two brothers ___ her books, but her brothers ___ theirs. (always / pack; khẳng định / pack; phủ định)",
+          "Mia and Ben ___ their books, but their sister ___ hers. (always / pack; khẳng định / pack; phủ định)",
+          "The boys with a little sister ___ their books, but their cousins ___ theirs. (always / pack; khẳng định / pack; phủ định)"
+        ],
+        "right": [
+          "always pack / do not pack",
+          "always packs / do not pack",
+          "always packs / does not pack",
+          "always pack / does not pack"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0064y53zfj5k86aq",
+      "questionId": "cmv5nlp52001t12otua3ozenr",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ English, and our teacher ___ cartoons. (study / watch)",
+          "We ___ English, and our teachers ___ cartoons. (study / watch)",
+          "Lan ___ English, and her brother ___ cartoons. (study / watch)",
+          "Lan ___ English, and her brothers ___ cartoons. (study / watch)"
+        ],
+        "right": [
+          "studies / watch",
+          "study / watch",
+          "study / watches",
+          "studies / watches"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0065y53z1k8s4zds",
+      "questionId": "cmv5nlp4r000z12otsfvecs3y",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your cousins play chess after lunch?",
+          "___ your cousins good at chess?",
+          "___ your cousin play chess after lunch?",
+          "___ your cousin good at chess?"
+        ],
+        "right": [
+          "Does",
+          "Do",
+          "Is",
+          "Are"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0066y53zokftzn6f",
+      "questionId": "cmv5nlp4i000d12otazo6xn9r",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ two short breaks each morning. (have)",
+          "Tom ___ a puzzle after school. (do)",
+          "My sister ___ a red lunch box. (have)",
+          "I ___ my homework before dinner. (do)"
+        ],
+        "right": [
+          "does",
+          "has",
+          "have",
+          "do"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0067y53zzbexwfn0",
+      "questionId": "cmv5nlp4f000712ot9twcljr1",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ English after lunch. (study)",
+          "They ___ water bottles to school. (carry)",
+          "My cousin ___ art on Tuesdays. (study)",
+          "Mai ___ her books in a backpack. (carry)"
+        ],
+        "right": [
+          "carry",
+          "study",
+          "studies",
+          "carries"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1dug0068y53zc3z7xwt7",
+      "questionId": "cmv5nlp4x001h12otpeopfqef",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My dad ___ chess, but my mum ___. (like; khẳng định / like; phủ định)",
+          "My sister ___ chess, but I ___. (like; khẳng định / like; phủ định)",
+          "I ___ chess, but my sister ___. (like; khẳng định / like; phủ định)",
+          "My brothers ___ chess, but my cousins ___. (like; khẳng định / like; phủ định)"
+        ],
+        "right": [
+          "likes / does not like it",
+          "like / does not like it",
+          "likes / do not like it",
+          "like / do not like it"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5p1duh0069y53zh4twa7ms",
+      "questionId": "cmv5nlp4l000l12ot194neocg",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My friend ___ a small kite. (have)",
+          "Her grandmother ___ next door. (live)",
+          "You ___ an English lesson on Thursday. (have)",
+          "They ___ near the school. (live)"
+        ],
+        "right": [
+          "live",
+          "have",
+          "has",
+          "lives"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

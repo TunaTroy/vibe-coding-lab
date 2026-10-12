@@ -1,0 +1,7 @@
+{
+  "browser": "154.0.8037.98",
+  "base": "http://localhost:4283",
+  "backend": "http://localhost:4204",
+  "flagDisabledBackend": "http://localhost:4205",
+  "database": "todo_app_coin_test_20261012213207975"
+}

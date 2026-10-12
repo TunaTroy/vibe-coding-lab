@@ -1,0 +1,112 @@
+[
+  {
+    "id": "LOGIN-matching",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "B01",
+    "result": "PASS",
+    "notes": "Level 3 opens after normal prerequisite passes; ten four-pair sets with 3/5/2 quota; active API has left/right only.",
+    "evidence": [
+      "04-level3-desktop.png"
+    ]
+  },
+  {
+    "id": "E01",
+    "result": "KNOWN LIMITATION",
+    "notes": "One unsaved pair disappears on refresh; same attempt ID, questions and both column orders survive.",
+    "evidence": [
+      "06-one-partial-after-refresh.png"
+    ]
+  },
+  {
+    "id": "C04",
+    "result": "PASS",
+    "notes": "Three-pair incomplete set cannot advance or submit.",
+    "evidence": [
+      "07-three-pairs-incomplete.png"
+    ]
+  },
+  {
+    "id": "E02",
+    "result": "KNOWN LIMITATION",
+    "notes": "Three unsaved pairs also disappear on refresh.",
+    "evidence": [
+      "08-three-pairs-after-refresh.png"
+    ]
+  },
+  {
+    "id": "E03",
+    "result": "KNOWN LIMITATION",
+    "notes": "Navigating to Levels and returning also discards the unsaved pair, while resuming the same attempt.",
+    "evidence": []
+  },
+  {
+    "id": "D02",
+    "result": "FAIL",
+    "notes": "All eight matching controls become disabled immediately on the fourth choice. Instruction still says tap a paired item to change; there is no edit/confirm action.",
+    "evidence": [
+      "09-fourth-pair-auto-lock.png"
+    ]
+  },
+  {
+    "id": "E04",
+    "result": "PASS",
+    "notes": "A complete saved mapping survives reload, and the UI advances to the next unanswered set.",
+    "evidence": []
+  },
+  {
+    "id": "D01",
+    "result": "FAIL",
+    "notes": "The UI accepts the same right option twice without warning/replacement, auto-saves and locks the invalid one-to-one mapping.",
+    "evidence": [
+      "10-duplicate-options-accepted.png"
+    ]
+  },
+  {
+    "id": "C01",
+    "result": "PASS",
+    "notes": "Exactly one wrong pair (three correct) receives zero for that set.",
+    "evidence": []
+  },
+  {
+    "id": "C02",
+    "result": "PASS",
+    "notes": "Two swapped pairs receive zero for that set.",
+    "evidence": []
+  },
+  {
+    "id": "C03",
+    "result": "PASS",
+    "notes": "Four wrong pairs receive zero for that set.",
+    "evidence": []
+  },
+  {
+    "id": "C05",
+    "result": "PASS",
+    "notes": "An early mistake corrected before the fourth pair grades correct.",
+    "evidence": []
+  },
+  {
+    "id": "G01",
+    "result": "PASS",
+    "notes": "Seven complete correct sets score 70/100, two stars, pass, +0 Coin; one set counts as one question.",
+    "evidence": [
+      "11-seven-correct-result.png"
+    ]
+  },
+  {
+    "id": "G02",
+    "result": "PASS",
+    "notes": "Result survives refresh and rapid double-click on submission produced a consistent completed result.",
+    "evidence": []
+  },
+  {
+    "id": "HARNESS",
+    "result": "BLOCKED",
+    "notes": "Missing review pair",
+    "evidence": []
+  }
+]

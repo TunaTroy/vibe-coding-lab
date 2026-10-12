@@ -1,0 +1,17 @@
+{
+  "width": 390,
+  "documentWidth": 390,
+  "smallButtons": [
+    {
+      "label": "← Kết quả",
+      "width": 69.28125,
+      "height": 20
+    },
+    {
+      "label": "Danh sách level →",
+      "width": 130.859375,
+      "height": 20
+    }
+  ],
+  "overflow": []
+}

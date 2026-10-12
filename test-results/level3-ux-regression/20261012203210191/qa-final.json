@@ -1,0 +1,233 @@
+{
+  "user": {
+    "id": "cmv5pudos0000qdtq5y6o5b1p",
+    "coinBalance": 45
+  },
+  "progress": [
+    {
+      "id": "cmv5pvdxz000uqdtqycj7t17y",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmt78ayzk00038jkj21e8qsxi",
+      "bestScore": 100,
+      "stars": 3,
+      "passedAt": "2026-10-12T20:40:48.215Z",
+      "lastPlayedAt": "2026-10-12T20:40:48.215Z",
+      "createdAt": "2026-10-12T20:40:48.215Z",
+      "updatedAt": "2026-10-12T20:40:48.215Z"
+    },
+    {
+      "id": "cmv5pvoi2001oqdtqtn9t7cm9",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2h0001wmnkkck81474",
+      "bestScore": 100,
+      "stars": 3,
+      "passedAt": "2026-10-12T20:41:01.897Z",
+      "lastPlayedAt": "2026-10-12T20:41:01.898Z",
+      "createdAt": "2026-10-12T20:41:01.898Z",
+      "updatedAt": "2026-10-12T20:41:01.898Z"
+    },
+    {
+      "id": "cmv5py023002oqdtqn0w01ixp",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "bestScore": 100,
+      "stars": 3,
+      "passedAt": "2026-10-12T20:42:50.186Z",
+      "lastPlayedAt": "2026-10-12T20:49:31.123Z",
+      "createdAt": "2026-10-12T20:42:50.188Z",
+      "updatedAt": "2026-10-12T20:49:31.124Z"
+    }
+  ],
+  "claims": [
+    {
+      "rewardKey": "CONQUEST:LEVEL:cmv5pudos0000qdtq5y6o5b1p:cmt78ayzk00038jkj21e8qsxi",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "targetType": "LEVEL",
+      "targetId": "cmt78ayzk00038jkj21e8qsxi",
+      "attemptId": "cmv5pv2j10004qdtqa6htph1d",
+      "legacy": false,
+      "claimedAt": "2026-10-12T20:40:48.204Z"
+    },
+    {
+      "rewardKey": "CONQUEST:LEVEL:cmv5pudos0000qdtq5y6o5b1p:cmtejaj2h0001wmnkkck81474",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "targetType": "LEVEL",
+      "targetId": "cmtejaj2h0001wmnkkck81474",
+      "attemptId": "cmv5pvf3n000yqdtqgn2gkqqz",
+      "legacy": false,
+      "claimedAt": "2026-10-12T20:41:01.889Z"
+    },
+    {
+      "rewardKey": "CONQUEST:LEVEL:cmv5pudos0000qdtq5y6o5b1p:cmtejaj2x000dwmnk8p2svrja",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "targetType": "LEVEL",
+      "targetId": "cmtejaj2x000dwmnk8p2svrja",
+      "attemptId": "cmv5pzyls004cqdtqqairnnlr",
+      "legacy": false,
+      "claimedAt": "2026-10-12T20:44:39.637Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "cmv5pvdxt000sqdtqbv1uj8b2",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "amount": 10,
+      "reason": "Perfect Level 1",
+      "rewardKey": "CONQUEST:LEVEL:cmv5pudos0000qdtq5y6o5b1p:cmt78ayzk00038jkj21e8qsxi",
+      "source": "CONQUEST_LEVEL",
+      "referenceId": "cmv5pv2j10004qdtqa6htph1d",
+      "metadata": {
+        "targetId": "cmt78ayzk00038jkj21e8qsxi",
+        "tenseCode": "PRESENT_SIMPLE"
+      },
+      "createdAt": "2026-10-12T20:40:48.210Z"
+    },
+    {
+      "id": "cmv5pvohx001mqdtq3fa2e0oe",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "amount": 15,
+      "reason": "Perfect Level 2",
+      "rewardKey": "CONQUEST:LEVEL:cmv5pudos0000qdtq5y6o5b1p:cmtejaj2h0001wmnkkck81474",
+      "source": "CONQUEST_LEVEL",
+      "referenceId": "cmv5pvf3n000yqdtqgn2gkqqz",
+      "metadata": {
+        "targetId": "cmtejaj2h0001wmnkkck81474",
+        "tenseCode": "PRESENT_SIMPLE"
+      },
+      "createdAt": "2026-10-12T20:41:01.893Z"
+    },
+    {
+      "id": "cmv5q0cid0050qdtqc8r40se0",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "amount": 20,
+      "reason": "Perfect Level 3",
+      "rewardKey": "CONQUEST:LEVEL:cmv5pudos0000qdtq5y6o5b1p:cmtejaj2x000dwmnk8p2svrja",
+      "source": "CONQUEST_LEVEL",
+      "referenceId": "cmv5pzyls004cqdtqqairnnlr",
+      "metadata": {
+        "targetId": "cmtejaj2x000dwmnk8p2svrja",
+        "tenseCode": "PRESENT_SIMPLE"
+      },
+      "createdAt": "2026-10-12T20:44:39.638Z"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "cmv5pv2j10004qdtqa6htph1d",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmt78ayzk00038jkj21e8qsxi",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 100,
+      "stars": 3,
+      "coinAwarded": 10,
+      "coinReason": "FIRST_PERFECT",
+      "startedAt": "2026-10-12T20:40:33.421Z",
+      "completedAt": "2026-10-12T20:40:48.216Z"
+    },
+    {
+      "id": "cmv5pvf3n000yqdtqgn2gkqqz",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2h0001wmnkkck81474",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 100,
+      "stars": 3,
+      "coinAwarded": 15,
+      "coinReason": "FIRST_PERFECT",
+      "startedAt": "2026-10-12T20:40:49.715Z",
+      "completedAt": "2026-10-12T20:41:01.898Z"
+    },
+    {
+      "id": "cmv5pxdgq001sqdtq47vnxbei",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 70,
+      "stars": 2,
+      "coinAwarded": 0,
+      "coinReason": "NOT_PERFECT",
+      "startedAt": "2026-10-12T20:42:20.906Z",
+      "completedAt": "2026-10-12T20:42:50.188Z"
+    },
+    {
+      "id": "cmv5pyy91002sqdtqd88k1m11",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 80,
+      "stars": 2,
+      "coinAwarded": 0,
+      "coinReason": "NOT_PERFECT",
+      "startedAt": "2026-10-12T20:43:34.501Z",
+      "completedAt": "2026-10-12T20:43:52.664Z"
+    },
+    {
+      "id": "cmv5pzgfl003kqdtqcb24xhmc",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 90,
+      "stars": 3,
+      "coinAwarded": 0,
+      "coinReason": "NOT_PERFECT",
+      "startedAt": "2026-10-12T20:43:58.065Z",
+      "completedAt": "2026-10-12T20:44:15.703Z"
+    },
+    {
+      "id": "cmv5pzyls004cqdtqqairnnlr",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 100,
+      "stars": 3,
+      "coinAwarded": 20,
+      "coinReason": "FIRST_PERFECT",
+      "startedAt": "2026-10-12T20:44:21.616Z",
+      "completedAt": "2026-10-12T20:44:39.643Z"
+    },
+    {
+      "id": "cmv5q0jcp0056qdtqe79u7td3",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 100,
+      "stars": 3,
+      "coinAwarded": 0,
+      "coinReason": "ALREADY_CLAIMED",
+      "startedAt": "2026-10-12T20:44:48.505Z",
+      "completedAt": "2026-10-12T20:45:06.013Z"
+    },
+    {
+      "id": "cmv5q1slx005yqdtqy8ycv664",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 100,
+      "stars": 3,
+      "coinAwarded": 0,
+      "coinReason": "ALREADY_CLAIMED",
+      "startedAt": "2026-10-12T20:45:47.157Z",
+      "completedAt": "2026-10-12T20:47:34.184Z"
+    },
+    {
+      "id": "cmv5q64up0075qdtqlgvnpqke",
+      "userId": "cmv5pudos0000qdtq5y6o5b1p",
+      "levelId": "cmtejaj2x000dwmnk8p2svrja",
+      "status": "COMPLETED",
+      "teachingFallback": false,
+      "score": 100,
+      "stars": 3,
+      "coinAwarded": 0,
+      "coinReason": "ALREADY_CLAIMED",
+      "startedAt": "2026-10-12T20:49:09.649Z",
+      "completedAt": "2026-10-12T20:49:31.123Z"
+    }
+  ]
+}

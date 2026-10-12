@@ -1,0 +1,236 @@
+{
+  "id": "cmv5pyy91002sqdtqd88k1m11",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5pyy91002uqdtqc8q6353j",
+      "questionId": "cmv5nlp4k000j12otqemhpn4y",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Ana ___ a new game every Friday. (try)",
+          "My uncle ___ old clocks. (fix)",
+          "We ___ our toy cars together. (fix)",
+          "I ___ a new puzzle each week. (try)"
+        ],
+        "right": [
+          "fix",
+          "fixes",
+          "tries",
+          "try"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy91002vqdtqzthvu887",
+      "questionId": "cmv5nlp4y001j12otg671m0n2",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng phủ định not usually; đặt usually ngay sau not.",
+      "payload": {
+        "left": [
+          "We ___ breakfast at seven. (not / usually / eat)",
+          "The school bus ___ late. (not / usually / be)",
+          "The school buses ___ late. (not / usually / be)",
+          "Nina ___ breakfast at seven. (not / usually / eat)"
+        ],
+        "right": [
+          "do not usually eat",
+          "does not usually eat",
+          "is not usually",
+          "are not usually"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy91002wqdtqy5annsnk",
+      "questionId": "cmv5nlp4q000x12otvck2ar67",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ this shop ___ at nine? (open)",
+          "___ the school gates ___ at eight? (open)",
+          "___ your brother ___ rice for lunch? (eat)",
+          "___ your parents ___ lunch at home? (eat)"
+        ],
+        "right": [
+          "Does / eat",
+          "Do / eat",
+          "Does / open",
+          "Do / open"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy91002xqdtqn753euzd",
+      "questionId": "cmv5nlp4r000z12otsfvecs3y",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your cousin good at chess?",
+          "___ your cousins good at chess?",
+          "___ your cousins play chess after lunch?",
+          "___ your cousin play chess after lunch?"
+        ],
+        "right": [
+          "Does",
+          "Is",
+          "Do",
+          "Are"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy91002yqdtqf7h6kutz",
+      "questionId": "cmv5nlp4j000f12otr7jxxps3",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ a comic before bed. (read)",
+          "You ___ to the library on Mondays. (go)",
+          "My dad ___ a story to me every night. (read)",
+          "Our teacher ___ to school by bus. (go)"
+        ],
+        "right": [
+          "reads",
+          "read",
+          "go",
+          "goes"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy91002zqdtqruk2avdp",
+      "questionId": "cmv5nlp4v001912otdq8zg26h",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My three best friends ___ in our street. (live; phủ định)",
+          "The two art teachers ___ us on Fridays. (help; khẳng định)",
+          "My best friend ___ in our street. (live; phủ định)",
+          "The new art teacher ___ us on Mondays. (help; khẳng định)"
+        ],
+        "right": [
+          "does not live",
+          "do not live",
+          "help",
+          "helps"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy910030qdtqdb84ayzx",
+      "questionId": "cmv5nlp4g000912ot42d3swhe",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Leo ___ drawing animals. (enjoy)",
+          "My friends ___ our music lessons. (enjoy)",
+          "Nora ___ the piano every evening. (play)",
+          "You ___ chess at lunchtime. (play)"
+        ],
+        "right": [
+          "play",
+          "enjoys",
+          "plays",
+          "enjoy"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy910031qdtqy2ph6bzm",
+      "questionId": "cmv5nlp54001x12otld9cc8ty",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Each of the children ___ chess, and their teacher ___ music. (like / enjoy)",
+          "Mia and Ben ___ chess, and their sister ___ music. (like / enjoy)",
+          "My brothers and I ___ chess, and our friends ___ music. (like / enjoy)",
+          "One of the twins ___ chess, and both twins ___ music. (like / enjoy)"
+        ],
+        "right": [
+          "likes / enjoy",
+          "likes / enjoys",
+          "like / enjoy",
+          "like / enjoys"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy910032qdtqgt89n3ov",
+      "questionId": "cmv5nlp4s001312ot3o3hh995",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "When ___ your music lesson ___? (start)",
+          "What time ___ you ___ home? (leave)",
+          "What time ___ your dad ___ home? (leave)",
+          "When ___ the afternoon lessons ___? (start)"
+        ],
+        "right": [
+          "does / leave",
+          "do / start",
+          "do / leave",
+          "does / start"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pyy910033qdtqhmkyaab6",
+      "questionId": "cmv5nlp54001z12ot4pknkux6",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Mệnh đề When là khẳng định; chỉ mệnh đề sau dấu phẩy là phủ định. Đây là thói quen trong giờ học.",
+      "payload": {
+        "left": [
+          "When the bell ___, our teacher ___ the room. (ring / leave; phủ định)",
+          "When the bells ___, our teacher ___ the room. (ring / leave; phủ định)",
+          "When the bells ___, the children ___ the room. (ring / leave; phủ định)",
+          "When the bell ___, the children ___ the room. (ring / leave; phủ định)"
+        ],
+        "right": [
+          "rings / do not leave",
+          "ring / does not leave",
+          "rings / does not leave",
+          "ring / do not leave"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

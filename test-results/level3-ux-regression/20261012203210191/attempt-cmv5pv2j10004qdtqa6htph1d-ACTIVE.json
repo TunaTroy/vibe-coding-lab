@@ -1,0 +1,176 @@
+{
+  "id": "cmv5pv2j10004qdtqa6htph1d",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmt78ayzk00038jkj21e8qsxi",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 1,
+    "name": "Trắc Nghiệm",
+    "passScore": 70,
+    "coinReward": 10
+  },
+  "questions": [
+    {
+      "id": "cmv5pv2j10006qdtqw0z1y0w6",
+      "questionId": "cmv2gn2a6000gybbvstv8nwgs",
+      "position": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "You ___ water after playing outside.",
+      "payload": {
+        "options": [
+          "drinks",
+          "drink",
+          "drank",
+          "drinking"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j10007qdtql5gtzpvx",
+      "questionId": "cmv2gn2a7000kybbvoeal8mrr",
+      "position": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My friends ___ in music class.",
+      "payload": {
+        "options": [
+          "sings",
+          "sang",
+          "singing",
+          "sing"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j10008qdtq4y0p7mg6",
+      "questionId": "cmv2gn2a4000aybbvpjbxgr5x",
+      "position": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The dog ___ when someone knocks.",
+      "payload": {
+        "options": [
+          "barks",
+          "barking",
+          "bark",
+          "barked"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j10009qdtq8zq29gc0",
+      "questionId": "cmv2gn2aj001uybbvuk3gsfp6",
+      "position": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "On school days, Leo ___ TV before breakfast.",
+      "payload": {
+        "options": [
+          "doesn't watch",
+          "don't watch",
+          "not watches",
+          "doesn't watches"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j1000aqdtqvdgsjtbp",
+      "questionId": "cmv2gn2ai001qybbvybj2wfsm",
+      "position": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Lily ___ her homework and then ___ TV every evening.",
+      "payload": {
+        "options": [
+          "do / watch",
+          "do / watches",
+          "does / watches",
+          "does / watch"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j1000bqdtq2hyft23u",
+      "questionId": "cmv2gn2aa000uybbvbqj361r4",
+      "position": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ two pencils in my bag.",
+      "payload": {
+        "options": [
+          "had",
+          "have",
+          "has",
+          "having"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j1000cqdtql5b8apx7",
+      "questionId": "cmv2gn2a6000eybbvsx9lv1io",
+      "position": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Ben ___ his bike to school on Fridays.",
+      "payload": {
+        "options": [
+          "ride",
+          "riding",
+          "rode",
+          "rides"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j1000dqdtqzoh5iaa6",
+      "questionId": "cmv2gn2aj001sybbvkgemp5ud",
+      "position": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The books in Maya's bag ___ to her brother.",
+      "payload": {
+        "options": [
+          "belonging",
+          "belongs",
+          "belonged",
+          "belong"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j1000eqdtqp3j7zjlb",
+      "questionId": "cmv2gn2ae0018ybbvxdher2la",
+      "position": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The bus ___ at our school every morning.",
+      "payload": {
+        "options": [
+          "stopped",
+          "stops",
+          "stopping",
+          "stop"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pv2j1000fqdtqaonknohg",
+      "questionId": "cmv2gn2ab000wybbvtzoydqe6",
+      "position": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Tom and Lily ___ to the library on Mondays.",
+      "payload": {
+        "options": [
+          "go",
+          "goes",
+          "went",
+          "going"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

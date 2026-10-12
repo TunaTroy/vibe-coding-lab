@@ -1,0 +1,38 @@
+[
+  {
+    "id": "login-privacy",
+    "result": "PASS",
+    "notes": "Normal password login to isolated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "auth-network-draft",
+    "result": "PASS",
+    "notes": "Temporary auth network failure hides gameplay but retains draft; successful session restoration and snapshot validation restore choices.",
+    "evidence": []
+  },
+  {
+    "id": "logout-clears",
+    "result": "PASS",
+    "notes": "Logout removes Cloze drafts.",
+    "evidence": []
+  },
+  {
+    "id": "account-ownership",
+    "result": "PASS",
+    "notes": "New QA account cannot see prior draft or fetch the other account attempt.",
+    "evidence": []
+  },
+  {
+    "id": "unauthorized-clears",
+    "result": "PASS",
+    "notes": "Real 401 on session restoration clears drafts and hides gameplay.",
+    "evidence": []
+  },
+  {
+    "id": "console-privacy",
+    "result": "PASS",
+    "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+    "evidence": []
+  }
+]

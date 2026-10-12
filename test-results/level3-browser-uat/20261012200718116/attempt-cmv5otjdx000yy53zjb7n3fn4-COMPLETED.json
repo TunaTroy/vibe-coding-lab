@@ -1,0 +1,225 @@
+{
+  "id": "cmv5otjdx000yy53zjb7n3fn4",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2h0001wmnkkck81474",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 2,
+    "name": "Điền Từ",
+    "passScore": 70,
+    "coinReward": 15
+  },
+  "questions": [
+    {
+      "id": "cmv5otjdy0010y53z948ufftt",
+      "questionId": "cmv3es0gi000ewy06tjdaf4iu",
+      "position": 1,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của tidy.",
+      "payload": {
+        "sentence": "We ___ our desks at the end of each lesson."
+      },
+      "answer": "tidy",
+      "review": {
+        "correctAnswer": "tidy",
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ we, dùng động từ nguyên mẫu tidy. Quy tắc đổi y thành -ies chỉ áp dụng cho ngôi thứ ba số ít, không áp dụng cho we.",
+        "acceptedAnswers": [
+          "tidy"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0011y53zqivuzug3",
+      "questionId": "cmv3es0gp000uwy06y6uwcn2b",
+      "position": 2,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "The cat ___ white paws and a black tail."
+      },
+      "answer": "has",
+      "review": {
+        "correctAnswer": "has",
+        "isCorrect": true,
+        "explanation": "The cat là chủ ngữ số ít nên dùng has. White paws và a black tail là những thứ con mèo có, không quyết định dạng của động từ.",
+        "acceptedAnswers": [
+          "has"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0012y53zlywntd4u",
+      "questionId": "cmv3es0gx001kwy06am1pe28o",
+      "position": 3,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng your aunt và work để hoàn thành câu hỏi Where ở hiện tại đơn. Thêm trợ động từ phù hợp; không thêm từ khác hoặc dùng phủ định.",
+      "payload": {
+        "sentence": "Where ___?"
+      },
+      "answer": "does your aunt work",
+      "review": {
+        "correctAnswer": "does your aunt work",
+        "isCorrect": true,
+        "explanation": "Cấu trúc là Where + does + chủ ngữ + động từ nguyên mẫu. Your aunt là số ít nên điền does your aunt work; không viết your aunt works theo thứ tự câu kể.",
+        "acceptedAnswers": [
+          "does your aunt work"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0013y53z1497zrbo",
+      "questionId": "cmv3es0gm000mwy06c3aeqwh2",
+      "position": 4,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của be.",
+      "payload": {
+        "sentence": "These shoes ___ too small for me."
+      },
+      "answer": "are",
+      "review": {
+        "correctAnswer": "are",
+        "isCorrect": true,
+        "explanation": "These shoes là chủ ngữ số nhiều nên be có dạng are. These và đuôi -s của shoes giúp nhận ra số nhiều.",
+        "acceptedAnswers": [
+          "are"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0014y53znqy5btpe",
+      "questionId": "cmv3es0gy001owy06f9y0n5jv",
+      "position": 5,
+      "type": "FILL_BLANK",
+      "prompt": "Hoàn thành câu hỏi How often ở hiện tại đơn, không dùng dạng phủ định. Điền một từ: dạng trợ động từ của do.",
+      "payload": {
+        "sentence": "How often ___ the school bus stop here?"
+      },
+      "answer": "does",
+      "review": {
+        "correctAnswer": "does",
+        "isCorrect": true,
+        "explanation": "How often hỏi tần suất. The school bus chỉ một chiếc xe nên dùng does; stop giữ dạng nguyên mẫu. Chữ s cuối bus không có nghĩa bus là số nhiều.",
+        "acceptedAnswers": [
+          "does"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0015y53zla1h4acy",
+      "questionId": "cmv3es0ge0004wy064n5haifx",
+      "position": 6,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của catch.",
+      "payload": {
+        "sentence": "Max ___ the bus at seven every morning."
+      },
+      "answer": "catches",
+      "review": {
+        "correctAnswer": "catches",
+        "isCorrect": true,
+        "explanation": "Max là một người. Động từ catch kết thúc bằng -ch nên thêm -es: catches. Không viết catchs.",
+        "acceptedAnswers": [
+          "catches"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0016y53zcgp9duoq",
+      "questionId": "cmv3es0h2001ywy06an7qp25e",
+      "position": 7,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng be và your two best friends để tạo phần đầu câu hỏi hiện tại đơn. Không thêm từ khác hoặc dùng phủ định.",
+      "payload": {
+        "sentence": "___ in the same class?"
+      },
+      "answer": "are your two best friends",
+      "review": {
+        "correctAnswer": "are your two best friends",
+        "isCorrect": true,
+        "explanation": "Your two best friends là chủ ngữ số nhiều nên be có dạng are. Trong câu hỏi, đưa are trước toàn bộ chủ ngữ: Are your two best friends. Không thêm Do trước be.",
+        "acceptedAnswers": [
+          "are your two best friends"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0017y53zfpuua78y",
+      "questionId": "cmv3es0h30022wy060vn8h83h",
+      "position": 8,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của water (tưới nước).",
+      "payload": {
+        "sentence": "One of the children ___ the plants, while the others clean the tables."
+      },
+      "answer": "waters",
+      "review": {
+        "correctAnswer": "waters",
+        "isCorrect": true,
+        "explanation": "Chủ ngữ của chỗ trống là One of the children, nghĩa là một em trong nhóm, nên dùng waters. Ở mệnh đề sau, the others là số nhiều nên dùng clean. Phải xét chủ ngữ riêng của từng mệnh đề.",
+        "acceptedAnswers": [
+          "waters"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0018y53zy3r8os14",
+      "questionId": "cmv3es0gu001awy06r6w4hwv6",
+      "position": 9,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng trợ động từ do để viết cụm phủ định hiện tại đơn của have. Có thể viết đầy đủ hoặc viết tắt.",
+      "payload": {
+        "sentence": "My brother ___ a phone."
+      },
+      "answer": "does not have",
+      "review": {
+        "correctAnswer": "does not have",
+        "isCorrect": true,
+        "explanation": "My brother là một người nên dùng does not / doesn't. Sau trợ động từ does, dùng have, không dùng has: does not have / doesn't have. Đề yêu cầu cấu trúc với do nên không dùng cấu trúc have got.",
+        "acceptedAnswers": [
+          "does not have",
+          "doesn't have"
+        ]
+      }
+    },
+    {
+      "id": "cmv5otjdy0019y53zvgsyfly1",
+      "questionId": "cmv3es0gs0012wy066apr8ien",
+      "position": 10,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của go.",
+      "payload": {
+        "sentence": "My uncle ___ to work by train every weekday."
+      },
+      "answer": "goes",
+      "review": {
+        "correctAnswer": "goes",
+        "isCorrect": true,
+        "explanation": "My uncle là chủ ngữ ngôi thứ ba số ít. Go có dạng goes ở hiện tại đơn, không phải gos.",
+        "acceptedAnswers": [
+          "goes"
+        ]
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 15,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmv5otjdy0010y53z948ufftt": "tidy",
+      "cmv5otjdy0011y53zqivuzug3": "has",
+      "cmv5otjdy0012y53zlywntd4u": "does your aunt work",
+      "cmv5otjdy0013y53z1497zrbo": "are",
+      "cmv5otjdy0014y53znqy5btpe": "does",
+      "cmv5otjdy0015y53zla1h4acy": "catches",
+      "cmv5otjdy0016y53zcgp9duoq": "are your two best friends",
+      "cmv5otjdy0017y53zfpuua78y": "waters",
+      "cmv5otjdy0018y53zy3r8os14": "does not have",
+      "cmv5otjdy0019y53zvgsyfly1": "goes"
+    }
+  }
+}

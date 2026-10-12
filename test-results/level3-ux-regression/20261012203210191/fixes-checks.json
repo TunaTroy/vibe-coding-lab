@@ -1,0 +1,150 @@
+[
+  {
+    "id": "LOGIN-fixes",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "F05",
+    "result": "PASS",
+    "notes": "Scoring rule and layout-neutral help appear before any answer.",
+    "evidence": [
+      "01-scoring-and-instructions.png"
+    ]
+  },
+  {
+    "id": "F03a",
+    "result": "PASS",
+    "notes": "One unfinished pair survives refresh on the same server-validated snapshot.",
+    "evidence": [
+      "03-one-draft-after-refresh.png"
+    ]
+  },
+  {
+    "id": "F03b",
+    "result": "PASS",
+    "notes": "Three pairs survive refresh; incomplete confirmation stays disabled.",
+    "evidence": [
+      "04-three-restored.png"
+    ]
+  },
+  {
+    "id": "F03c",
+    "result": "PASS",
+    "notes": "Leaving for Levels and returning restores the same three-pair draft and attempt.",
+    "evidence": []
+  },
+  {
+    "id": "F01a",
+    "result": "PASS",
+    "notes": "Four choices are ready and editable; no save or submit request occurs.",
+    "evidence": [
+      "05-four-pairs-editable.png"
+    ]
+  },
+  {
+    "id": "F02",
+    "result": "PASS",
+    "notes": "Using an occupied option moves it, clears its old sentence and announces the move.",
+    "evidence": [
+      "06-duplicate-reassigned.png"
+    ]
+  },
+  {
+    "id": "F01b",
+    "result": "PASS",
+    "notes": "Final and first pairs can be changed after completion; clear/reassign and Enter/Space controls work.",
+    "evidence": []
+  },
+  {
+    "id": "F03d",
+    "result": "PASS",
+    "notes": "Complete unconfirmed draft also restores; storage contains only learner picks and public snapshot binding.",
+    "evidence": []
+  },
+  {
+    "id": "F01c",
+    "result": "PASS",
+    "notes": "Deliberate double-click confirmation sends one save, clears draft, locks only after confirmation; no grading yet.",
+    "evidence": [
+      "07-intentionally-confirmed.png"
+    ]
+  },
+  {
+    "id": "F06-mobile",
+    "result": "PASS",
+    "notes": "Real touch taps select a full set at 390×844; active sentence repeated near options; matching/clear/confirm targets ≥44px.",
+    "evidence": [
+      "08-mobile-ready.png"
+    ]
+  },
+  {
+    "id": "T-offline",
+    "result": "PASS",
+    "notes": "Failed network save preserves editable choices and re-enables the explicit confirmation button.",
+    "evidence": []
+  },
+  {
+    "id": "F06-tablet",
+    "result": "PASS",
+    "notes": "Real tablet touch choices save; no horizontal overflow.",
+    "evidence": []
+  },
+  {
+    "id": "G-correct",
+    "result": "PASS",
+    "notes": "All four correct pairs count as one correct question.",
+    "evidence": []
+  },
+  {
+    "id": "G-one-wrong",
+    "result": "PASS",
+    "notes": "Browser request fault injection: exactly one wrong saved index yields zero for the set. This is not a normal UI permutation; normal duplicate selection is prevented.",
+    "evidence": []
+  },
+  {
+    "id": "G-wrong",
+    "result": "PASS",
+    "notes": "Normal UI swapped and entirely incorrect bijections both receive zero. 7/10 gives +0 Coin.",
+    "evidence": [
+      "11-seven-correct-result.png"
+    ]
+  },
+  {
+    "id": "H-review",
+    "result": "PASS",
+    "notes": "All ten completed reviews show four correct shuffled pairings, submitted choices, and Vietnamese explanations; completion survives refresh.",
+    "evidence": []
+  },
+  {
+    "id": "H-desktop",
+    "result": "PASS",
+    "notes": "Completed review fits 1440×900 with enlarged navigation targets.",
+    "evidence": [
+      "review-desktop.png"
+    ]
+  },
+  {
+    "id": "H-tablet",
+    "result": "PASS",
+    "notes": "Completed review fits 768×1024 with enlarged navigation targets.",
+    "evidence": [
+      "review-tablet.png"
+    ]
+  },
+  {
+    "id": "H-mobile",
+    "result": "PASS",
+    "notes": "Completed review fits 390×844 with enlarged navigation targets.",
+    "evidence": [
+      "review-mobile.png"
+    ]
+  },
+  {
+    "id": "F07",
+    "result": "PASS",
+    "notes": "Browser requests the configured SVG favicon successfully; no favicon 404.",
+    "evidence": []
+  }
+]

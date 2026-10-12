@@ -1,0 +1,67 @@
+{
+  "fixtureOnly": true,
+  "question": {
+    "id": "PS-L4-M08",
+    "levelId": "qa-level4",
+    "type": "CLOZE",
+    "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) stop; (3) wait.",
+    "payload": {
+      "segments": [
+        "What time ",
+        " the school bus arrive on our street? It ",
+        " outside the bakery at seven. The children ",
+        " there with their school bags each morning."
+      ],
+      "bank": [
+        "do",
+        "does",
+        "wait",
+        "waits",
+        "stop",
+        "stops"
+      ],
+      "explanation": "Ô 1: does. The school bus là số ít nên dùng does; arrive sau trợ động từ giữ nguyên mẫu.\nÔ 2: stops. It chỉ xe buýt nên dùng stops.\nÔ 3: wait. The children là số nhiều nên dùng wait.",
+      "metadata": {
+        "schemaVersion": 1,
+        "title": "The school bus",
+        "topic": "DAILY_ROUTINES",
+        "grammarSkill": "WH_QUESTIONS",
+        "skills": [
+          "WH_QUESTIONS",
+          "DO_DOES_QUESTIONS",
+          "SUBJECT_VERB_AGREEMENT"
+        ],
+        "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+        "independentApproval": false,
+        "difficultyRationale": "Ba ô nối các câu cùng chủ đề; phối hợp câu hỏi, phủ định, be/have hoặc vị trí trạng từ.",
+        "blankRationales": [
+          "The school bus là số ít nên dùng does; arrive sau trợ động từ giữ nguyên mẫu.",
+          "It chỉ xe buýt nên dùng stops.",
+          "The children là số nhiều nên dùng wait."
+        ],
+        "blankCues": [
+          "trợ động từ do trong câu hỏi khẳng định",
+          "stop",
+          "wait"
+        ],
+        "contrastTokens": [
+          "do",
+          "stop",
+          "waits"
+        ]
+      }
+    },
+    "order": 26
+  },
+  "query": {
+    "model": "question",
+    "args": {
+      "where": {
+        "levelId": "qa-level4"
+      },
+      "orderBy": {
+        "order": "asc"
+      }
+    }
+  }
+}

@@ -38,7 +38,7 @@ function QuestionMaterial({ question }) {
     case "MATCHING":
       return (
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-xl border border-gold/25 bg-pitch/50 p-4"><h3 className="font-mono text-xs uppercase tracking-widest text-gold">Chủ ngữ</h3><ol className="mt-3 space-y-2 text-cream">{(p.left ?? []).map((item, i) => <li key={i}>{i + 1}. {item}</li>)}</ol></div>
+          <div className="rounded-xl border border-gold/25 bg-pitch/50 p-4"><h3 className="font-mono text-xs uppercase tracking-widest text-gold">Câu cần ghép</h3><ol className="mt-3 space-y-2 text-cream">{(p.left ?? []).map((item, i) => <li key={i}>{i + 1}. {item}</li>)}</ol></div>
           <div className="rounded-xl border border-gold/25 bg-pitch/50 p-4"><h3 className="font-mono text-xs uppercase tracking-widest text-gold">Lựa chọn ghép</h3><ol className="mt-3 space-y-2 text-cream">{(p.right ?? []).map((item, i) => <li key={i}>{i + 1}. {item}</li>)}</ol></div>
         </div>
       );
@@ -90,7 +90,7 @@ export default function AnswerReviewQuestion({ question }) {
       </div>
       <section className="mt-4 rounded-xl border border-gold/35 bg-gold/10 p-4" aria-label="Giải thích ngữ pháp">
         <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-gold-bright">Vì sao?</h3>
-        <p className="mt-2 leading-relaxed text-cream">{explanation}</p>
+        <p className="mt-2 whitespace-pre-line leading-relaxed text-cream">{explanation}</p>
       </section>
     </div>
   );

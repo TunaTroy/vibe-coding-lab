@@ -1,0 +1,46 @@
+{
+  "reportLinks": 52,
+  "missingLinks": [],
+  "sourceDrift": [],
+  "curriculumHashesUnchanged": true,
+  "backendFindings": [
+    "legacy-pre-submit-explanation-leak",
+    "legacy-submit-key-oracle"
+  ],
+  "browserFindings": [
+    "partial-refresh",
+    "partial-navigation",
+    "last-selection-auto-lock"
+  ],
+  "viewports": [
+    {
+      "id": "responsive-desktop",
+      "status": "PASS",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "minBlankHeight": 40
+    },
+    {
+      "id": "responsive-tablet",
+      "status": "PASS",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "minBlankHeight": 40
+    },
+    {
+      "id": "responsive-mobile",
+      "status": "PASS",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "minBlankHeight": 48
+    }
+  ],
+  "pageErrors": [],
+  "reportSha256": "c7f5b91b110f72e387190e9a41ba2ea826e3832f7bc12f70d6d759ab40769a07"
+}

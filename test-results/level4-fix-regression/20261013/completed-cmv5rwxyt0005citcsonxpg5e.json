@@ -1,0 +1,244 @@
+{
+  "id": "cmv5rwxyt0005citcsonxpg5e",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmt78ayzk00038jkj21e8qsxi",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 1,
+    "name": "Trắc Nghiệm",
+    "passScore": 70,
+    "coinReward": 10
+  },
+  "questions": [
+    {
+      "id": "cmv5rwxyt0007citcsr62jgup",
+      "questionId": "cmv2gn2a6000gybbvstv8nwgs",
+      "position": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "You ___ water after playing outside.",
+      "payload": {
+        "options": [
+          "drinking",
+          "drank",
+          "drink",
+          "drinks"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ you, dùng dạng nguyên mẫu drink."
+      }
+    },
+    {
+      "id": "cmv5rwxyt0008citcci9oc1c7",
+      "questionId": "cmv2gn2ai001qybbvybj2wfsm",
+      "position": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Lily ___ her homework and then ___ TV every evening.",
+      "payload": {
+        "options": [
+          "do / watches",
+          "do / watch",
+          "does / watches",
+          "does / watch"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "Lily là một người; do đổi thành does và watch thêm -es thành watches."
+      }
+    },
+    {
+      "id": "cmv5rwxyt0009citcwri8nfal",
+      "questionId": "cmv2gn2aj001uybbvuk3gsfp6",
+      "position": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "On school days, Leo ___ TV before breakfast.",
+      "payload": {
+        "options": [
+          "not watches",
+          "don't watch",
+          "doesn't watch",
+          "doesn't watches"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "Leo là chủ ngữ số ít nên dùng doesn't; sau doesn't, động từ chính giữ nguyên mẫu watch."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000acitcmsti89x1",
+      "questionId": "cmv2gn2a30006ybbvj9n06nie",
+      "position": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My dad ___ dinner every evening.",
+      "payload": {
+        "options": [
+          "cook",
+          "cooks",
+          "cooked",
+          "cooking"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "My dad chỉ một người; ở thì hiện tại đơn, cook thêm -s thành cooks."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000bcitcokytqngs",
+      "questionId": "cmv2gn2ab000wybbvtzoydqe6",
+      "position": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Tom and Lily ___ to the library on Mondays.",
+      "payload": {
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "went"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Tom and Lily là hai người nên dùng dạng nguyên mẫu go."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000ccitc7m5hy6tc",
+      "questionId": "cmv2gn2al0020ybbvw2nyv4p0",
+      "position": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The boy and his best friend ___ their bikes after school.",
+      "payload": {
+        "options": [
+          "rides",
+          "ride",
+          "riding",
+          "rode"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "The boy and his best friend chỉ hai người; hai chủ ngữ nối bằng and nên dùng ride."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000dcitcdraayahp",
+      "questionId": "cmv2gn29s0002ybbv547mehu9",
+      "position": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Nora ___ to school with her brother every morning.",
+      "payload": {
+        "options": [
+          "walking",
+          "walked",
+          "walk",
+          "walks"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Nora là một người; ở thì hiện tại đơn, walk thêm -s thành walks."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000ecitcwmuyuzbc",
+      "questionId": "cmv2gn2ad0014ybbvrelcevt5",
+      "position": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "We ___ not watch TV before school.",
+      "payload": {
+        "options": [
+          "does",
+          "are",
+          "is",
+          "do"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Với we, câu phủ định hiện tại đơn dùng do not rồi đến watch nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000fcitc6wwmam6e",
+      "questionId": "cmv2gn2ac0012ybbv6j00o9o5",
+      "position": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "He ___ not eat meat.",
+      "payload": {
+        "options": [
+          "does",
+          "do",
+          "is",
+          "are"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Với he, câu phủ định hiện tại đơn dùng does not rồi đến eat nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5rwxyt000gcitc9ldqet8t",
+      "questionId": "cmv2gn2a40008ybbveqr1c12q",
+      "position": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ my teeth after breakfast.",
+      "payload": {
+        "options": [
+          "brushed",
+          "brushing",
+          "brushes",
+          "brush"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ I, động từ giữ dạng nguyên mẫu brush."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 10,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmv5rwxyt0007citcsr62jgup": 2,
+      "cmv5rwxyt0008citcci9oc1c7": 2,
+      "cmv5rwxyt0009citcwri8nfal": 2,
+      "cmv5rwxyt000acitcmsti89x1": 1,
+      "cmv5rwxyt000bcitcokytqngs": 0,
+      "cmv5rwxyt000ccitc7m5hy6tc": 1,
+      "cmv5rwxyt000dcitcdraayahp": 3,
+      "cmv5rwxyt000ecitcwmuyuzbc": 3,
+      "cmv5rwxyt000fcitc6wwmam6e": 0,
+      "cmv5rwxyt000gcitc9ldqet8t": 3
+    }
+  }
+}

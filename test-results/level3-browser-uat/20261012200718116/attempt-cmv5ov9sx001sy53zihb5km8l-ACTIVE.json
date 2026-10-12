@@ -1,0 +1,241 @@
+{
+  "id": "cmv5ov9sx001sy53zihb5km8l",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5ov9sx001uy53z0a819kcl",
+      "questionId": "cmv5nlp53001v12otgrw01w98",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The boys with a little sister ___ at this school, and their sister ___ nearby. (be / live)",
+          "The box of crayons ___ on the shelf, and its lid ___ tightly. (be / close)",
+          "The boxes of chalk ___ on the shelf, and their lids ___ tightly. (be / close)",
+          "The girl with two brothers ___ at this school, and her brothers ___ nearby. (be / live)"
+        ],
+        "right": [
+          "are / close",
+          "is / closes",
+          "are / lives",
+          "is / live"
+        ]
+      },
+      "answer": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "cmv5ov9sx001vy53z07lyny0c",
+      "questionId": "cmv5nlp4k000j12otqemhpn4y",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ a new puzzle each week. (try)",
+          "We ___ our toy cars together. (fix)",
+          "Ana ___ a new game every Friday. (try)",
+          "My uncle ___ old clocks. (fix)"
+        ],
+        "right": [
+          "fixes",
+          "tries",
+          "try",
+          "fix"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx001wy53zczjkmmfa",
+      "questionId": "cmv5nlp54001x12otld9cc8ty",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My brothers and I ___ chess, and our friends ___ music. (like / enjoy)",
+          "One of the twins ___ chess, and both twins ___ music. (like / enjoy)",
+          "Mia and Ben ___ chess, and their sister ___ music. (like / enjoy)",
+          "Each of the children ___ chess, and their teacher ___ music. (like / enjoy)"
+        ],
+        "right": [
+          "likes / enjoy",
+          "like / enjoys",
+          "like / enjoy",
+          "likes / enjoys"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx001xy53z9z0hh7sb",
+      "questionId": "cmv5nlp4j000f12otr7jxxps3",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ a comic before bed. (read)",
+          "You ___ to the library on Mondays. (go)",
+          "My dad ___ a story to me every night. (read)",
+          "Our teacher ___ to school by bus. (go)"
+        ],
+        "right": [
+          "go",
+          "reads",
+          "read",
+          "goes"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx001yy53znw6542qk",
+      "questionId": "cmv5nlp4v001912otdq8zg26h",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The two art teachers ___ us on Fridays. (help; khẳng định)",
+          "The new art teacher ___ us on Mondays. (help; khẳng định)",
+          "My best friend ___ in our street. (live; phủ định)",
+          "My three best friends ___ in our street. (live; phủ định)"
+        ],
+        "right": [
+          "does not live",
+          "help",
+          "helps",
+          "do not live"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx001zy53zmb83b47v",
+      "questionId": "cmv5nlp4g000912ot42d3swhe",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "You ___ chess at lunchtime. (play)",
+          "My friends ___ our music lessons. (enjoy)",
+          "Leo ___ drawing animals. (enjoy)",
+          "Nora ___ the piano every evening. (play)"
+        ],
+        "right": [
+          "enjoys",
+          "enjoy",
+          "play",
+          "plays"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx0020y53z07eekwa7",
+      "questionId": "cmv5nlp4q000x12otvck2ar67",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ the school gates ___ at eight? (open)",
+          "___ your parents ___ lunch at home? (eat)",
+          "___ this shop ___ at nine? (open)",
+          "___ your brother ___ rice for lunch? (eat)"
+        ],
+        "right": [
+          "Do / eat",
+          "Does / eat",
+          "Does / open",
+          "Do / open"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx0021y53zzddxa2vg",
+      "questionId": "cmv5nlp4u001712ottq9j12zz",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng vị trí thông thường của never; không thêm do not hoặc does not.",
+      "payload": {
+        "left": [
+          "Our teachers ___ unkind. (never / be)",
+          "Our teacher ___ unkind. (never / be)",
+          "Tuan ___ his lunch box. (never / forget)",
+          "The twins ___ their lunch boxes. (never / forget)"
+        ],
+        "right": [
+          "is never",
+          "are never",
+          "never forgets",
+          "never forget"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx0022y53zvcuw0d8e",
+      "questionId": "cmv5nlp4v001b12otky9me5n1",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Luca ___ the washing-up before school. (do; phủ định)",
+          "Luca ___ the washing-up after dinner. (do; khẳng định)",
+          "We ___ the washing-up during lessons. (do; phủ định)",
+          "We ___ the washing-up together. (do; khẳng định)"
+        ],
+        "right": [
+          "do",
+          "do not do",
+          "does not do",
+          "does"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ov9sx0023y53zcze2iqwb",
+      "questionId": "cmv5nlp50001n12otmzjf50al",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The woman ___ a car. (have; phủ định)",
+          "The children ___ pictures each Friday. (draw; khẳng định)",
+          "The child ___ a picture each Friday. (draw; khẳng định)",
+          "The women ___ cars. (have; phủ định)"
+        ],
+        "right": [
+          "draws",
+          "does not have",
+          "draw",
+          "do not have"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

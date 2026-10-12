@@ -1,0 +1,4 @@
+{
+  "result": "PASS",
+  "checks": "[\"last fill is ready, editable, and emits no save\",\"replace final and earlier blanks; clear releases token\",\"blank-first then token also works\",\"duplicate and rapid same-turn events preserve uniqueness\",\"double-click detail=2 does not clear newly filled blank\",\"incomplete confirm cannot save\",\"partial draft remount retains exact indexes and multiword tokens\",\"authoritative selected answer wins over draft\",\"no key or rationale rendered\",\"pending confirmation sends once, disables editing and announces save\",\"save failure keeps choices and exposes explicit retry\",\"Boss draft remains editable and emits partial arrays without local confirm\",\"accessible held and filled states identify token and blank\",\"cancelling held token updates both visual and announced state\"]"
+}

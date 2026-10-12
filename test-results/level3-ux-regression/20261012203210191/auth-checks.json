@@ -1,0 +1,24 @@
+[
+  {
+    "id": "A01",
+    "result": "PASS",
+    "notes": "Requested running URL opens in Chrome and unauthenticated access redirects to login.",
+    "evidence": [
+      "01-original-url-login.png"
+    ]
+  },
+  {
+    "id": "A02",
+    "result": "PASS",
+    "notes": "Disposable QA user registered through the normal UI on the isolated backend.",
+    "evidence": []
+  },
+  {
+    "id": "A03",
+    "result": "PASS",
+    "notes": "Present Simple journey loads; Level 3 card is locked for a newly registered learner.",
+    "evidence": [
+      "02-new-user-locked-journey.png"
+    ]
+  }
+]

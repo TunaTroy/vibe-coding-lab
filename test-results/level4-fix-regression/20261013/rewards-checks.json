@@ -1,0 +1,58 @@
+[
+  {
+    "id": "login-rewards",
+    "result": "PASS",
+    "notes": "Normal password login to isolated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "score-7",
+    "result": "PASS",
+    "notes": "7/10 through UI: +0 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+    "evidence": [
+      "score-7-result.png"
+    ]
+  },
+  {
+    "id": "score-8",
+    "result": "PASS",
+    "notes": "8/10 through UI: +0 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+    "evidence": [
+      "score-8-result.png"
+    ]
+  },
+  {
+    "id": "first-perfect",
+    "result": "PASS",
+    "notes": "10/10 through UI: +30 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+    "evidence": [
+      "first-perfect-result.png"
+    ]
+  },
+  {
+    "id": "perfect-review",
+    "result": "PASS",
+    "notes": "Ten passages review uses the same shuffled snapshot, distinguishes choices and correct answers, and shows approved Vietnamese explanations.",
+    "evidence": []
+  },
+  {
+    "id": "repeat-perfect",
+    "result": "PASS",
+    "notes": "10/10 through UI: +0 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+    "evidence": [
+      "repeat-perfect-result.png"
+    ]
+  },
+  {
+    "id": "fresh-attempt-clean",
+    "result": "PASS",
+    "notes": "New shuffled attempt inherits no completed draft.",
+    "evidence": []
+  },
+  {
+    "id": "console-rewards",
+    "result": "PASS",
+    "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+    "evidence": []
+  }
+]

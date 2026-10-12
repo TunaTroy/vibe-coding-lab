@@ -1,0 +1,244 @@
+{
+  "id": "cmv5pv2j10004qdtqa6htph1d",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmt78ayzk00038jkj21e8qsxi",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 1,
+    "name": "Trắc Nghiệm",
+    "passScore": 70,
+    "coinReward": 10
+  },
+  "questions": [
+    {
+      "id": "cmv5pv2j10006qdtqw0z1y0w6",
+      "questionId": "cmv2gn2a6000gybbvstv8nwgs",
+      "position": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "You ___ water after playing outside.",
+      "payload": {
+        "options": [
+          "drinks",
+          "drink",
+          "drank",
+          "drinking"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ you, dùng dạng nguyên mẫu drink."
+      }
+    },
+    {
+      "id": "cmv5pv2j10007qdtql5gtzpvx",
+      "questionId": "cmv2gn2a7000kybbvoeal8mrr",
+      "position": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My friends ___ in music class.",
+      "payload": {
+        "options": [
+          "sings",
+          "sang",
+          "singing",
+          "sing"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "My friends là chủ ngữ số nhiều nên dùng sing."
+      }
+    },
+    {
+      "id": "cmv5pv2j10008qdtq4y0p7mg6",
+      "questionId": "cmv2gn2a4000aybbvpjbxgr5x",
+      "position": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The dog ___ when someone knocks.",
+      "payload": {
+        "options": [
+          "barks",
+          "barking",
+          "bark",
+          "barked"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "The dog là chủ ngữ số ít; bark thêm -s thành barks."
+      }
+    },
+    {
+      "id": "cmv5pv2j10009qdtq8zq29gc0",
+      "questionId": "cmv2gn2aj001uybbvuk3gsfp6",
+      "position": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "On school days, Leo ___ TV before breakfast.",
+      "payload": {
+        "options": [
+          "doesn't watch",
+          "don't watch",
+          "not watches",
+          "doesn't watches"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Leo là chủ ngữ số ít nên dùng doesn't; sau doesn't, động từ chính giữ nguyên mẫu watch."
+      }
+    },
+    {
+      "id": "cmv5pv2j1000aqdtqvdgsjtbp",
+      "questionId": "cmv2gn2ai001qybbvybj2wfsm",
+      "position": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Lily ___ her homework and then ___ TV every evening.",
+      "payload": {
+        "options": [
+          "do / watch",
+          "do / watches",
+          "does / watches",
+          "does / watch"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "Lily là một người; do đổi thành does và watch thêm -es thành watches."
+      }
+    },
+    {
+      "id": "cmv5pv2j1000bqdtq2hyft23u",
+      "questionId": "cmv2gn2aa000uybbvbqj361r4",
+      "position": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ two pencils in my bag.",
+      "payload": {
+        "options": [
+          "had",
+          "have",
+          "has",
+          "having"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "Với I ở thì hiện tại đơn, dùng have."
+      }
+    },
+    {
+      "id": "cmv5pv2j1000cqdtql5b8apx7",
+      "questionId": "cmv2gn2a6000eybbvsx9lv1io",
+      "position": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Ben ___ his bike to school on Fridays.",
+      "payload": {
+        "options": [
+          "ride",
+          "riding",
+          "rode",
+          "rides"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Ben là một người; ride thêm -s thành rides trong thì hiện tại đơn."
+      }
+    },
+    {
+      "id": "cmv5pv2j1000dqdtqzoh5iaa6",
+      "questionId": "cmv2gn2aj001sybbvkgemp5ud",
+      "position": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The books in Maya's bag ___ to her brother.",
+      "payload": {
+        "options": [
+          "belonging",
+          "belongs",
+          "belonged",
+          "belong"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Chủ ngữ chính là the books, số nhiều; in Maya's bag chỉ vị trí, nên dùng belong."
+      }
+    },
+    {
+      "id": "cmv5pv2j1000eqdtqp3j7zjlb",
+      "questionId": "cmv2gn2ae0018ybbvxdher2la",
+      "position": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The bus ___ at our school every morning.",
+      "payload": {
+        "options": [
+          "stopped",
+          "stops",
+          "stopping",
+          "stop"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "The bus là chủ ngữ số ít; stop thêm -s thành stops."
+      }
+    },
+    {
+      "id": "cmv5pv2j1000fqdtqaonknohg",
+      "questionId": "cmv2gn2ab000wybbvtzoydqe6",
+      "position": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Tom and Lily ___ to the library on Mondays.",
+      "payload": {
+        "options": [
+          "go",
+          "goes",
+          "went",
+          "going"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Tom and Lily là hai người nên dùng dạng nguyên mẫu go."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 10,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmv5pv2j10006qdtqw0z1y0w6": 1,
+      "cmv5pv2j10007qdtql5gtzpvx": 3,
+      "cmv5pv2j10008qdtq4y0p7mg6": 0,
+      "cmv5pv2j10009qdtq8zq29gc0": 0,
+      "cmv5pv2j1000aqdtqvdgsjtbp": 2,
+      "cmv5pv2j1000bqdtq2hyft23u": 1,
+      "cmv5pv2j1000cqdtql5b8apx7": 3,
+      "cmv5pv2j1000dqdtqzoh5iaa6": 3,
+      "cmv5pv2j1000eqdtqp3j7zjlb": 1,
+      "cmv5pv2j1000fqdtqaonknohg": 0
+    }
+  }
+}

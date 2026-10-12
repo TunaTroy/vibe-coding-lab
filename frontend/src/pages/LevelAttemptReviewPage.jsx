@@ -9,6 +9,7 @@ import Card from "../components/ui/Card";
 import { useAuth } from "../hooks/useAuth";
 import { getErrorMessage } from "../services/api";
 import { fetchLevelAttempt } from "../services/levelService";
+import { reconcileMatchingDrafts } from "../services/matchingDrafts";
 
 export default function LevelAttemptReviewPage() {
   const { levelId = "", attemptId = "" } = useParams();
@@ -21,6 +22,7 @@ export default function LevelAttemptReviewPage() {
   const questionRef = useRef(null);
 
   useEffect(() => {
+    if (!user) return undefined;
     let mounted = true;
     setAttempt(null);
     setError("");
@@ -31,11 +33,12 @@ export default function LevelAttemptReviewPage() {
           setError("Bài làm này chưa sẵn sàng để xem lại.");
           return;
         }
+        reconcileMatchingDrafts(user.id, response);
         setAttempt(response);
       })
       .catch((cause) => mounted && setError(getErrorMessage(cause)));
     return () => { mounted = false; };
-  }, [attemptId, levelId]);
+  }, [attemptId, levelId, user?.id]);
 
   const total = attempt?.questions.length ?? 0;
   const requested = Number(searchParams.get("q") ?? 1);
@@ -53,8 +56,8 @@ export default function LevelAttemptReviewPage() {
     <PageShell user={user} onLogout={handleLogout} active="levels">
       <main className="mx-auto max-w-4xl pb-12">
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-          <button type="button" onClick={() => navigate(`/play/${levelId}?completed=${attemptId}`)} className="font-mono text-sm text-cream/70 transition-colors hover:text-gold-bright">← Kết quả</button>
-          <button type="button" onClick={() => navigate(levelListPath)} className="font-mono text-sm text-cream/70 transition-colors hover:text-gold-bright">Danh sách level →</button>
+          <button type="button" onClick={() => navigate(`/play/${levelId}?completed=${attemptId}`)} className="min-h-11 min-w-11 rounded-lg px-3 font-mono text-sm text-cream/70 transition-colors hover:text-gold-bright">← Kết quả</button>
+          <button type="button" onClick={() => navigate(levelListPath)} className="min-h-11 min-w-11 rounded-lg px-3 font-mono text-sm text-cream/70 transition-colors hover:text-gold-bright">Danh sách level →</button>
         </div>
 
         <header className="mb-6 rounded-2xl border border-gold/30 bg-gradient-to-r from-[#263424] to-[#181c18] p-5 sm:p-7">
@@ -77,7 +80,7 @@ export default function LevelAttemptReviewPage() {
                   onClick={() => goTo(i + 1)}
                   aria-label={`Câu ${i + 1}: ${item.review?.isCorrect ? "đúng" : "chưa đúng"}`}
                   aria-current={i === index ? "step" : undefined}
-                  className={`flex h-10 w-10 items-center justify-center rounded-lg border-2 font-mono text-sm font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-bright ${i === index ? "border-gold-bright bg-gold/20 text-gold-bright" : item.review?.isCorrect ? "border-emerald-400/40 bg-emerald-400/10 text-emerald-300 hover:border-emerald-300" : "border-crimson/45 bg-crimson/10 text-[#ff9d92] hover:border-crimson"}`}
+                  className={`flex h-11 w-11 items-center justify-center rounded-lg border-2 font-mono text-sm font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-bright ${i === index ? "border-gold-bright bg-gold/20 text-gold-bright" : item.review?.isCorrect ? "border-emerald-400/40 bg-emerald-400/10 text-emerald-300 hover:border-emerald-300" : "border-crimson/45 bg-crimson/10 text-[#ff9d92] hover:border-crimson"}`}
                 >{i + 1}</button>
               ))}
             </nav>
@@ -87,9 +90,9 @@ export default function LevelAttemptReviewPage() {
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-              <Button variant="secondary" onClick={() => goTo(index)} disabled={index === 0}>← Câu trước</Button>
+              <Button className="min-h-11" variant="secondary" onClick={() => goTo(index)} disabled={index === 0}>← Câu trước</Button>
               <span className="font-mono text-xs font-bold uppercase tracking-widest text-gold-bright" aria-live="polite">Câu {index + 1} / {total}</span>
-              <Button onClick={() => goTo(index + 2)} disabled={index === total - 1}>Câu tiếp →</Button>
+              <Button className="min-h-11" onClick={() => goTo(index + 2)} disabled={index === total - 1}>Câu tiếp →</Button>
             </div>
           </>
         )}

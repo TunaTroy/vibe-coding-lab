@@ -1,0 +1,105 @@
+[
+  {
+    "id": "LOGIN-extras",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "UX-desktop",
+    "result": "PASS",
+    "notes": "Active set layout: {\"width\":1440,\"documentWidth\":1440,\"smallButtons\":[{\"label\":\"← Levels\",\"width\":52.78125,\"height\":16}],\"overflow\":[]}",
+    "evidence": [
+      "active-desktop.png"
+    ]
+  },
+  {
+    "id": "UX-tablet",
+    "result": "PASS",
+    "notes": "Active set layout: {\"width\":768,\"documentWidth\":768,\"smallButtons\":[{\"label\":\"← Levels\",\"width\":52.78125,\"height\":16}],\"overflow\":[]}",
+    "evidence": [
+      "active-tablet.png"
+    ]
+  },
+  {
+    "id": "UX-mobile",
+    "result": "PASS",
+    "notes": "Active set layout: {\"width\":390,\"documentWidth\":390,\"smallButtons\":[{\"label\":\"← Levels\",\"width\":52.78125,\"height\":16}],\"overflow\":[]}",
+    "evidence": [
+      "active-mobile.png"
+    ]
+  },
+  {
+    "id": "UX-instructions",
+    "result": "FAIL",
+    "notes": "At 390px the choices are BELOW all four sentences, while the instruction and active label say right. The fourth selection locks without warning, and no instruction explains that one wrong pair loses the whole set.",
+    "evidence": [
+      "active-mobile.png",
+      "09-fourth-pair-auto-lock.png"
+    ]
+  },
+  {
+    "id": "T01",
+    "result": "PASS",
+    "notes": "Browser Back/Forward and level-card reentry retain the same ongoing attempt.",
+    "evidence": []
+  },
+  {
+    "id": "T02",
+    "result": "PASS",
+    "notes": "Offline answer-save shows a network error and retains in-page picks. After reconnecting, reselecting a pair successfully saves; no automatic retry button is offered.",
+    "evidence": [
+      "network-offline-save-error.png"
+    ]
+  },
+  {
+    "id": "T03",
+    "result": "PASS",
+    "notes": "Stale authenticated tab receives HTTP 401 with a Vietnamese session-expired message after logout in another tab.",
+    "evidence": [
+      "session-expired-save.png"
+    ]
+  },
+  {
+    "id": "T04",
+    "result": "PASS",
+    "notes": "Reload after logout redirects to login, without exposing the attempt or correct answers.",
+    "evidence": []
+  },
+  {
+    "id": "T05",
+    "result": "PASS",
+    "notes": "Normal relogin resumes the same attempt; previously saved complete answer survives. Rejected unsaved second answer is absent.",
+    "evidence": []
+  },
+  {
+    "id": "G03",
+    "result": "PASS",
+    "notes": "A 1/10 attempt correctly displays failure, zero stars, and +0 Coin.",
+    "evidence": [
+      "fail-result.png"
+    ]
+  },
+  {
+    "id": "I-progression",
+    "result": "PASS",
+    "notes": "Level 4 is unlocked after passing Level 3; later failed replay preserves best progress. Boss and Level 5 remain locked. No Level 4 or Boss attempt was started.",
+    "evidence": [
+      "progression-after-replays.png"
+    ]
+  },
+  {
+    "id": "H-history",
+    "result": "PASS",
+    "notes": "The actual Level 3 history dropdown lists saved completed attempts.",
+    "evidence": [
+      "history-completed-attempts.png"
+    ]
+  },
+  {
+    "id": "H-historical",
+    "result": "PASS",
+    "notes": "Original 7/10 attempt and all its reviewed mappings are unchanged after later replays.",
+    "evidence": []
+  }
+]

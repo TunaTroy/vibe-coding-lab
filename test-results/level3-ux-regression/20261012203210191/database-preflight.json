@@ -1,0 +1,155 @@
+{
+  "stamp": "20261012203210191",
+  "name": "todo_app_coin_test_20261012203210191",
+  "backup": "C:\\Users\\AD\\Documents\\vibe-coding-lab\\.local-backups\\todo_app_pre_ux_regression_20261012203210191.dump",
+  "artifact": "C:\\Users\\AD\\Documents\\vibe-coding-lab\\test-results\\level3-ux-regression\\20261012203210191",
+  "before": {
+    "identity": {
+      "database": "todo_app",
+      "schema": "public",
+      "address": "::1/128",
+      "port": 5432
+    },
+    "hashes": {
+      "_prisma_migrations": {
+        "count": 9,
+        "hash": "8f05505db1d75fb63edd1baa045426d4"
+      },
+      "boss_attempt_questions": {
+        "count": 20,
+        "hash": "dda7e5841198e2098781f8aadb083559"
+      },
+      "boss_attempts": {
+        "count": 2,
+        "hash": "2232d429ee42b088375cbbcbdce8e332"
+      },
+      "boss_checkpoints": {
+        "count": 1,
+        "hash": "a875fbcbb8736d4ea62e8a9bf3c9b7cd"
+      },
+      "boss_progress": {
+        "count": 1,
+        "hash": "b424880abbdf87c814a15b50580417d1"
+      },
+      "boss_questions": {
+        "count": 20,
+        "hash": "b78c3d4227d8d15b868a019e60e165d5"
+      },
+      "coin_conquest_claims": {
+        "count": 6,
+        "hash": "b2ce233acc406137c97974a916da85fa"
+      },
+      "coin_transactions": {
+        "count": 14,
+        "hash": "ac87dd97c8941db6315588aaa2772ddd"
+      },
+      "level_attempt_questions": {
+        "count": 140,
+        "hash": "662b7709ffa899b00e8fe9060852ee3d"
+      },
+      "level_attempts": {
+        "count": 14,
+        "hash": "1f6e2050d2eecc0277fb7e47dddc13ff"
+      },
+      "level_progress": {
+        "count": 17,
+        "hash": "e5bc3636294b72e1cbbfb66e1d015c80"
+      },
+      "levels": {
+        "count": 5,
+        "hash": "d07a2b62ad8169ce6a082bf61d3abc27"
+      },
+      "questions": {
+        "count": 170,
+        "hash": "47c779643905ab5a32b8c2e99c65de8f"
+      },
+      "tenses": {
+        "count": 1,
+        "hash": "b692e11cbc6993fe810a4774298b3fcf"
+      },
+      "todos": {
+        "count": 1,
+        "hash": "e34143081b539ba662f2ca636615e2ea"
+      },
+      "users": {
+        "count": 8,
+        "hash": "0f20b81d0e3b696164ecf564208ab0dd"
+      }
+    }
+  },
+  "restored": {
+    "identity": {
+      "database": "todo_app_coin_test_20261012203210191",
+      "schema": "public",
+      "address": "::1/128",
+      "port": 5432
+    },
+    "hashes": {
+      "_prisma_migrations": {
+        "count": 9,
+        "hash": "8f05505db1d75fb63edd1baa045426d4"
+      },
+      "boss_attempt_questions": {
+        "count": 20,
+        "hash": "dda7e5841198e2098781f8aadb083559"
+      },
+      "boss_attempts": {
+        "count": 2,
+        "hash": "2232d429ee42b088375cbbcbdce8e332"
+      },
+      "boss_checkpoints": {
+        "count": 1,
+        "hash": "a875fbcbb8736d4ea62e8a9bf3c9b7cd"
+      },
+      "boss_progress": {
+        "count": 1,
+        "hash": "b424880abbdf87c814a15b50580417d1"
+      },
+      "boss_questions": {
+        "count": 20,
+        "hash": "b78c3d4227d8d15b868a019e60e165d5"
+      },
+      "coin_conquest_claims": {
+        "count": 6,
+        "hash": "b2ce233acc406137c97974a916da85fa"
+      },
+      "coin_transactions": {
+        "count": 14,
+        "hash": "ac87dd97c8941db6315588aaa2772ddd"
+      },
+      "level_attempt_questions": {
+        "count": 140,
+        "hash": "662b7709ffa899b00e8fe9060852ee3d"
+      },
+      "level_attempts": {
+        "count": 14,
+        "hash": "1f6e2050d2eecc0277fb7e47dddc13ff"
+      },
+      "level_progress": {
+        "count": 17,
+        "hash": "e5bc3636294b72e1cbbfb66e1d015c80"
+      },
+      "levels": {
+        "count": 5,
+        "hash": "d07a2b62ad8169ce6a082bf61d3abc27"
+      },
+      "questions": {
+        "count": 170,
+        "hash": "47c779643905ab5a32b8c2e99c65de8f"
+      },
+      "tenses": {
+        "count": 1,
+        "hash": "b692e11cbc6993fe810a4774298b3fcf"
+      },
+      "todos": {
+        "count": 1,
+        "hash": "e34143081b539ba662f2ca636615e2ea"
+      },
+      "users": {
+        "count": 8,
+        "hash": "0f20b81d0e3b696164ecf564208ab0dd"
+      }
+    }
+  },
+  "backupSha256": "4f3330574e229797230efed4b4c93e74ad632e56f9da1fefc6fab5a240504483"
+}

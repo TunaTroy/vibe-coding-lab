@@ -1,0 +1,126 @@
+{
+  "id": "cmv5pvf3n000yqdtqgn2gkqqz",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2h0001wmnkkck81474",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 2,
+    "name": "Điền Từ",
+    "passScore": 70,
+    "coinReward": 15
+  },
+  "questions": [
+    {
+      "id": "cmv5pvf3n0010qdtqmqqv0bnf",
+      "questionId": "cmv3es0h50026wy06okpbm4ki",
+      "position": 1,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng do, the children và put để hoàn thành câu hỏi Where ở hiện tại đơn. Sắp xếp các từ đúng thứ tự, không thêm từ khác hoặc dùng phủ định.",
+      "payload": {
+        "sentence": "When the lesson ends, where ___ their books?"
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0011qdtqj2e5vt9s",
+      "questionId": "cmv3es0gs0014wy0694hwr4zm",
+      "position": 2,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của do.",
+      "payload": {
+        "sentence": "Leo ___ a spelling exercise before breakfast every day."
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0012qdtq9vqe8pdl",
+      "questionId": "cmv3es0gw001gwy06nth3hxoo",
+      "position": 3,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng your parents và cook để tạo phần đầu câu hỏi hiện tại đơn. Thêm trợ động từ phù hợp; không thêm từ khác hoặc dùng phủ định.",
+      "payload": {
+        "sentence": "___ dinner together on weekdays?"
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0013qdtqd9bgkc5r",
+      "questionId": "cmv3es0gy001mwy06wlrfunsy",
+      "position": 4,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ, dùng get để hoàn thành câu hỏi hiện tại đơn.",
+      "payload": {
+        "sentence": "What time does Ben ___ home on school days?"
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0014qdtq407295we",
+      "questionId": "cmv3es0gt0018wy06eulr9h49",
+      "position": 5,
+      "type": "FILL_BLANK",
+      "prompt": "Điền cụm phủ định hiện tại đơn của play. Có thể dùng dạng đầy đủ hoặc dạng viết tắt.",
+      "payload": {
+        "sentence": "We ___ video games before school."
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0015qdtqpql140qz",
+      "questionId": "cmv3es0gm000kwy06e02k3r2i",
+      "position": 6,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của be.",
+      "payload": {
+        "sentence": "The playground ___ behind our classroom."
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0016qdtqphhztcs5",
+      "questionId": "cmv3es0h0001uwy06159mypfv",
+      "position": 7,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của face (hướng ra).",
+      "payload": {
+        "sentence": "The windows in this room ___ the garden."
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0017qdtq5j7y6fqe",
+      "questionId": "cmv3es0gp000uwy06y6uwcn2b",
+      "position": 8,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "The cat ___ white paws and a black tail."
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0018qdtqyxsbk9s1",
+      "questionId": "cmv3es0gp000swy06d5i14j5l",
+      "position": 9,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "They ___ lunch in the school dining room."
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pvf3n0019qdtqz3rji2o7",
+      "questionId": "cmv3es0gh000awy068dnrk4a5",
+      "position": 10,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của wash.",
+      "payload": {
+        "sentence": "Grace ___ her lunch box after school."
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

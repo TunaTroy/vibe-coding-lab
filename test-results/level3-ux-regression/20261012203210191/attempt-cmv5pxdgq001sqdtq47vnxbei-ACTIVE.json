@@ -1,0 +1,236 @@
+{
+  "id": "cmv5pxdgq001sqdtq47vnxbei",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5pxdgq001uqdtqbgs3stku",
+      "questionId": "cmv5nlp4n000r12otyg4oo5h6",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My cousins ___ oranges. (like; khẳng định)",
+          "My sister ___ olives. (like; phủ định)",
+          "My sister ___ pears. (like; khẳng định)",
+          "My cousins ___ lemons. (like; phủ định)"
+        ],
+        "right": [
+          "likes",
+          "does not like",
+          "like",
+          "do not like"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgq001vqdtqqmpcan5q",
+      "questionId": "cmv5nlp4i000d12otazo6xn9r",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Tom ___ a puzzle after school. (do)",
+          "I ___ my homework before dinner. (do)",
+          "My sister ___ a red lunch box. (have)",
+          "We ___ two short breaks each morning. (have)"
+        ],
+        "right": [
+          "do",
+          "has",
+          "does",
+          "have"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgq001wqdtqnjk95803",
+      "questionId": "cmv5nlp4x001f12othc6pa7ot",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "How often ___ you visit the library?",
+          "How often ___ your sister visit the library?",
+          "Why ___ the library quiet in the morning?",
+          "Why ___ the reading rooms quiet in the morning?"
+        ],
+        "right": [
+          "are",
+          "does",
+          "is",
+          "do"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgq001xqdtqkc32n59a",
+      "questionId": "cmv5nlp51001r12oteymwt7l8",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Is the art room open? Yes, it ___.",
+          "Are these your pencils? Yes, they ___.",
+          "Are you ready, Nam? Yes, I ___.",
+          "Is your sister in the choir? No, she ___."
+        ],
+        "right": [
+          "is",
+          "is not",
+          "are",
+          "am"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgq001yqdtqnd12u66l",
+      "questionId": "cmv5nlp53001v12otgrw01w98",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The girl with two brothers ___ at this school, and her brothers ___ nearby. (be / live)",
+          "The boxes of chalk ___ on the shelf, and their lids ___ tightly. (be / close)",
+          "The boys with a little sister ___ at this school, and their sister ___ nearby. (be / live)",
+          "The box of crayons ___ on the shelf, and its lid ___ tightly. (be / close)"
+        ],
+        "right": [
+          "are / close",
+          "are / lives",
+          "is / live",
+          "is / closes"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgq001zqdtqwlaq7dy6",
+      "questionId": "cmv5nlp4h000b12ot5iwgebp1",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ in the kitchen, and my shoes ___ by the door. (be / be)",
+          "I ___ ready for school, and my bag ___ here. (be / be)",
+          "Kim ___ at home, and her bike ___ outside. (be / be)",
+          "We ___ in class, and our books ___ on the desks. (be / be)"
+        ],
+        "right": [
+          "am / are",
+          "is / is",
+          "are / are",
+          "am / is"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgq0020qdtqmr44s06a",
+      "questionId": "cmv5nlp59002712otxstff62c",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your cousins ready? Yes, they ___.",
+          "___ one of your sisters have a pet? Yes, she ___.",
+          "___ each child ready? Yes, everyone ___.",
+          "___ Mai and her brother have pets? Yes, they ___."
+        ],
+        "right": [
+          "Does / does",
+          "Is / is",
+          "Are / are",
+          "Do / do"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgr0021qdtql8bx0119",
+      "questionId": "cmv5nlp4v001b12otky9me5n1",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ the washing-up together. (do; khẳng định)",
+          "We ___ the washing-up during lessons. (do; phủ định)",
+          "Luca ___ the washing-up before school. (do; phủ định)",
+          "Luca ___ the washing-up after dinner. (do; khẳng định)"
+        ],
+        "right": [
+          "do not do",
+          "does not do",
+          "do",
+          "does"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgr0022qdtqrzfvvs29",
+      "questionId": "cmv5nlp4t001512ot4co1shg2",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng vị trí thông thường của trạng từ tần suất trong câu kể trung tính.",
+      "payload": {
+        "left": [
+          "My neighbours ___ the flowers before breakfast. (usually / water)",
+          "My neighbour ___ the flowers before breakfast. (usually / water)",
+          "Our dog ___ hungry at six. (usually / be)",
+          "Our dogs ___ hungry at six. (usually / be)"
+        ],
+        "right": [
+          "is usually",
+          "usually water",
+          "are usually",
+          "usually waters"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5pxdgr0023qdtqjuqwpr0q",
+      "questionId": "cmv5nlp4j000h12otoql6q664",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The rabbit ___ a carrot after its nap. (eat)",
+          "Two little dogs ___ in the garden. (sleep)",
+          "A little dog ___ near our gate. (sleep)",
+          "The rabbits ___ carrots at lunchtime. (eat)"
+        ],
+        "right": [
+          "sleeps",
+          "eat",
+          "sleep",
+          "eats"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

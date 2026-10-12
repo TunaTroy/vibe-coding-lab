@@ -1,0 +1,10 @@
+{
+  "published": 40,
+  "counts": {
+    "EASY": 12,
+    "MEDIUM": 20,
+    "HARD": 8
+  },
+  "allApprovedContentMatches": true,
+  "draftSha256": "1b84fc6675c69d934a8c2d7a20bcae8cc848b6dc80ec0526b3cc9ecd05dd96b6"
+}

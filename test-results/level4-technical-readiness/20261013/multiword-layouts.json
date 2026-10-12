@@ -1,0 +1,116 @@
+[
+  {
+    "viewport": "desktop",
+    "code": "PS-L4-M09",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "bankButtons": [
+      {
+        "text": "is always",
+        "width": 102.171875,
+        "height": 44
+      },
+      {
+        "text": "keeps",
+        "width": 79,
+        "height": 44
+      },
+      {
+        "text": "usually reads",
+        "width": 133.640625,
+        "height": 44
+      },
+      {
+        "text": "keep",
+        "width": 71.953125,
+        "height": 44
+      },
+      {
+        "text": "reads usually",
+        "width": 133.640625,
+        "height": 44
+      },
+      {
+        "text": "always is",
+        "width": 102.171875,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "code": "PS-L4-M09",
+    "width": 768,
+    "scrollWidth": 768,
+    "bankButtons": [
+      {
+        "text": "is always",
+        "width": 102.171875,
+        "height": 44
+      },
+      {
+        "text": "keeps",
+        "width": 79,
+        "height": 44
+      },
+      {
+        "text": "usually reads",
+        "width": 133.640625,
+        "height": 44
+      },
+      {
+        "text": "keep",
+        "width": 71.953125,
+        "height": 44
+      },
+      {
+        "text": "reads usually",
+        "width": 133.640625,
+        "height": 44
+      },
+      {
+        "text": "always is",
+        "width": 102.171875,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "code": "PS-L4-M09",
+    "width": 390,
+    "scrollWidth": 390,
+    "bankButtons": [
+      {
+        "text": "is always",
+        "width": 102.171875,
+        "height": 44
+      },
+      {
+        "text": "keeps",
+        "width": 79,
+        "height": 44
+      },
+      {
+        "text": "usually reads",
+        "width": 133.640625,
+        "height": 44
+      },
+      {
+        "text": "keep",
+        "width": 71.953125,
+        "height": 44
+      },
+      {
+        "text": "reads usually",
+        "width": 133.640625,
+        "height": 44
+      },
+      {
+        "text": "always is",
+        "width": 102.171875,
+        "height": 44
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Luca ___ the washing-up before school. (do; phủ định)\ndoes not do",
+    "x": 42,
+    "y": 115.53462219238281,
+    "width": 306,
+    "height": 100
+  },
+  {
+    "label": "We ___ the washing-up during lessons. (do; phủ định)\nchọn bên phải →",
+    "x": 42,
+    "y": 229.4653778076172,
+    "width": 306,
+    "height": 100.00001525878906
+  },
+  {
+    "label": "Luca ___ the washing-up after dinner. (do; khẳng định)\nchưa nối",
+    "x": 42,
+    "y": 341.5,
+    "width": 306,
+    "height": 76
+  },
+  {
+    "label": "We ___ the washing-up together. (do; khẳng định)\nchưa nối",
+    "x": 42,
+    "y": 429.5,
+    "width": 306,
+    "height": 76
+  },
+  {
+    "label": "does not do",
+    "x": 42,
+    "y": 557.9653930664062,
+    "width": 306,
+    "height": 52
+  },
+  {
+    "label": "do",
+    "x": 42,
+    "y": 622,
+    "width": 306,
+    "height": 52
+  },
+  {
+    "label": "do not do",
+    "x": 42,
+    "y": 686,
+    "width": 306,
+    "height": 52
+  },
+  {
+    "label": "does",
+    "x": 42,
+    "y": 750,
+    "width": 306,
+    "height": 52
+  }
+]

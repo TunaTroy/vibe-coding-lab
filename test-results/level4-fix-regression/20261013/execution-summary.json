@@ -1,0 +1,404 @@
+{
+  "environment": {
+    "browser": "Chrome 154.0.8037.98",
+    "frontend": "http://localhost:4283",
+    "teachingEnabledBackend": "http://localhost:4204",
+    "teachingDisabledBackend": "http://localhost:4205",
+    "gameplayDatabase": "todo_app_coin_test_20261012213207975",
+    "backendTestsDatabase": "todo_app_coin_test_20261012213421882",
+    "backup": "C:\\Users\\AD\\Documents\\vibe-coding-lab\\.local-backups\\todo_app_before_level4_fixes_20261012213207975.dump",
+    "restoredTableCount": 16
+  },
+  "browserCounts": {
+    "PASS": 46
+  },
+  "browserRecordedChecks": 46,
+  "uniqueBrowserIds": 45,
+  "checks": [
+    {
+      "id": "smoke-5173",
+      "result": "PASS",
+      "notes": "Shared frontend unauthenticated smoke redirects to login; no login/gameplay writes on todo_app.",
+      "evidence": [
+        "shared-5173-login-smoke.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "qa-register",
+      "result": "PASS",
+      "notes": "Disposable learner registered through normal UI on isolated clone.",
+      "evidence": [],
+      "phase": "unlock"
+    },
+    {
+      "id": "level4-unlock-gate",
+      "result": "PASS",
+      "notes": "New learner cannot start Level 4 before passing Level 3.",
+      "evidence": [],
+      "phase": "unlock"
+    },
+    {
+      "id": "prerequisite-1",
+      "result": "PASS",
+      "notes": "Actual UI completed Level 1: 10/10, +10 Coin.",
+      "evidence": [
+        "level1-result.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "prerequisite-2",
+      "result": "PASS",
+      "notes": "Actual UI completed Level 2: 10/10, +15 Coin.",
+      "evidence": [
+        "level2-result.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "prerequisite-3",
+      "result": "PASS",
+      "notes": "Actual UI completed Level 3: 10/10, +20 Coin.",
+      "evidence": [
+        "level3-result.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "level4-unlocked",
+      "result": "PASS",
+      "notes": "Normal Level 1–3 progression completed through UI; Level 4 ready.",
+      "evidence": [
+        "level4-unlocked.png"
+      ],
+      "phase": "unlock"
+    },
+    {
+      "id": "login-interaction",
+      "result": "PASS",
+      "notes": "Normal password login to isolated QA account.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "legacy-interaction",
+      "result": "PASS",
+      "notes": "Both legacy GET and forged POST return 410, no keys or payload, on flag-enabled 4204 and flag-disabled 4205.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "scoring-incomplete",
+      "result": "PASS",
+      "notes": "Whole-passage rule appears before answering; incomplete confirmation disabled.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "refresh-one",
+      "result": "PASS",
+      "notes": "One draft choice restored on exact same attempt/saved bank.",
+      "evidence": [
+        "one-selection-after-refresh.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "refresh-three",
+      "result": "PASS",
+      "notes": "Three of four choices restore with original shuffled indexes.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "navigation-draft",
+      "result": "PASS",
+      "notes": "Leave to journey and return resumes same unfinished passage and draft.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "last-fill-editable",
+      "result": "PASS",
+      "notes": "Fourth selection stays editable and does not save or grade.",
+      "evidence": [
+        "four-filled-still-editable.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "edit-clear-rapid-unique",
+      "result": "PASS",
+      "notes": "Final and earlier blanks can be corrected; double-clicks do not corrupt choices; used tokens remain single-use.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "layout-desktop",
+      "result": "PASS",
+      "notes": "Real Cloze touch interaction and all targets at least 44×44; no horizontal overflow.",
+      "evidence": [
+        "cloze-desktop.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "layout-tablet",
+      "result": "PASS",
+      "notes": "Real Cloze touch interaction and all targets at least 44×44; no horizontal overflow.",
+      "evidence": [
+        "cloze-tablet.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "layout-mobile",
+      "result": "PASS",
+      "notes": "Real Cloze touch interaction and all targets at least 44×44; no horizontal overflow.",
+      "evidence": [
+        "cloze-mobile.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "save-failure",
+      "result": "PASS",
+      "notes": "Aborted real answer request shows explicit retry and preserves choices/draft.",
+      "evidence": [
+        "network-save-error-retry.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "retry-save-state",
+      "result": "PASS",
+      "notes": "Explicit retry succeeds, pending message is visible, server confirmation clears draft.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "one-wrong-blank",
+      "result": "PASS",
+      "notes": "31/32 blanks correct gives 9/10 passages, score 90 and +0 Coin.",
+      "evidence": [
+        "nine-correct-result.png"
+      ],
+      "phase": "interaction"
+    },
+    {
+      "id": "incorrect-review",
+      "result": "PASS",
+      "notes": "Ten passages review uses the same shuffled snapshot, distinguishes choices and correct answers, and shows approved Vietnamese explanations.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "legacy-interaction",
+      "result": "PASS",
+      "notes": "Both legacy GET and forged POST return 410, no keys or payload, on flag-enabled 4204 and flag-disabled 4205.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "completed-immutable",
+      "result": "PASS",
+      "notes": "Completed answer editing rejected by real server.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "console-interaction",
+      "result": "PASS",
+      "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+      "evidence": [],
+      "phase": "interaction"
+    },
+    {
+      "id": "login-rewards",
+      "result": "PASS",
+      "notes": "Normal password login to isolated QA account.",
+      "evidence": [],
+      "phase": "rewards"
+    },
+    {
+      "id": "score-7",
+      "result": "PASS",
+      "notes": "7/10 through UI: +0 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+      "evidence": [
+        "score-7-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "score-8",
+      "result": "PASS",
+      "notes": "8/10 through UI: +0 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+      "evidence": [
+        "score-8-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "first-perfect",
+      "result": "PASS",
+      "notes": "10/10 through UI: +30 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+      "evidence": [
+        "first-perfect-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "perfect-review",
+      "result": "PASS",
+      "notes": "Ten passages review uses the same shuffled snapshot, distinguishes choices and correct answers, and shows approved Vietnamese explanations.",
+      "evidence": [],
+      "phase": "rewards"
+    },
+    {
+      "id": "repeat-perfect",
+      "result": "PASS",
+      "notes": "10/10 through UI: +0 Coin. Double-click, HTTP duplicate submit and refresh retain same result.",
+      "evidence": [
+        "repeat-perfect-result.png"
+      ],
+      "phase": "rewards"
+    },
+    {
+      "id": "fresh-attempt-clean",
+      "result": "PASS",
+      "notes": "New shuffled attempt inherits no completed draft.",
+      "evidence": [],
+      "phase": "rewards"
+    },
+    {
+      "id": "console-rewards",
+      "result": "PASS",
+      "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+      "evidence": [],
+      "phase": "rewards"
+    },
+    {
+      "id": "login-privacy",
+      "result": "PASS",
+      "notes": "Normal password login to isolated QA account.",
+      "evidence": [],
+      "phase": "privacy"
+    },
+    {
+      "id": "auth-network-draft",
+      "result": "PASS",
+      "notes": "Temporary auth network failure hides gameplay but retains draft; successful session restoration and snapshot validation restore choices.",
+      "evidence": [],
+      "phase": "privacy"
+    },
+    {
+      "id": "logout-clears",
+      "result": "PASS",
+      "notes": "Logout removes Cloze drafts.",
+      "evidence": [],
+      "phase": "privacy"
+    },
+    {
+      "id": "account-ownership",
+      "result": "PASS",
+      "notes": "New QA account cannot see prior draft or fetch the other account attempt.",
+      "evidence": [],
+      "phase": "privacy"
+    },
+    {
+      "id": "unauthorized-clears",
+      "result": "PASS",
+      "notes": "Real 401 on session restoration clears drafts and hides gameplay.",
+      "evidence": [],
+      "phase": "privacy"
+    },
+    {
+      "id": "console-privacy",
+      "result": "PASS",
+      "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+      "evidence": [],
+      "phase": "privacy"
+    },
+    {
+      "id": "login-final-smoke",
+      "result": "PASS",
+      "notes": "Normal password login to isolated QA account.",
+      "evidence": [],
+      "phase": "final-smoke"
+    },
+    {
+      "id": "held-cancel-status",
+      "result": "PASS",
+      "notes": "Final code announces cancelling held token consistently with aria-pressed.",
+      "evidence": [],
+      "phase": "final-smoke"
+    },
+    {
+      "id": "keyboard-real-app",
+      "result": "PASS",
+      "notes": "Enter/Space fills blank through actual app and writes learner draft.",
+      "evidence": [],
+      "phase": "final-smoke"
+    },
+    {
+      "id": "back-forward-draft",
+      "result": "PASS",
+      "notes": "Browser Back/Forward preserves exact draft and active attempt.",
+      "evidence": [],
+      "phase": "final-smoke"
+    },
+    {
+      "id": "server-answer-priority",
+      "result": "PASS",
+      "notes": "Server accepted PUT but response was lost: reload uses saved server answer, clears local draft, advances within same active attempt, no final grade/reward.",
+      "evidence": [],
+      "phase": "final-smoke"
+    },
+    {
+      "id": "legacy-final-smoke",
+      "result": "PASS",
+      "notes": "Both legacy GET and forged POST return 410, no keys or payload, on flag-enabled 4204 and flag-disabled 4205.",
+      "evidence": [],
+      "phase": "final-smoke"
+    },
+    {
+      "id": "console-final-smoke",
+      "result": "PASS",
+      "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+      "evidence": [],
+      "phase": "final-smoke"
+    }
+  ],
+  "runtime": {
+    "pageExceptions": [],
+    "http5xx": [],
+    "externalFailures": [
+      "accounts.google.com/gsi/button"
+    ]
+  },
+  "draftSha256": "bddf5582599f147efcbed120d7fff0b0adffb7e7203ac44dcf5e364eb93357a7",
+  "tests": {
+    "backend": {
+      "suites": 29,
+      "passed": 339,
+      "failed": 0
+    },
+    "frontendUnit": {
+      "passed": 22,
+      "failed": 0
+    },
+    "clozeChromeComponents": {
+      "passed": 14,
+      "failed": 0
+    },
+    "matchingChromeComponents": {
+      "passed": 14,
+      "failed": 0
+    },
+    "frontendBuild": "PASS",
+    "backendBuild": "PASS",
+    "prismaValidate": "PASS",
+    "gitDiffCheck": "PASS"
+  }
+}

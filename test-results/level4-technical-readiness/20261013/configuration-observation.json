@@ -1,0 +1,5 @@
+{
+  "fileFallbackEnabled": false,
+  "fileNodeEnv": "development",
+  "note": "Disk configuration only; running server process overrides were not inspected. No credentials recorded."
+}

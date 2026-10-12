@@ -1,0 +1,65 @@
+{
+  "tense": {
+    "id": "cmt78ayze00018jkjsjm3u4j9",
+    "name": "Present Simple"
+  },
+  "nodes": [
+    {
+      "type": "LEVEL",
+      "id": "cmt78ayzk00038jkj21e8qsxi",
+      "order": 1,
+      "name": "Trắc Nghiệm",
+      "unlocked": true,
+      "passed": true,
+      "starsEarned": 3
+    },
+    {
+      "type": "LEVEL",
+      "id": "cmtejaj2h0001wmnkkck81474",
+      "order": 2,
+      "name": "Điền Từ",
+      "unlocked": true,
+      "passed": true,
+      "starsEarned": 3
+    },
+    {
+      "type": "LEVEL",
+      "id": "cmtejaj2x000dwmnk8p2svrja",
+      "order": 3,
+      "name": "Nối Câu",
+      "unlocked": true,
+      "passed": false,
+      "starsEarned": 0
+    },
+    {
+      "type": "LEVEL",
+      "id": "cmtejaj37000pwmnk7m2wxvux",
+      "order": 4,
+      "name": "Điền Đoạn Văn",
+      "unlocked": false,
+      "passed": false,
+      "starsEarned": 0
+    },
+    {
+      "type": "LEVEL",
+      "id": "cmtejaj3c0011wmnkk0m9e5p1",
+      "order": 5,
+      "name": "Đúng / Sai / Không Đề Cập",
+      "unlocked": false,
+      "passed": false,
+      "starsEarned": 0
+    },
+    {
+      "type": "BOSS",
+      "id": "cmun3bz810001iy0yii310kjf",
+      "name": "Người Gác Ngữ Pháp",
+      "groupIndex": 1,
+      "sourceStart": 1,
+      "sourceEnd": 5,
+      "unlocked": false,
+      "passed": false,
+      "bestScore": 0,
+      "bestStars": 0
+    }
+  ]
+}

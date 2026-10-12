@@ -1,0 +1,454 @@
+{
+  "id": "cmv5q1slx005yqdtqy8ycv664",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5q1slx0060qdtqowo5xewu",
+      "questionId": "cmv5nlp4w001d12ot7hvvilku",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Does Eva play tennis? Yes, she ___.",
+          "Does your brother like soup? No, he ___.",
+          "Do you and Mai walk to school? No, we ___.",
+          "Do your friends draw comics? Yes, they ___."
+        ],
+        "right": [
+          "does",
+          "does not",
+          "do",
+          "do not"
+        ]
+      },
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Does Eva play tennis? Yes, she ___. → does. Câu hỏi dùng Does; câu trả lời ngắn với she là Yes, she does.\nDoes your brother like soup? No, he ___. → does not. No yêu cầu phủ định; he dùng does not.\nDo your friends draw comics? Yes, they ___. → do. They số nhiều; trả lời Yes, they do.\nDo you and Mai walk to school? No, we ___. → do not. You and Mai được trả lời bằng we; No, we do not."
+      }
+    },
+    {
+      "id": "cmv5q1slx0061qdtqx674ucnx",
+      "questionId": "cmv5nlp4o000t12otq2nslwb5",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ a garden. (have; phủ định)",
+          "The twins ___ puzzles before breakfast. (do; phủ định)",
+          "My brother ___ homework on Sundays. (do; phủ định)",
+          "Zoe ___ a pet. (have; phủ định)"
+        ],
+        "right": [
+          "do not do",
+          "does not do",
+          "does not have",
+          "do not have"
+        ]
+      },
+      "answer": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Zoe ___ a pet. (have; phủ định) → does not have. Zoe số ít: does not have; không dùng does not has.\nWe ___ a garden. (have; phủ định) → do not have. We dùng do not have.\nMy brother ___ homework on Sundays. (do; phủ định) → does not do. Does là trợ động từ; do thứ hai là động từ chính nguyên mẫu.\nThe twins ___ puzzles before breakfast. (do; phủ định) → do not do. The twins số nhiều: do not + do nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5q1slx0062qdtqcjiyhj24",
+      "questionId": "cmv5nlp4k000j12otqemhpn4y",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ our toy cars together. (fix)",
+          "I ___ a new puzzle each week. (try)",
+          "My uncle ___ old clocks. (fix)",
+          "Ana ___ a new game every Friday. (try)"
+        ],
+        "right": [
+          "try",
+          "fix",
+          "fixes",
+          "tries"
+        ]
+      },
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "My uncle ___ old clocks. (fix) → fixes. Fix tận cùng -x; my uncle số ít nên thêm -es.\nWe ___ our toy cars together. (fix) → fix. We dùng fix nguyên mẫu.\nI ___ a new puzzle each week. (try) → try. I dùng try nguyên mẫu.\nAna ___ a new game every Friday. (try) → tries. Try có phụ âm trước y; Ana số ít nên đổi y thành ies."
+      }
+    },
+    {
+      "id": "cmv5q1slx0063qdtqf3xk925z",
+      "questionId": "cmv5nlp4v001b12otky9me5n1",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ the washing-up together. (do; khẳng định)",
+          "Luca ___ the washing-up after dinner. (do; khẳng định)",
+          "Luca ___ the washing-up before school. (do; phủ định)",
+          "We ___ the washing-up during lessons. (do; phủ định)"
+        ],
+        "right": [
+          "do not do",
+          "does not do",
+          "do",
+          "does"
+        ]
+      },
+      "answer": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Luca ___ the washing-up after dinner. (do; khẳng định) → does. Do là động từ chính; Luca số ít nên dùng does.\nLuca ___ the washing-up before school. (do; phủ định) → does not do. Does là trợ động từ phủ định; do là động từ chính nguyên mẫu.\nWe ___ the washing-up together. (do; khẳng định) → do. We dùng động từ chính do.\nWe ___ the washing-up during lessons. (do; phủ định) → do not do. We dùng trợ động từ do not rồi động từ chính do."
+      }
+    },
+    {
+      "id": "cmv5q1slx0064qdtq5lcc1pbz",
+      "questionId": "cmv5nlp51001p12otv0mgjcds",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng đúng chủ ngữ và động từ trong ngoặc, không đổi chúng.",
+      "payload": {
+        "left": [
+          "Which book ___ before bed? (your sister / read)",
+          "What ___ in the art box? (you / keep)",
+          "What ___ in the art box? (Max / keep)",
+          "Which books ___ before bed? (your sisters / read)"
+        ],
+        "right": [
+          "does Max keep",
+          "does your sister read",
+          "do your sisters read",
+          "do you keep"
+        ]
+      },
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Which book ___ before bed? (your sister / read) → does your sister read. Which book là tân ngữ; does đứng trước your sister; read nguyên mẫu.\nWhich books ___ before bed? (your sisters / read) → do your sisters read. Chủ ngữ your sisters số nhiều: do your sisters read.\nWhat ___ in the art box? (Max / keep) → does Max keep. What là tân ngữ; Max số ít: does Max keep.\nWhat ___ in the art box? (you / keep) → do you keep. What là tân ngữ; you dùng do you keep."
+      }
+    },
+    {
+      "id": "cmv5q1slx0065qdtqh916yhya",
+      "questionId": "cmv5nlp56002312otmjdaweai",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Ở câu Who hỏi người thực hiện, hãy hỏi về một người chưa biết; dùng câu hỏi trung tính, không nhấn mạnh.",
+      "payload": {
+        "left": [
+          "Which pupil ___ the door each morning? (open; hỏi người thực hiện)",
+          "Who ___ the younger children every Friday? (help; hỏi người thực hiện)",
+          "Who ___ every Friday? (the younger children / help; hỏi người được giúp)",
+          "Which door ___ each morning? (the pupil / open; hỏi cửa được mở)"
+        ],
+        "right": [
+          "do the younger children help",
+          "helps",
+          "does the pupil open",
+          "opens"
+        ]
+      },
+      "answer": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Who ___ the younger children every Friday? (help; hỏi người thực hiện) → helps. Who là chủ ngữ hỏi một người: dùng helps trực tiếp, không đảo trợ động từ.\nWho ___ every Friday? (the younger children / help; hỏi người được giúp) → do the younger children help. Who là tân ngữ; chủ ngữ the younger children số nhiều nên dùng do ... help.\nWhich pupil ___ the door each morning? (open; hỏi người thực hiện) → opens. Which pupil là chủ ngữ số ít; dùng opens trực tiếp.\nWhich door ___ each morning? (the pupil / open; hỏi cửa được mở) → does the pupil open. Which door là tân ngữ; the pupil số ít nên dùng does the pupil open."
+      }
+    },
+    {
+      "id": "cmv5q1slx0066qdtqye9scifj",
+      "questionId": "cmv5nlp4f000712ot9twcljr1",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "They ___ water bottles to school. (carry)",
+          "My cousin ___ art on Tuesdays. (study)",
+          "Mai ___ her books in a backpack. (carry)",
+          "We ___ English after lunch. (study)"
+        ],
+        "right": [
+          "study",
+          "studies",
+          "carry",
+          "carries"
+        ]
+      },
+      "answer": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Mai ___ her books in a backpack. (carry) → carries. Carry có phụ âm trước y; Mai số ít nên đổi y thành ies.\nThey ___ water bottles to school. (carry) → carry. They dùng carry; không đổi y.\nWe ___ English after lunch. (study) → study. We dùng study nguyên mẫu.\nMy cousin ___ art on Tuesdays. (study) → studies. Study có phụ âm trước y; my cousin số ít nên dùng studies."
+      }
+    },
+    {
+      "id": "cmv5q1slx0067qdtqh7cjopv2",
+      "questionId": "cmv5nlp59002712otxstff62c",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ Mai and her brother have pets? Yes, they ___.",
+          "___ your cousins ready? Yes, they ___.",
+          "___ one of your sisters have a pet? Yes, she ___.",
+          "___ each child ready? Yes, everyone ___."
+        ],
+        "right": [
+          "Does / does",
+          "Is / is",
+          "Are / are",
+          "Do / do"
+        ]
+      },
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "___ one of your sisters have a pet? Yes, she ___. → Does / does. One of your sisters chỉ một người chị/em gái nên dùng Does; have giữ nguyên mẫu. She chỉ người chị/em gái đó nên câu trả lời dùng does.\n___ Mai and her brother have pets? Yes, they ___. → Do / do. Mai and her brother là hai người nên Do; they do.\n___ each child ready? Yes, everyone ___. → Is / is. Each child và everyone đều số ít; ready là tính từ nên dùng Is và is, không dùng do.\n___ your cousins ready? Yes, they ___. → Are / are. Your cousins số nhiều; ready là tính từ nên dùng Are và are."
+      }
+    },
+    {
+      "id": "cmv5q1sly0068qdtq2dlyklrb",
+      "questionId": "cmv5nlp4l000l12ot194neocg",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "They ___ near the school. (live)",
+          "Her grandmother ___ next door. (live)",
+          "My friend ___ a small kite. (have)",
+          "You ___ an English lesson on Thursday. (have)"
+        ],
+        "right": [
+          "has",
+          "lives",
+          "live",
+          "have"
+        ]
+      },
+      "answer": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "You ___ an English lesson on Thursday. (have) → have. You dùng have, không dùng has.\nMy friend ___ a small kite. (have) → has. My friend là một người nên dùng has.\nThey ___ near the school. (live) → live. They dùng live nguyên mẫu.\nHer grandmother ___ next door. (live) → lives. Her grandmother số ít nên dùng lives."
+      }
+    },
+    {
+      "id": "cmv5q1sly0069qdtq80373fnb",
+      "questionId": "cmv5nlp4r000z12otsfvecs3y",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your cousins play chess after lunch?",
+          "___ your cousin play chess after lunch?",
+          "___ your cousin good at chess?",
+          "___ your cousins good at chess?"
+        ],
+        "right": [
+          "Are",
+          "Does",
+          "Is",
+          "Do"
+        ]
+      },
+      "answer": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "___ your cousin good at chess? → Is. Good là tính từ; your cousin số ít nên đảo Is lên đầu.\n___ your cousins good at chess? → Are. Good là tính từ; your cousins số nhiều nên dùng Are.\n___ your cousin play chess after lunch? → Does. Có động từ play; your cousin số ít nên dùng Does.\n___ your cousins play chess after lunch? → Do. Có động từ play; your cousins số nhiều nên dùng Do."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED",
+    "correctAnswers": {
+      "cmv5q1slx0060qdtqowo5xewu": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "cmv5q1slx0061qdtqx674ucnx": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "cmv5q1slx0062qdtqcjiyhj24": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "cmv5q1slx0063qdtqf3xk925z": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "cmv5q1slx0064qdtq5lcc1pbz": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "cmv5q1slx0065qdtqh916yhya": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "cmv5q1slx0066qdtqye9scifj": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "cmv5q1slx0067qdtqh7cjopv2": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "cmv5q1sly0068qdtq2dlyklrb": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "cmv5q1sly0069qdtq80373fnb": [
+        3,
+        1,
+        2,
+        0
+      ]
+    }
+  }
+}

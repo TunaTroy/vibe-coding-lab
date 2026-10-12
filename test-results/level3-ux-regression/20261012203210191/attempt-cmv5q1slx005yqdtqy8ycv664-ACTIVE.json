@@ -1,0 +1,241 @@
+{
+  "id": "cmv5q1slx005yqdtqy8ycv664",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5q1slx0060qdtqowo5xewu",
+      "questionId": "cmv5nlp4w001d12ot7hvvilku",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Does Eva play tennis? Yes, she ___.",
+          "Does your brother like soup? No, he ___.",
+          "Do you and Mai walk to school? No, we ___.",
+          "Do your friends draw comics? Yes, they ___."
+        ],
+        "right": [
+          "does",
+          "does not",
+          "do",
+          "do not"
+        ]
+      },
+      "answer": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "cmv5q1slx0061qdtqx674ucnx",
+      "questionId": "cmv5nlp4o000t12otq2nslwb5",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ a garden. (have; phủ định)",
+          "The twins ___ puzzles before breakfast. (do; phủ định)",
+          "My brother ___ homework on Sundays. (do; phủ định)",
+          "Zoe ___ a pet. (have; phủ định)"
+        ],
+        "right": [
+          "do not do",
+          "does not do",
+          "does not have",
+          "do not have"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1slx0062qdtqcjiyhj24",
+      "questionId": "cmv5nlp4k000j12otqemhpn4y",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ our toy cars together. (fix)",
+          "I ___ a new puzzle each week. (try)",
+          "My uncle ___ old clocks. (fix)",
+          "Ana ___ a new game every Friday. (try)"
+        ],
+        "right": [
+          "try",
+          "fix",
+          "fixes",
+          "tries"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1slx0063qdtqf3xk925z",
+      "questionId": "cmv5nlp4v001b12otky9me5n1",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "We ___ the washing-up together. (do; khẳng định)",
+          "Luca ___ the washing-up after dinner. (do; khẳng định)",
+          "Luca ___ the washing-up before school. (do; phủ định)",
+          "We ___ the washing-up during lessons. (do; phủ định)"
+        ],
+        "right": [
+          "do not do",
+          "does not do",
+          "do",
+          "does"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1slx0064qdtq5lcc1pbz",
+      "questionId": "cmv5nlp51001p12otv0mgjcds",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng đúng chủ ngữ và động từ trong ngoặc, không đổi chúng.",
+      "payload": {
+        "left": [
+          "Which book ___ before bed? (your sister / read)",
+          "What ___ in the art box? (you / keep)",
+          "What ___ in the art box? (Max / keep)",
+          "Which books ___ before bed? (your sisters / read)"
+        ],
+        "right": [
+          "does Max keep",
+          "does your sister read",
+          "do your sisters read",
+          "do you keep"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1slx0065qdtqh916yhya",
+      "questionId": "cmv5nlp56002312otmjdaweai",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Ở câu Who hỏi người thực hiện, hãy hỏi về một người chưa biết; dùng câu hỏi trung tính, không nhấn mạnh.",
+      "payload": {
+        "left": [
+          "Which pupil ___ the door each morning? (open; hỏi người thực hiện)",
+          "Who ___ the younger children every Friday? (help; hỏi người thực hiện)",
+          "Who ___ every Friday? (the younger children / help; hỏi người được giúp)",
+          "Which door ___ each morning? (the pupil / open; hỏi cửa được mở)"
+        ],
+        "right": [
+          "do the younger children help",
+          "helps",
+          "does the pupil open",
+          "opens"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1slx0066qdtqye9scifj",
+      "questionId": "cmv5nlp4f000712ot9twcljr1",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "They ___ water bottles to school. (carry)",
+          "My cousin ___ art on Tuesdays. (study)",
+          "Mai ___ her books in a backpack. (carry)",
+          "We ___ English after lunch. (study)"
+        ],
+        "right": [
+          "study",
+          "studies",
+          "carry",
+          "carries"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1slx0067qdtqh7cjopv2",
+      "questionId": "cmv5nlp59002712otxstff62c",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ Mai and her brother have pets? Yes, they ___.",
+          "___ your cousins ready? Yes, they ___.",
+          "___ one of your sisters have a pet? Yes, she ___.",
+          "___ each child ready? Yes, everyone ___."
+        ],
+        "right": [
+          "Does / does",
+          "Is / is",
+          "Are / are",
+          "Do / do"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1sly0068qdtq2dlyklrb",
+      "questionId": "cmv5nlp4l000l12ot194neocg",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "They ___ near the school. (live)",
+          "Her grandmother ___ next door. (live)",
+          "My friend ___ a small kite. (have)",
+          "You ___ an English lesson on Thursday. (have)"
+        ],
+        "right": [
+          "has",
+          "lives",
+          "live",
+          "have"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5q1sly0069qdtq80373fnb",
+      "questionId": "cmv5nlp4r000z12otsfvecs3y",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your cousins play chess after lunch?",
+          "___ your cousin play chess after lunch?",
+          "___ your cousin good at chess?",
+          "___ your cousins good at chess?"
+        ],
+        "right": [
+          "Are",
+          "Does",
+          "Is",
+          "Do"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

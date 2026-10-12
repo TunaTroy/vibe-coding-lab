@@ -1,0 +1,40 @@
+[
+  {
+    "id": "LOGIN-rewards",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "I-8",
+    "result": "PASS",
+    "notes": "8/10; +0 Coin via actual UI.",
+    "evidence": [
+      "I-8-result.png"
+    ]
+  },
+  {
+    "id": "I-9",
+    "result": "PASS",
+    "notes": "9/10; +0 Coin via actual UI.",
+    "evidence": [
+      "I-9-result.png"
+    ]
+  },
+  {
+    "id": "I-perfect-first",
+    "result": "PASS",
+    "notes": "10/10; +20 Coin via actual UI.",
+    "evidence": [
+      "I-perfect-first-result.png"
+    ]
+  },
+  {
+    "id": "I-perfect-repeat",
+    "result": "PASS",
+    "notes": "10/10; +0 Coin via actual UI.",
+    "evidence": [
+      "I-perfect-repeat-result.png"
+    ]
+  }
+]

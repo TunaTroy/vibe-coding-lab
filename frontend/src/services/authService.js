@@ -49,11 +49,12 @@ export async function logout() {
  * Khôi phục phiên từ cookie khi mở app; 401/lỗi mạng → null (chưa đăng nhập).
  * @returns {Promise<import('../types/index').User | null>}
  */
-export async function restoreSession() {
+export async function restoreSession({ onUnauthorized } = {}) {
   try {
     const data = await apiFetch("/auth/me");
     return normalizeUser(data.user);
-  } catch {
+  } catch (error) {
+    if (error?.status === 401) onUnauthorized?.();
     return null;
   }
 }

@@ -1,0 +1,23 @@
+{
+  "redactedFields": 5905,
+  "files": [
+    {
+      "file": "level4-fix-final-smoke-sanitized-trace.zip",
+      "bytes": 503859
+    },
+    {
+      "file": "level4-fix-interaction-sanitized-trace.zip",
+      "bytes": 1337704
+    },
+    {
+      "file": "level4-fix-privacy-sanitized-trace.zip",
+      "bytes": 759060
+    },
+    {
+      "file": "level4-fix-rewards-sanitized-trace.zip",
+      "bytes": 6062375
+    }
+  ],
+  "passwordAndJwtScan": "PASS",
+  "screencast": "One original frame per second per page; all action, DOM and network events retained."
+}

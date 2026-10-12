@@ -1,0 +1,1944 @@
+{
+  "curriculum": "PRESENT_SIMPLE",
+  "levelOrder": 3,
+  "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+  "published": false,
+  "attemptQuota": {
+    "EASY": 3,
+    "MEDIUM": 5,
+    "HARD": 2
+  },
+  "questions": [
+    {
+      "code": "PS-L3-E01",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ my school bag after dinner. (pack)",
+          "Linh ___ her lunch box every morning. (pack)",
+          "We ___ our desks on Fridays. (clean)",
+          "Ben ___ his bike on Sundays. (clean)"
+        ],
+        "right": [
+          "clean",
+          "pack",
+          "cleans",
+          "packs"
+        ],
+        "explanation": "I ___ my school bag after dinner. (pack) → pack. I dùng động từ nguyên mẫu pack.\nLinh ___ her lunch box every morning. (pack) → packs. Linh là một người: pack thêm -s.\nWe ___ our desks on Fridays. (clean) → clean. We dùng clean, không thêm -s.\nBen ___ his bike on Sundays. (clean) → cleans. Ben là ngôi thứ ba số ít: cleans.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "BASE_AND_S_AGREEMENT",
+          "skills": [
+            "BASE_VERB",
+            "THIRD_PERSON_S",
+            "DAILY_ROUTINES"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "I dùng động từ nguyên mẫu pack.",
+            "Linh là một người: pack thêm -s.",
+            "We dùng clean, không thêm -s.",
+            "Ben là ngôi thứ ba số ít: cleans."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E02",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My aunt ___ a cartoon with me on Saturdays. (watch)",
+          "You ___ the birds from this window. (watch)",
+          "The boys ___ their hands before lunch. (wash)",
+          "My brother ___ his face every morning. (wash)"
+        ],
+        "right": [
+          "watch",
+          "washes",
+          "watches",
+          "wash"
+        ],
+        "explanation": "My aunt ___ a cartoon with me on Saturdays. (watch) → watches. Watch tận cùng -ch; my aunt số ít nên dùng watches.\nYou ___ the birds from this window. (watch) → watch. You đi với watch nguyên mẫu.\nThe boys ___ their hands before lunch. (wash) → wash. The boys số nhiều nên dùng wash.\nMy brother ___ his face every morning. (wash) → washes. Wash tận cùng -sh; my brother số ít nên thêm -es.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "ES_ENDINGS",
+          "skills": [
+            "THIRD_PERSON_ES",
+            "BASE_VERB",
+            "DAILY_ROUTINES"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Watch tận cùng -ch; my aunt số ít nên dùng watches.",
+            "You đi với watch nguyên mẫu.",
+            "The boys số nhiều nên dùng wash.",
+            "Wash tận cùng -sh; my brother số ít nên thêm -es."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E03",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Mai ___ her books in a backpack. (carry)",
+          "They ___ water bottles to school. (carry)",
+          "We ___ English after lunch. (study)",
+          "My cousin ___ art on Tuesdays. (study)"
+        ],
+        "right": [
+          "studies",
+          "study",
+          "carry",
+          "carries"
+        ],
+        "explanation": "Mai ___ her books in a backpack. (carry) → carries. Carry có phụ âm trước y; Mai số ít nên đổi y thành ies.\nThey ___ water bottles to school. (carry) → carry. They dùng carry; không đổi y.\nWe ___ English after lunch. (study) → study. We dùng study nguyên mẫu.\nMy cousin ___ art on Tuesdays. (study) → studies. Study có phụ âm trước y; my cousin số ít nên dùng studies.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "CONSONANT_Y_IES",
+          "skills": [
+            "THIRD_PERSON_IES",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Carry có phụ âm trước y; Mai số ít nên đổi y thành ies.",
+            "They dùng carry; không đổi y.",
+            "We dùng study nguyên mẫu.",
+            "Study có phụ âm trước y; my cousin số ít nên dùng studies."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E04",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "You ___ chess at lunchtime. (play)",
+          "Nora ___ the piano every evening. (play)",
+          "My friends ___ our music lessons. (enjoy)",
+          "Leo ___ drawing animals. (enjoy)"
+        ],
+        "right": [
+          "enjoy",
+          "enjoys",
+          "plays",
+          "play"
+        ],
+        "explanation": "You ___ chess at lunchtime. (play) → play. You dùng play nguyên mẫu.\nNora ___ the piano every evening. (play) → plays. Trước y trong play là nguyên âm a: thêm -s, không đổi y.\nMy friends ___ our music lessons. (enjoy) → enjoy. My friends số nhiều nên dùng enjoy.\nLeo ___ drawing animals. (enjoy) → enjoys. Trước y trong enjoy là nguyên âm o: Leo enjoys.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "VOWEL_Y_S",
+          "skills": [
+            "THIRD_PERSON_S",
+            "VOWEL_Y",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "You dùng play nguyên mẫu.",
+            "Trước y trong play là nguyên âm a: thêm -s, không đổi y.",
+            "My friends số nhiều nên dùng enjoy.",
+            "Trước y trong enjoy là nguyên âm o: Leo enjoys."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E05",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ ready for school, and my bag ___ here. (be / be)",
+          "I ___ in the kitchen, and my shoes ___ by the door. (be / be)",
+          "Kim ___ at home, and her bike ___ outside. (be / be)",
+          "We ___ in class, and our books ___ on the desks. (be / be)"
+        ],
+        "right": [
+          "am / are",
+          "am / is",
+          "are / are",
+          "is / is"
+        ],
+        "explanation": "I ___ ready for school, and my bag ___ here. (be / be) → am / is. I am; my bag là số ít nên dùng is.\nI ___ in the kitchen, and my shoes ___ by the door. (be / be) → am / are. I am; my shoes số nhiều nên dùng are.\nKim ___ at home, and her bike ___ outside. (be / be) → is / is. Kim và her bike đều số ít; mỗi chỗ dùng is.\nWe ___ in class, and our books ___ on the desks. (be / be) → are / are. We và our books đều dùng are.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "BE_AM_IS_ARE",
+          "skills": [
+            "BE_AGREEMENT"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "I am; my bag là số ít nên dùng is.",
+            "I am; my shoes số nhiều nên dùng are.",
+            "Kim và her bike đều số ít; mỗi chỗ dùng is.",
+            "We và our books đều dùng are."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E06",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My sister ___ a red lunch box. (have)",
+          "We ___ two short breaks each morning. (have)",
+          "I ___ my homework before dinner. (do)",
+          "Tom ___ a puzzle after school. (do)"
+        ],
+        "right": [
+          "does",
+          "has",
+          "do",
+          "have"
+        ],
+        "explanation": "My sister ___ a red lunch box. (have) → has. Have đổi thành has với my sister số ít.\nWe ___ two short breaks each morning. (have) → have. We đi với have.\nI ___ my homework before dinner. (do) → do. Do là động từ chính; I dùng do.\nTom ___ a puzzle after school. (do) → does. Do là động từ chính; Tom số ít dùng does.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "HAVE_AND_MAIN_DO",
+          "skills": [
+            "HAVE_HAS",
+            "MAIN_VERB_DO",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Have đổi thành has với my sister số ít.",
+            "We đi với have.",
+            "Do là động từ chính; I dùng do.",
+            "Do là động từ chính; Tom số ít dùng does."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E07",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Our teacher ___ to school by bus. (go)",
+          "You ___ to the library on Mondays. (go)",
+          "I ___ a comic before bed. (read)",
+          "My dad ___ a story to me every night. (read)"
+        ],
+        "right": [
+          "read",
+          "goes",
+          "reads",
+          "go"
+        ],
+        "explanation": "Our teacher ___ to school by bus. (go) → goes. Our teacher số ít: go đổi thành goes.\nYou ___ to the library on Mondays. (go) → go. You dùng go nguyên mẫu.\nI ___ a comic before bed. (read) → read. I dùng read, không thêm -s.\nMy dad ___ a story to me every night. (read) → reads. My dad số ít nên dùng reads.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "GO_AND_READ_ROUTINES",
+          "skills": [
+            "THIRD_PERSON_ES",
+            "THIRD_PERSON_S",
+            "BASE_VERB",
+            "DAILY_ROUTINES"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Our teacher số ít: go đổi thành goes.",
+            "You dùng go nguyên mẫu.",
+            "I dùng read, không thêm -s.",
+            "My dad số ít nên dùng reads."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E08",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The rabbits ___ carrots at lunchtime. (eat)",
+          "The rabbit ___ a carrot after its nap. (eat)",
+          "A little dog ___ near our gate. (sleep)",
+          "Two little dogs ___ in the garden. (sleep)"
+        ],
+        "right": [
+          "eats",
+          "sleep",
+          "eat",
+          "sleeps"
+        ],
+        "explanation": "The rabbits ___ carrots at lunchtime. (eat) → eat. The rabbits số nhiều nên dùng eat.\nThe rabbit ___ a carrot after its nap. (eat) → eats. The rabbit số ít nên dùng eats.\nA little dog ___ near our gate. (sleep) → sleeps. A little dog số ít nên dùng sleeps.\nTwo little dogs ___ in the garden. (sleep) → sleep. Two little dogs số nhiều nên dùng sleep.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "NOUN_NUMBER_BASIC",
+          "skills": [
+            "NOUN_NUMBER",
+            "THIRD_PERSON_S",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "The rabbits số nhiều nên dùng eat.",
+            "The rabbit số ít nên dùng eats.",
+            "A little dog số ít nên dùng sleeps.",
+            "Two little dogs số nhiều nên dùng sleep."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E09",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My uncle ___ old clocks. (fix)",
+          "We ___ our toy cars together. (fix)",
+          "I ___ a new puzzle each week. (try)",
+          "Ana ___ a new game every Friday. (try)"
+        ],
+        "right": [
+          "tries",
+          "try",
+          "fix",
+          "fixes"
+        ],
+        "explanation": "My uncle ___ old clocks. (fix) → fixes. Fix tận cùng -x; my uncle số ít nên thêm -es.\nWe ___ our toy cars together. (fix) → fix. We dùng fix nguyên mẫu.\nI ___ a new puzzle each week. (try) → try. I dùng try nguyên mẫu.\nAna ___ a new game every Friday. (try) → tries. Try có phụ âm trước y; Ana số ít nên đổi y thành ies.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "SPELLING_FIX_TRY",
+          "skills": [
+            "THIRD_PERSON_ES",
+            "THIRD_PERSON_IES",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Fix tận cùng -x; my uncle số ít nên thêm -es.",
+            "We dùng fix nguyên mẫu.",
+            "I dùng try nguyên mẫu.",
+            "Try có phụ âm trước y; Ana số ít nên đổi y thành ies."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E10",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "You ___ an English lesson on Thursday. (have)",
+          "My friend ___ a small kite. (have)",
+          "They ___ near the school. (live)",
+          "Her grandmother ___ next door. (live)"
+        ],
+        "right": [
+          "live",
+          "lives",
+          "has",
+          "have"
+        ],
+        "explanation": "You ___ an English lesson on Thursday. (have) → have. You dùng have, không dùng has.\nMy friend ___ a small kite. (have) → has. My friend là một người nên dùng has.\nThey ___ near the school. (live) → live. They dùng live nguyên mẫu.\nHer grandmother ___ next door. (live) → lives. Her grandmother số ít nên dùng lives.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "PRONOUN_AND_HAVE_AGREEMENT",
+          "skills": [
+            "HAVE_HAS",
+            "THIRD_PERSON_S",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "You dùng have, không dùng has.",
+            "My friend là một người nên dùng has.",
+            "They dùng live nguyên mẫu.",
+            "Her grandmother số ít nên dùng lives."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E11",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ a student, and I ___ to school. (be / walk)",
+          "She ___ a student, and she ___ to school. (be / walk)",
+          "We ___ students, and we ___ to school. (be / walk)",
+          "You ___ a student, and your brother ___ to school. (be / walk)"
+        ],
+        "right": [
+          "is / walks",
+          "am / walk",
+          "are / walks",
+          "are / walk"
+        ],
+        "explanation": "I ___ a student, and I ___ to school. (be / walk) → am / walk. I am; động từ thường với I là walk.\nShe ___ a student, and she ___ to school. (be / walk) → is / walks. She is; walk thêm -s với she.\nWe ___ students, and we ___ to school. (be / walk) → are / walk. We are; walk không thêm -s với we.\nYou ___ a student, and your brother ___ to school. (be / walk) → are / walks. You are; chủ ngữ của walk là your brother số ít nên dùng walks.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "BE_AND_ROUTINE_VERB",
+          "skills": [
+            "BE_AGREEMENT",
+            "THIRD_PERSON_S",
+            "BASE_VERB"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "I am; động từ thường với I là walk.",
+            "She is; walk thêm -s với she.",
+            "We are; walk không thêm -s với we.",
+            "You are; chủ ngữ của walk là your brother số ít nên dùng walks."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-E12",
+      "difficulty": "EASY",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The children ___ their teeth after breakfast. (brush)",
+          "My little sister ___ her teeth before bed. (brush)",
+          "You ___ the art shelf after class. (tidy)",
+          "Our teacher ___ the reading corner each Friday. (tidy)"
+        ],
+        "right": [
+          "tidies",
+          "brush",
+          "tidy",
+          "brushes"
+        ],
+        "explanation": "The children ___ their teeth after breakfast. (brush) → brush. The children số nhiều nên dùng brush.\nMy little sister ___ her teeth before bed. (brush) → brushes. My little sister số ít; brush tận cùng -sh nên thêm -es.\nYou ___ the art shelf after class. (tidy) → tidy. You dùng tidy nguyên mẫu.\nOur teacher ___ the reading corner each Friday. (tidy) → tidies. Tidy có phụ âm trước y; our teacher số ít nên dùng tidies.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "MIXED_ROUTINE_SPELLING",
+          "skills": [
+            "THIRD_PERSON_ES",
+            "THIRD_PERSON_IES",
+            "BASE_VERB",
+            "DAILY_ROUTINES"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "The children số nhiều nên dùng brush.",
+            "My little sister số ít; brush tận cùng -sh nên thêm -es.",
+            "You dùng tidy nguyên mẫu.",
+            "Tidy có phụ âm trước y; our teacher số ít nên dùng tidies."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M01",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My sister ___ pears. (like; khẳng định)",
+          "My sister ___ olives. (like; phủ định)",
+          "My cousins ___ oranges. (like; khẳng định)",
+          "My cousins ___ lemons. (like; phủ định)"
+        ],
+        "right": [
+          "like",
+          "likes",
+          "do not like",
+          "does not like"
+        ],
+        "explanation": "My sister ___ pears. (like; khẳng định) → likes. Khẳng định với my sister số ít: likes.\nMy sister ___ olives. (like; phủ định) → does not like. Phủ định với số ít dùng does not + like nguyên mẫu.\nMy cousins ___ oranges. (like; khẳng định) → like. My cousins số nhiều: like.\nMy cousins ___ lemons. (like; phủ định) → do not like. My cousins số nhiều: do not + like.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "POSITIVE_NEGATIVE_LIKE",
+          "skills": [
+            "POSITIVE_NEGATIVE",
+            "DO_DOES_NEGATIVE",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Khẳng định với my sister số ít: likes.",
+            "Phủ định với số ít dùng does not + like nguyên mẫu.",
+            "My cousins số nhiều: like.",
+            "My cousins số nhiều: do not + like."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M02",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Zoe ___ a pet. (have; phủ định)",
+          "We ___ a garden. (have; phủ định)",
+          "My brother ___ homework on Sundays. (do; phủ định)",
+          "The twins ___ puzzles before breakfast. (do; phủ định)"
+        ],
+        "right": [
+          "do not have",
+          "do not do",
+          "does not have",
+          "does not do"
+        ],
+        "explanation": "Zoe ___ a pet. (have; phủ định) → does not have. Zoe số ít: does not have; không dùng does not has.\nWe ___ a garden. (have; phủ định) → do not have. We dùng do not have.\nMy brother ___ homework on Sundays. (do; phủ định) → does not do. Does là trợ động từ; do thứ hai là động từ chính nguyên mẫu.\nThe twins ___ puzzles before breakfast. (do; phủ định) → do not do. The twins số nhiều: do not + do nguyên mẫu.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "NEGATIVE_HAVE_DO",
+          "skills": [
+            "DO_DOES_NEGATIVE",
+            "HAVE_HAS",
+            "MAIN_VERB_DO",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Zoe số ít: does not have; không dùng does not has.",
+            "We dùng do not have.",
+            "Does là trợ động từ; do thứ hai là động từ chính nguyên mẫu.",
+            "The twins số nhiều: do not + do nguyên mẫu."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M03",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The classroom ___ noisy during reading time. (be; phủ định)",
+          "The children ___ late for art class. (be; phủ định)",
+          "Our bus ___ near the zoo. (stop; phủ định)",
+          "These buses ___ outside our house. (stop; phủ định)"
+        ],
+        "right": [
+          "do not stop",
+          "does not stop",
+          "are not",
+          "is not"
+        ],
+        "explanation": "The classroom ___ noisy during reading time. (be; phủ định) → is not. The classroom số ít; phủ định của be là is not, không thêm do.\nThe children ___ late for art class. (be; phủ định) → are not. The children số nhiều dùng are not.\nOur bus ___ near the zoo. (stop; phủ định) → does not stop. Our bus số ít; phủ định động từ thường dùng does not stop.\nThese buses ___ outside our house. (stop; phủ định) → do not stop. These buses số nhiều dùng do not stop.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "BE_VERSUS_LEXICAL_NEGATIVE",
+          "skills": [
+            "BE_NEGATIVE",
+            "DO_DOES_NEGATIVE",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "The classroom số ít; phủ định của be là is not, không thêm do.",
+            "The children số nhiều dùng are not.",
+            "Our bus số ít; phủ định động từ thường dùng does not stop.",
+            "These buses số nhiều dùng do not stop."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M04",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your brother ___ rice for lunch? (eat)",
+          "___ your parents ___ lunch at home? (eat)",
+          "___ this shop ___ at nine? (open)",
+          "___ the school gates ___ at eight? (open)"
+        ],
+        "right": [
+          "Does / open",
+          "Do / open",
+          "Do / eat",
+          "Does / eat"
+        ],
+        "explanation": "___ your brother ___ rice for lunch? (eat) → Does / eat. Your brother số ít: Does + chủ ngữ + eat nguyên mẫu.\n___ your parents ___ lunch at home? (eat) → Do / eat. Your parents số nhiều: Do + chủ ngữ + eat.\n___ this shop ___ at nine? (open) → Does / open. This shop số ít nên dùng Does; open giữ nguyên.\n___ the school gates ___ at eight? (open) → Do / open. The school gates số nhiều nên dùng Do; open giữ nguyên.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "YES_NO_ORDINARY_VERBS",
+          "skills": [
+            "YES_NO_QUESTIONS",
+            "DO_DOES_QUESTIONS",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Your brother số ít: Does + chủ ngữ + eat nguyên mẫu.",
+            "Your parents số nhiều: Do + chủ ngữ + eat.",
+            "This shop số ít nên dùng Does; open giữ nguyên.",
+            "The school gates số nhiều nên dùng Do; open giữ nguyên."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M05",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your cousin good at chess?",
+          "___ your cousins good at chess?",
+          "___ your cousin play chess after lunch?",
+          "___ your cousins play chess after lunch?"
+        ],
+        "right": [
+          "Are",
+          "Is",
+          "Do",
+          "Does"
+        ],
+        "explanation": "___ your cousin good at chess? → Is. Good là tính từ; your cousin số ít nên đảo Is lên đầu.\n___ your cousins good at chess? → Are. Good là tính từ; your cousins số nhiều nên dùng Are.\n___ your cousin play chess after lunch? → Does. Có động từ play; your cousin số ít nên dùng Does.\n___ your cousins play chess after lunch? → Do. Có động từ play; your cousins số nhiều nên dùng Do.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "YES_NO_BE_OR_DO",
+          "skills": [
+            "YES_NO_QUESTIONS",
+            "BE_QUESTIONS",
+            "DO_DOES_QUESTIONS"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Good là tính từ; your cousin số ít nên đảo Is lên đầu.",
+            "Good là tính từ; your cousins số nhiều nên dùng Are.",
+            "Có động từ play; your cousin số ít nên dùng Does.",
+            "Có động từ play; your cousins số nhiều nên dùng Do."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M06",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Where ___ your aunt ___? (live)",
+          "Where ___ your grandparents ___? (live)",
+          "Where ___ Sam ___ his crayons? (keep)",
+          "Where ___ the children ___ their coats? (keep)"
+        ],
+        "right": [
+          "do / keep",
+          "does / live",
+          "does / keep",
+          "do / live"
+        ],
+        "explanation": "Where ___ your aunt ___? (live) → does / live. Sau Where dùng does vì your aunt số ít; live nguyên mẫu.\nWhere ___ your grandparents ___? (live) → do / live. Your grandparents số nhiều: Where do ... live?\nWhere ___ Sam ___ his crayons? (keep) → does / keep. Sam số ít: Where does Sam keep ...?\nWhere ___ the children ___ their coats? (keep) → do / keep. The children số nhiều: Where do ... keep ...?",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "WH_WHERE_LIVE_KEEP",
+          "skills": [
+            "WH_OBJECT_QUESTIONS",
+            "DO_DOES_QUESTIONS",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Sau Where dùng does vì your aunt số ít; live nguyên mẫu.",
+            "Your grandparents số nhiều: Where do ... live?",
+            "Sam số ít: Where does Sam keep ...?",
+            "The children số nhiều: Where do ... keep ...?"
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M07",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "When ___ your music lesson ___? (start)",
+          "When ___ the afternoon lessons ___? (start)",
+          "What time ___ your dad ___ home? (leave)",
+          "What time ___ you ___ home? (leave)"
+        ],
+        "right": [
+          "does / leave",
+          "does / start",
+          "do / leave",
+          "do / start"
+        ],
+        "explanation": "When ___ your music lesson ___? (start) → does / start. Your music lesson số ít nên dùng does; start nguyên mẫu.\nWhen ___ the afternoon lessons ___? (start) → do / start. The afternoon lessons số nhiều nên dùng do.\nWhat time ___ your dad ___ home? (leave) → does / leave. Your dad số ít: does ... leave.\nWhat time ___ you ___ home? (leave) → do / leave. You dùng do; leave nguyên mẫu.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "WH_WHEN_DAILY_ROUTINES",
+          "skills": [
+            "WH_OBJECT_QUESTIONS",
+            "DO_DOES_QUESTIONS",
+            "DAILY_ROUTINES"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Your music lesson số ít nên dùng does; start nguyên mẫu.",
+            "The afternoon lessons số nhiều nên dùng do.",
+            "Your dad số ít: does ... leave.",
+            "You dùng do; leave nguyên mẫu."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M08",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng vị trí thông thường của trạng từ tần suất trong câu kể trung tính.",
+      "payload": {
+        "left": [
+          "My neighbour ___ the flowers before breakfast. (usually / water)",
+          "My neighbours ___ the flowers before breakfast. (usually / water)",
+          "Our dog ___ hungry at six. (usually / be)",
+          "Our dogs ___ hungry at six. (usually / be)"
+        ],
+        "right": [
+          "usually water",
+          "are usually",
+          "usually waters",
+          "is usually"
+        ],
+        "explanation": "My neighbour ___ the flowers before breakfast. (usually / water) → usually waters. Trạng từ usually đứng trước động từ thường waters; my neighbour số ít.\nMy neighbours ___ the flowers before breakfast. (usually / water) → usually water. Usually đứng trước water; my neighbours số nhiều nên không thêm -s.\nOur dog ___ hungry at six. (usually / be) → is usually. Với be, usually đứng sau is; our dog số ít.\nOur dogs ___ hungry at six. (usually / be) → are usually. Với be, usually đứng sau are; our dogs số nhiều.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "FREQUENCY_ORDINARY_AND_BE",
+          "skills": [
+            "FREQUENCY_ADVERBS",
+            "BE_AGREEMENT",
+            "THIRD_PERSON_S"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Trạng từ usually đứng trước động từ thường waters; my neighbour số ít.",
+            "Usually đứng trước water; my neighbours số nhiều nên không thêm -s.",
+            "Với be, usually đứng sau is; our dog số ít.",
+            "Với be, usually đứng sau are; our dogs số nhiều."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M09",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng vị trí thông thường của never; không thêm do not hoặc does not.",
+      "payload": {
+        "left": [
+          "Tuan ___ his lunch box. (never / forget)",
+          "The twins ___ their lunch boxes. (never / forget)",
+          "Our teacher ___ unkind. (never / be)",
+          "Our teachers ___ unkind. (never / be)"
+        ],
+        "right": [
+          "are never",
+          "is never",
+          "never forget",
+          "never forgets"
+        ],
+        "explanation": "Tuan ___ his lunch box. (never / forget) → never forgets. Never đã mang nghĩa không bao giờ; Tuan số ít dùng forgets.\nThe twins ___ their lunch boxes. (never / forget) → never forget. The twins số nhiều dùng forget; never đứng trước động từ thường.\nOur teacher ___ unkind. (never / be) → is never. Never đứng sau is; our teacher số ít.\nOur teachers ___ unkind. (never / be) → are never. Never đứng sau are; our teachers số nhiều.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "NEVER_WITHOUT_EXTRA_NEGATIVE",
+          "skills": [
+            "FREQUENCY_ADVERBS",
+            "NEVER",
+            "BE_AGREEMENT"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Never đã mang nghĩa không bao giờ; Tuan số ít dùng forgets.",
+            "The twins số nhiều dùng forget; never đứng trước động từ thường.",
+            "Never đứng sau is; our teacher số ít.",
+            "Never đứng sau are; our teachers số nhiều."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M10",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The new art teacher ___ us on Mondays. (help; khẳng định)",
+          "The two art teachers ___ us on Fridays. (help; khẳng định)",
+          "My best friend ___ in our street. (live; phủ định)",
+          "My three best friends ___ in our street. (live; phủ định)"
+        ],
+        "right": [
+          "does not live",
+          "do not live",
+          "help",
+          "helps"
+        ],
+        "explanation": "The new art teacher ___ us on Mondays. (help; khẳng định) → helps. Từ chính teacher số ít; new và art không đổi số của chủ ngữ.\nThe two art teachers ___ us on Fridays. (help; khẳng định) → help. Two teachers số nhiều nên dùng help.\nMy best friend ___ in our street. (live; phủ định) → does not live. Friend số ít nên dùng does not live.\nMy three best friends ___ in our street. (live; phủ định) → do not live. Three friends số nhiều nên dùng do not live.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "NOUN_PHRASE_NUMBER",
+          "skills": [
+            "NOUN_NUMBER",
+            "DO_DOES_NEGATIVE",
+            "THIRD_PERSON_S"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Từ chính teacher số ít; new và art không đổi số của chủ ngữ.",
+            "Two teachers số nhiều nên dùng help.",
+            "Friend số ít nên dùng does not live.",
+            "Three friends số nhiều nên dùng do not live."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M11",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Luca ___ the washing-up after dinner. (do; khẳng định)",
+          "Luca ___ the washing-up before school. (do; phủ định)",
+          "We ___ the washing-up together. (do; khẳng định)",
+          "We ___ the washing-up during lessons. (do; phủ định)"
+        ],
+        "right": [
+          "does not do",
+          "does",
+          "do not do",
+          "do"
+        ],
+        "explanation": "Luca ___ the washing-up after dinner. (do; khẳng định) → does. Do là động từ chính; Luca số ít nên dùng does.\nLuca ___ the washing-up before school. (do; phủ định) → does not do. Does là trợ động từ phủ định; do là động từ chính nguyên mẫu.\nWe ___ the washing-up together. (do; khẳng định) → do. We dùng động từ chính do.\nWe ___ the washing-up during lessons. (do; phủ định) → do not do. We dùng trợ động từ do not rồi động từ chính do.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "MAIN_DO_POSITIVE_NEGATIVE",
+          "skills": [
+            "MAIN_VERB_DO",
+            "DO_DOES_NEGATIVE",
+            "POSITIVE_NEGATIVE"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Do là động từ chính; Luca số ít nên dùng does.",
+            "Does là trợ động từ phủ định; do là động từ chính nguyên mẫu.",
+            "We dùng động từ chính do.",
+            "We dùng trợ động từ do not rồi động từ chính do."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M12",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Does Eva play tennis? Yes, she ___.",
+          "Does your brother like soup? No, he ___.",
+          "Do your friends draw comics? Yes, they ___.",
+          "Do you and Mai walk to school? No, we ___."
+        ],
+        "right": [
+          "do not",
+          "does",
+          "do",
+          "does not"
+        ],
+        "explanation": "Does Eva play tennis? Yes, she ___. → does. Câu hỏi dùng Does; câu trả lời ngắn với she là Yes, she does.\nDoes your brother like soup? No, he ___. → does not. No yêu cầu phủ định; he dùng does not.\nDo your friends draw comics? Yes, they ___. → do. They số nhiều; trả lời Yes, they do.\nDo you and Mai walk to school? No, we ___. → do not. You and Mai được trả lời bằng we; No, we do not.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "SHORT_ANSWERS_AGREEMENT",
+          "skills": [
+            "SHORT_ANSWERS",
+            "DO_DOES_QUESTIONS",
+            "PRONOUN_REFERENCE"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Câu hỏi dùng Does; câu trả lời ngắn với she là Yes, she does.",
+            "No yêu cầu phủ định; he dùng does not.",
+            "They số nhiều; trả lời Yes, they do.",
+            "You and Mai được trả lời bằng we; No, we do not."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M13",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "How often ___ your sister visit the library?",
+          "How often ___ you visit the library?",
+          "Why ___ the library quiet in the morning?",
+          "Why ___ the reading rooms quiet in the morning?"
+        ],
+        "right": [
+          "is",
+          "does",
+          "are",
+          "do"
+        ],
+        "explanation": "How often ___ your sister visit the library? → does. Visit là động từ thường; your sister số ít nên dùng does.\nHow often ___ you visit the library? → do. Visit là động từ thường; you dùng do.\nWhy ___ the library quiet in the morning? → is. Quiet là tính từ; the library số ít nên dùng is.\nWhy ___ the reading rooms quiet in the morning? → are. Quiet là tính từ; the reading rooms số nhiều nên dùng are.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "HOW_OFTEN_BE_OR_DO",
+          "skills": [
+            "WH_OBJECT_QUESTIONS",
+            "BE_QUESTIONS",
+            "DO_DOES_QUESTIONS"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Visit là động từ thường; your sister số ít nên dùng does.",
+            "Visit là động từ thường; you dùng do.",
+            "Quiet là tính từ; the library số ít nên dùng is.",
+            "Quiet là tính từ; the reading rooms số nhiều nên dùng are."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M14",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "My sister ___ chess, but I ___. (like; khẳng định / like; phủ định)",
+          "I ___ chess, but my sister ___. (like; khẳng định / like; phủ định)",
+          "My brothers ___ chess, but my cousins ___. (like; khẳng định / like; phủ định)",
+          "My dad ___ chess, but my mum ___. (like; khẳng định / like; phủ định)"
+        ],
+        "right": [
+          "like / does not like it",
+          "likes / does not like it",
+          "likes / do not like it",
+          "like / do not like it"
+        ],
+        "explanation": "My sister ___ chess, but I ___. (like; khẳng định / like; phủ định) → likes / do not like it. My sister likes; I dùng do not like it. It thay cho chess.\nI ___ chess, but my sister ___. (like; khẳng định / like; phủ định) → like / does not like it. I like; chủ ngữ sau but là my sister nên dùng does not like it.\nMy brothers ___ chess, but my cousins ___. (like; khẳng định / like; phủ định) → like / do not like it. Cả my brothers và my cousins số nhiều; like rồi do not like it.\nMy dad ___ chess, but my mum ___. (like; khẳng định / like; phủ định) → likes / does not like it. Hai mệnh đề có chủ ngữ số ít riêng; likes rồi does not like it.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "TWO_CLAUSES_POSITIVE_NEGATIVE",
+          "skills": [
+            "CLAUSE_SUBJECT_TRACKING",
+            "POSITIVE_NEGATIVE",
+            "DO_DOES_NEGATIVE"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "My sister likes; I dùng do not like it. It thay cho chess.",
+            "I like; chủ ngữ sau but là my sister nên dùng does not like it.",
+            "Cả my brothers và my cousins số nhiều; like rồi do not like it.",
+            "Hai mệnh đề có chủ ngữ số ít riêng; likes rồi does not like it."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M15",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng phủ định not usually; đặt usually ngay sau not.",
+      "payload": {
+        "left": [
+          "Nina ___ breakfast at seven. (not / usually / eat)",
+          "We ___ breakfast at seven. (not / usually / eat)",
+          "The school bus ___ late. (not / usually / be)",
+          "The school buses ___ late. (not / usually / be)"
+        ],
+        "right": [
+          "are not usually",
+          "is not usually",
+          "do not usually eat",
+          "does not usually eat"
+        ],
+        "explanation": "Nina ___ breakfast at seven. (not / usually / eat) → does not usually eat. Nina số ít; thứ tự does not + usually + eat nguyên mẫu.\nWe ___ breakfast at seven. (not / usually / eat) → do not usually eat. We dùng do not + usually + eat.\nThe school bus ___ late. (not / usually / be) → is not usually. The school bus số ít; be phủ định là is not rồi usually.\nThe school buses ___ late. (not / usually / be) → are not usually. The school buses số nhiều; are not rồi usually.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "NEGATIVE_FREQUENCY",
+          "skills": [
+            "DO_DOES_NEGATIVE",
+            "FREQUENCY_ADVERBS",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Nina số ít; thứ tự does not + usually + eat nguyên mẫu.",
+            "We dùng do not + usually + eat.",
+            "The school bus số ít; be phủ định là is not rồi usually.",
+            "The school buses số nhiều; are not rồi usually."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M16",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ your uncle ___ in a school? (work; câu hỏi)",
+          "Your uncle ___ in a school. (work; khẳng định)",
+          "___ your uncles ___ in a school? (work; câu hỏi)",
+          "Your uncles ___ in a school. (work; khẳng định)"
+        ],
+        "right": [
+          "Do / work",
+          "work",
+          "works",
+          "Does / work"
+        ],
+        "explanation": "___ your uncle ___ in a school? (work; câu hỏi) → Does / work. Câu hỏi với your uncle số ít: Does ... work, không dùng works sau Does.\nYour uncle ___ in a school. (work; khẳng định) → works. Câu khẳng định không có trợ động từ; your uncle works.\n___ your uncles ___ in a school? (work; câu hỏi) → Do / work. Your uncles số nhiều: Do ... work.\nYour uncles ___ in a school. (work; khẳng định) → work. Your uncles số nhiều dùng work nguyên mẫu.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "QUESTION_AND_STATEMENT_ORDER",
+          "skills": [
+            "DO_DOES_QUESTIONS",
+            "THIRD_PERSON_S",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Câu hỏi với your uncle số ít: Does ... work, không dùng works sau Does.",
+            "Câu khẳng định không có trợ động từ; your uncle works.",
+            "Your uncles số nhiều: Do ... work.",
+            "Your uncles số nhiều dùng work nguyên mẫu."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M17",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The child ___ a picture each Friday. (draw; khẳng định)",
+          "The children ___ pictures each Friday. (draw; khẳng định)",
+          "The woman ___ a car. (have; phủ định)",
+          "The women ___ cars. (have; phủ định)"
+        ],
+        "right": [
+          "draw",
+          "draws",
+          "do not have",
+          "does not have"
+        ],
+        "explanation": "The child ___ a picture each Friday. (draw; khẳng định) → draws. The child số ít nên draw thêm -s.\nThe children ___ pictures each Friday. (draw; khẳng định) → draw. Children là số nhiều bất quy tắc của child; dùng draw.\nThe woman ___ a car. (have; phủ định) → does not have. The woman số ít: does not have.\nThe women ___ cars. (have; phủ định) → do not have. Women là số nhiều của woman: do not have.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "IRREGULAR_PLURAL_SUBJECTS",
+          "skills": [
+            "IRREGULAR_PLURAL",
+            "DO_DOES_NEGATIVE",
+            "THIRD_PERSON_S"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "The child số ít nên draw thêm -s.",
+            "Children là số nhiều bất quy tắc của child; dùng draw.",
+            "The woman số ít: does not have.",
+            "Women là số nhiều của woman: do not have."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M18",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng đúng chủ ngữ và động từ trong ngoặc, không đổi chúng.",
+      "payload": {
+        "left": [
+          "Which book ___ before bed? (your sister / read)",
+          "Which books ___ before bed? (your sisters / read)",
+          "What ___ in the art box? (Max / keep)",
+          "What ___ in the art box? (you / keep)"
+        ],
+        "right": [
+          "do you keep",
+          "does your sister read",
+          "does Max keep",
+          "do your sisters read"
+        ],
+        "explanation": "Which book ___ before bed? (your sister / read) → does your sister read. Which book là tân ngữ; does đứng trước your sister; read nguyên mẫu.\nWhich books ___ before bed? (your sisters / read) → do your sisters read. Chủ ngữ your sisters số nhiều: do your sisters read.\nWhat ___ in the art box? (Max / keep) → does Max keep. What là tân ngữ; Max số ít: does Max keep.\nWhat ___ in the art box? (you / keep) → do you keep. What là tân ngữ; you dùng do you keep.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "WH_QUESTION_FRAGMENTS",
+          "skills": [
+            "WH_OBJECT_QUESTIONS",
+            "WORD_ORDER",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Which book là tân ngữ; does đứng trước your sister; read nguyên mẫu.",
+            "Chủ ngữ your sisters số nhiều: do your sisters read.",
+            "What là tân ngữ; Max số ít: does Max keep.",
+            "What là tân ngữ; you dùng do you keep."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M19",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Are you ready, Nam? Yes, I ___.",
+          "Is the art room open? Yes, it ___.",
+          "Are these your pencils? Yes, they ___.",
+          "Is your sister in the choir? No, she ___."
+        ],
+        "right": [
+          "are",
+          "am",
+          "is not",
+          "is"
+        ],
+        "explanation": "Are you ready, Nam? Yes, I ___. → am. Nam trả lời về mình bằng I; I am.\nIs the art room open? Yes, it ___. → is. The art room được thay bằng it; Yes, it is.\nAre these your pencils? Yes, they ___. → are. These pencils số nhiều được thay bằng they; they are.\nIs your sister in the choir? No, she ___. → is not. No yêu cầu phủ định; she is not.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "BE_SHORT_ANSWERS",
+          "skills": [
+            "BE_QUESTIONS",
+            "SHORT_ANSWERS",
+            "PRONOUN_REFERENCE"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Nam trả lời về mình bằng I; I am.",
+            "The art room được thay bằng it; Yes, it is.",
+            "These pencils số nhiều được thay bằng they; they are.",
+            "No yêu cầu phủ định; she is not."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-M20",
+      "difficulty": "MEDIUM",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Lan ___ English, and her brother ___ cartoons. (study / watch)",
+          "Lan ___ English, and her brothers ___ cartoons. (study / watch)",
+          "We ___ English, and our teacher ___ cartoons. (study / watch)",
+          "We ___ English, and our teachers ___ cartoons. (study / watch)"
+        ],
+        "right": [
+          "studies / watch",
+          "study / watch",
+          "studies / watches",
+          "study / watches"
+        ],
+        "explanation": "Lan ___ English, and her brother ___ cartoons. (study / watch) → studies / watches. Lan và her brother đều số ít: studies và watches.\nLan ___ English, and her brothers ___ cartoons. (study / watch) → studies / watch. Lan số ít dùng studies; her brothers số nhiều dùng watch.\nWe ___ English, and our teacher ___ cartoons. (study / watch) → study / watches. We dùng study; our teacher số ít dùng watches.\nWe ___ English, and our teachers ___ cartoons. (study / watch) → study / watch. We và our teachers đều số nhiều: study và watch.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "TWO_ROUTINES_DIFFERENT_SUBJECTS",
+          "skills": [
+            "CLAUSE_SUBJECT_TRACKING",
+            "THIRD_PERSON_IES",
+            "THIRD_PERSON_ES"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Lan và her brother đều số ít: studies và watches.",
+            "Lan số ít dùng studies; her brothers số nhiều dùng watch.",
+            "We dùng study; our teacher số ít dùng watches.",
+            "We và our teachers đều số nhiều: study và watch."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H01",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The box of crayons ___ on the shelf, and its lid ___ tightly. (be / close)",
+          "The boxes of chalk ___ on the shelf, and their lids ___ tightly. (be / close)",
+          "The girl with two brothers ___ at this school, and her brothers ___ nearby. (be / live)",
+          "The boys with a little sister ___ at this school, and their sister ___ nearby. (be / live)"
+        ],
+        "right": [
+          "are / lives",
+          "is / live",
+          "are / close",
+          "is / closes"
+        ],
+        "explanation": "The box of crayons ___ on the shelf, and its lid ___ tightly. (be / close) → is / closes. Từ chính box số ít; of crayons không quyết định be: is. Its lid số ít nên closes.\nThe boxes of chalk ___ on the shelf, and their lids ___ tightly. (be / close) → are / close. Từ chính boxes số nhiều, không phải chalk: are. Their lids số nhiều nên close.\nThe girl with two brothers ___ at this school, and her brothers ___ nearby. (be / live) → is / live. Từ chính girl số ít nên is; mệnh đề sau có chủ ngữ brothers số nhiều nên live.\nThe boys with a little sister ___ at this school, and their sister ___ nearby. (be / live) → are / lives. Từ chính boys số nhiều nên are; their sister số ít nên lives.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "HEAD_NOUN_INTERVENING_PHRASE",
+          "skills": [
+            "HEAD_NOUN",
+            "INTERVENING_PHRASE",
+            "BE_AGREEMENT",
+            "THIRD_PERSON_S"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Từ chính box số ít; of crayons không quyết định be: is. Its lid số ít nên closes.",
+            "Từ chính boxes số nhiều, không phải chalk: are. Their lids số nhiều nên close.",
+            "Từ chính girl số ít nên is; mệnh đề sau có chủ ngữ brothers số nhiều nên live.",
+            "Từ chính boys số nhiều nên are; their sister số ít nên lives."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H02",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "One of the twins ___ chess, and both twins ___ music. (like / enjoy)",
+          "Each of the children ___ chess, and their teacher ___ music. (like / enjoy)",
+          "Mia and Ben ___ chess, and their sister ___ music. (like / enjoy)",
+          "My brothers and I ___ chess, and our friends ___ music. (like / enjoy)"
+        ],
+        "right": [
+          "like / enjoys",
+          "like / enjoy",
+          "likes / enjoys",
+          "likes / enjoy"
+        ],
+        "explanation": "One of the twins ___ chess, and both twins ___ music. (like / enjoy) → likes / enjoy. One là từ chính số ít nên likes; both twins số nhiều nên enjoy.\nEach of the children ___ chess, and their teacher ___ music. (like / enjoy) → likes / enjoys. Each là số ít nên likes; their teacher số ít nên enjoys.\nMia and Ben ___ chess, and their sister ___ music. (like / enjoy) → like / enjoys. Mia and Ben là hai người nên like; their sister số ít nên enjoys.\nMy brothers and I ___ chess, and our friends ___ music. (like / enjoy) → like / enjoy. My brothers and I và our friends đều là chủ ngữ số nhiều: like và enjoy.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "ONE_EACH_COMPOUND",
+          "skills": [
+            "ONE_OF",
+            "EACH",
+            "COMPOUND_SUBJECT",
+            "CLAUSE_SUBJECT_TRACKING"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "One là từ chính số ít nên likes; both twins số nhiều nên enjoy.",
+            "Each là số ít nên likes; their teacher số ít nên enjoys.",
+            "Mia and Ben là hai người nên like; their sister số ít nên enjoys.",
+            "My brothers and I và our friends đều là chủ ngữ số nhiều: like và enjoy."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H03",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Mệnh đề When là khẳng định; chỉ mệnh đề sau dấu phẩy là phủ định. Đây là thói quen trong giờ học.",
+      "payload": {
+        "left": [
+          "When the bell ___, our teacher ___ the room. (ring / leave; phủ định)",
+          "When the bells ___, our teacher ___ the room. (ring / leave; phủ định)",
+          "When the bell ___, the children ___ the room. (ring / leave; phủ định)",
+          "When the bells ___, the children ___ the room. (ring / leave; phủ định)"
+        ],
+        "right": [
+          "ring / does not leave",
+          "rings / does not leave",
+          "ring / do not leave",
+          "rings / do not leave"
+        ],
+        "explanation": "When the bell ___, our teacher ___ the room. (ring / leave; phủ định) → rings / does not leave. The bell số ít dùng rings; our teacher số ít dùng does not leave.\nWhen the bells ___, our teacher ___ the room. (ring / leave; phủ định) → ring / does not leave. The bells số nhiều dùng ring; our teacher vẫn số ít nên does not leave.\nWhen the bell ___, the children ___ the room. (ring / leave; phủ định) → rings / do not leave. The bell số ít dùng rings; the children số nhiều dùng do not leave.\nWhen the bells ___, the children ___ the room. (ring / leave; phủ định) → ring / do not leave. The bells và the children đều số nhiều: ring và do not leave.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "WHEN_CLAUSE_SUBJECT_TRACKING",
+          "skills": [
+            "CLAUSE_SUBJECT_TRACKING",
+            "WHEN_CLAUSE",
+            "DO_DOES_NEGATIVE"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "The bell số ít dùng rings; our teacher số ít dùng does not leave.",
+            "The bells số nhiều dùng ring; our teacher vẫn số ít nên does not leave.",
+            "The bell số ít dùng rings; the children số nhiều dùng do not leave.",
+            "The bells và the children đều số nhiều: ring và do not leave."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H04",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "What ___ the boy with two sisters ___ after school? (do / do)",
+          "What ___ the boys with a little sister ___ after school? (do / do)",
+          "The girl beside the windows ___ her homework here. (do; phủ định)",
+          "The girls beside the window ___ their homework here. (do; phủ định)"
+        ],
+        "right": [
+          "do not do",
+          "does / do",
+          "does not do",
+          "do / do"
+        ],
+        "explanation": "What ___ the boy with two sisters ___ after school? (do / do) → does / do. Từ chính boy số ít nên trợ động từ là does; do sau chủ ngữ là động từ chính nguyên mẫu.\nWhat ___ the boys with a little sister ___ after school? (do / do) → do / do. Từ chính boys số nhiều nên trợ động từ do; động từ chính cũng là do.\nThe girl beside the windows ___ her homework here. (do; phủ định) → does not do. Từ chính girl số ít; does not là trợ động từ phủ định, do là động từ chính.\nThe girls beside the window ___ their homework here. (do; phủ định) → do not do. Từ chính girls số nhiều; do not rồi động từ chính do.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "AUXILIARY_VERSUS_MAIN_DO",
+          "skills": [
+            "AUXILIARY_MAIN_DO",
+            "DO_DOES_QUESTIONS",
+            "DO_DOES_NEGATIVE",
+            "HEAD_NOUN"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Từ chính boy số ít nên trợ động từ là does; do sau chủ ngữ là động từ chính nguyên mẫu.",
+            "Từ chính boys số nhiều nên trợ động từ do; động từ chính cũng là do.",
+            "Từ chính girl số ít; does not là trợ động từ phủ định, do là động từ chính.",
+            "Từ chính girls số nhiều; do not rồi động từ chính do."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H05",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Ở câu Who hỏi người thực hiện, hãy hỏi về một người chưa biết; dùng câu hỏi trung tính, không nhấn mạnh.",
+      "payload": {
+        "left": [
+          "Who ___ the younger children every Friday? (help; hỏi người thực hiện)",
+          "Who ___ every Friday? (the younger children / help; hỏi người được giúp)",
+          "Which pupil ___ the door each morning? (open; hỏi người thực hiện)",
+          "Which door ___ each morning? (the pupil / open; hỏi cửa được mở)"
+        ],
+        "right": [
+          "opens",
+          "helps",
+          "does the pupil open",
+          "do the younger children help"
+        ],
+        "explanation": "Who ___ the younger children every Friday? (help; hỏi người thực hiện) → helps. Who là chủ ngữ hỏi một người: dùng helps trực tiếp, không đảo trợ động từ.\nWho ___ every Friday? (the younger children / help; hỏi người được giúp) → do the younger children help. Who là tân ngữ; chủ ngữ the younger children số nhiều nên dùng do ... help.\nWhich pupil ___ the door each morning? (open; hỏi người thực hiện) → opens. Which pupil là chủ ngữ số ít; dùng opens trực tiếp.\nWhich door ___ each morning? (the pupil / open; hỏi cửa được mở) → does the pupil open. Which door là tân ngữ; the pupil số ít nên dùng does the pupil open.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "WH_SUBJECT_VERSUS_OBJECT",
+          "skills": [
+            "WH_SUBJECT_QUESTIONS",
+            "WH_OBJECT_QUESTIONS",
+            "BASE_AFTER_AUXILIARY"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Who là chủ ngữ hỏi một người: dùng helps trực tiếp, không đảo trợ động từ.",
+            "Who là tân ngữ; chủ ngữ the younger children số nhiều nên dùng do ... help.",
+            "Which pupil là chủ ngữ số ít; dùng opens trực tiếp.",
+            "Which door là tân ngữ; the pupil số ít nên dùng does the pupil open."
+          ]
+        }
+      },
+      "correctAnswer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H06",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng phủ định not usually; đặt usually ngay sau not.",
+      "payload": {
+        "left": [
+          "The owner of the toy shops ___ on Sundays. (not / usually / work)",
+          "The owners of the toy shop ___ on Sundays. (not / usually / work)",
+          "The bag with the blue stars ___ heavy. (not / usually / be)",
+          "The bags with the blue star ___ heavy. (not / usually / be)"
+        ],
+        "right": [
+          "do not usually work",
+          "are not usually",
+          "does not usually work",
+          "is not usually"
+        ],
+        "explanation": "The owner of the toy shops ___ on Sundays. (not / usually / work) → does not usually work. Từ chính owner số ít; does not + usually + work nguyên mẫu, dù shops số nhiều.\nThe owners of the toy shop ___ on Sundays. (not / usually / work) → do not usually work. Từ chính owners số nhiều; do not + usually + work, dù shop số ít.\nThe bag with the blue stars ___ heavy. (not / usually / be) → is not usually. Từ chính bag số ít nên is not; usually đứng sau not.\nThe bags with the blue star ___ heavy. (not / usually / be) → are not usually. Từ chính bags số nhiều nên are not; star trong cụm with không quyết định động từ.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "NEGATIVE_FREQUENCY_HEAD_NOUN",
+          "skills": [
+            "HEAD_NOUN",
+            "DO_DOES_NEGATIVE",
+            "FREQUENCY_ADVERBS",
+            "BE_NEGATIVE"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Từ chính owner số ít; does not + usually + work nguyên mẫu, dù shops số nhiều.",
+            "Từ chính owners số nhiều; do not + usually + work, dù shop số ít.",
+            "Từ chính bag số ít nên is not; usually đứng sau not.",
+            "Từ chính bags số nhiều nên are not; star trong cụm with không quyết định động từ."
+          ]
+        }
+      },
+      "correctAnswer": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H07",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ one of your sisters have a pet? Yes, she ___.",
+          "___ Mai and her brother have pets? Yes, they ___.",
+          "___ each child ready? Yes, everyone ___.",
+          "___ your cousins ready? Yes, they ___."
+        ],
+        "right": [
+          "Are / are",
+          "Is / is",
+          "Do / do",
+          "Does / does"
+        ],
+        "explanation": "___ one of your sisters have a pet? Yes, she ___. → Does / does. One of your sisters chỉ một người chị/em gái nên dùng Does; have giữ nguyên mẫu. She chỉ người chị/em gái đó nên câu trả lời dùng does.\n___ Mai and her brother have pets? Yes, they ___. → Do / do. Mai and her brother là hai người nên Do; they do.\n___ each child ready? Yes, everyone ___. → Is / is. Each child và everyone đều số ít; ready là tính từ nên dùng Is và is, không dùng do.\n___ your cousins ready? Yes, they ___. → Are / are. Your cousins số nhiều; ready là tính từ nên dùng Are và are.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "SUBJECT_TRACKING_WITH_SHORT_ANSWER",
+          "skills": [
+            "ONE_OF",
+            "EACH",
+            "INDEFINITE_PRONOUN",
+            "COMPOUND_SUBJECT",
+            "CLAUSE_SUBJECT_TRACKING",
+            "SHORT_ANSWERS",
+            "BE_QUESTIONS"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "One of your sisters chỉ một người chị/em gái nên dùng Does; have giữ nguyên mẫu. She chỉ người chị/em gái đó nên câu trả lời dùng does.",
+            "Mai and her brother là hai người nên Do; they do.",
+            "Each child và everyone đều số ít; ready là tính từ nên dùng Is và is, không dùng do.",
+            "Your cousins số nhiều; ready là tính từ nên dùng Are và are."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L3-H08",
+      "difficulty": "HARD",
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Đặt always ngay trước động từ thường; chỉ mệnh đề sau but là phủ định.",
+      "payload": {
+        "left": [
+          "Each of the girls ___ her books, but her brother ___ his. (always / pack; khẳng định / pack; phủ định)",
+          "The girl with two brothers ___ her books, but her brothers ___ theirs. (always / pack; khẳng định / pack; phủ định)",
+          "Mia and Ben ___ their books, but their sister ___ hers. (always / pack; khẳng định / pack; phủ định)",
+          "The boys with a little sister ___ their books, but their cousins ___ theirs. (always / pack; khẳng định / pack; phủ định)"
+        ],
+        "right": [
+          "always pack / does not pack",
+          "always pack / do not pack",
+          "always packs / do not pack",
+          "always packs / does not pack"
+        ],
+        "explanation": "Each of the girls ___ her books, but her brother ___ his. (always / pack; khẳng định / pack; phủ định) → always packs / does not pack. Each là số ít: always packs. Her brother số ít: does not pack. His thay cho his books.\nThe girl with two brothers ___ her books, but her brothers ___ theirs. (always / pack; khẳng định / pack; phủ định) → always packs / do not pack. Từ chính girl số ít: always packs; chủ ngữ sau but là brothers số nhiều: do not pack. Theirs thay cho their books.\nMia and Ben ___ their books, but their sister ___ hers. (always / pack; khẳng định / pack; phủ định) → always pack / does not pack. Mia and Ben là hai người: always pack; their sister số ít: does not pack. Hers thay cho her books.\nThe boys with a little sister ___ their books, but their cousins ___ theirs. (always / pack; khẳng định / pack; phủ định) → always pack / do not pack. Từ chính boys số nhiều: always pack; their cousins số nhiều: do not pack. Theirs thay cho their books.",
+        "metadata": {
+          "schemaVersion": 1,
+          "grammarSkill": "INTEGRATED_SUBJECT_FREQUENCY_NEGATIVE",
+          "skills": [
+            "EACH",
+            "COMPOUND_SUBJECT",
+            "HEAD_NOUN",
+            "FREQUENCY_ADVERBS",
+            "DO_DOES_NEGATIVE",
+            "CLAUSE_SUBJECT_TRACKING"
+          ],
+          "reviewStatus": "DRAFT_AWAITING_EDITORIAL_APPROVAL",
+          "englishPass": "INTERNAL_COMPLETE",
+          "matchingPass": "INTERNAL_COMPLETE",
+          "independentApproval": false,
+          "pairRationales": [
+            "Each là số ít: always packs. Her brother số ít: does not pack. His thay cho his books.",
+            "Từ chính girl số ít: always packs; chủ ngữ sau but là brothers số nhiều: do not pack. Theirs thay cho their books.",
+            "Mia and Ben là hai người: always pack; their sister số ít: does not pack. Hers thay cho her books.",
+            "Từ chính boys số nhiều: always pack; their cousins số nhiều: do not pack. Theirs thay cho their books."
+          ]
+        }
+      },
+      "correctAnswer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "published": false,
+      "reviewedAt": null
+    }
+  ]
+}

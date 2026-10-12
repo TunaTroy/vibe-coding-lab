@@ -1,0 +1,219 @@
+{
+  "counts": {
+    "EASY": 3,
+    "MEDIUM": 5,
+    "HARD": 2
+  },
+  "orders": [
+    {
+      "code": "PS-L3-M16",
+      "leftOrder": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "rightOrder": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "expectedMapping": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "code": "PS-L3-E01",
+      "leftOrder": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "rightOrder": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "expectedMapping": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "code": "PS-L3-M12",
+      "leftOrder": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "rightOrder": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "expectedMapping": [
+        3,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "code": "PS-L3-H08",
+      "leftOrder": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "rightOrder": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "expectedMapping": [
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "code": "PS-L3-E03",
+      "leftOrder": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "rightOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expectedMapping": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "code": "PS-L3-H06",
+      "leftOrder": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "rightOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "expectedMapping": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "code": "PS-L3-M20",
+      "leftOrder": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "rightOrder": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "expectedMapping": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "code": "PS-L3-M14",
+      "leftOrder": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "rightOrder": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "expectedMapping": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "code": "PS-L3-M02",
+      "leftOrder": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "rightOrder": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "expectedMapping": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "code": "PS-L3-E10",
+      "leftOrder": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "rightOrder": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "expectedMapping": [
+        1,
+        2,
+        0,
+        3
+      ]
+    }
+  ]
+}

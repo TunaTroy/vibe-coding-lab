@@ -1,0 +1,163 @@
+{
+  "scope": "actual installed Chrome, real components/layout/CSS, mocked API, synthetic learner; no server or database",
+  "checks": [
+    {
+      "id": "fill-replace-clear-single-use",
+      "status": "PASS",
+      "details": {
+        "bothSelectionOrders": true,
+        "usedTokenDisabled": true,
+        "usedTokenStruckThrough": true,
+        "incompleteSaveCount": 0
+      }
+    },
+    {
+      "id": "partial-refresh",
+      "status": "FAIL",
+      "details": {
+        "severity": "HIGH",
+        "observation": "one selected blank disappears after actual reload; mock server received no partial save"
+      }
+    },
+    {
+      "id": "partial-navigation",
+      "status": "FAIL",
+      "details": {
+        "severity": "HIGH",
+        "observation": "leave via Levels and return loses partial Cloze selection"
+      }
+    },
+    {
+      "id": "last-selection-auto-lock",
+      "status": "FAIL",
+      "details": {
+        "severity": "HIGH",
+        "observation": "fourth choice immediately saved and all blanks locked; cannot correct final selection; no confirmation button"
+      }
+    },
+    {
+      "id": "complete-answer-resume",
+      "status": "PASS",
+      "details": {
+        "observation": "reload retains submitted first answer and advances to next unanswered passage"
+      }
+    },
+    {
+      "id": "save-error-retry",
+      "status": "PASS",
+      "details": {
+        "observation": "error alert and editable picks; retry requires clearing/refilling a blank (no explicit retry action)",
+        "usabilityRisk": "MEDIUM"
+      }
+    },
+    {
+      "id": "load-pending",
+      "status": "PASS",
+      "details": {
+        "visibleLoadingText": true
+      }
+    },
+    {
+      "id": "load-error-retry",
+      "status": "PASS",
+      "details": {
+        "visibleRetryButton": true
+      }
+    },
+    {
+      "id": "responsive-desktop",
+      "status": "PASS",
+      "details": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "shell": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 900
+        },
+        "componentPassages": 40,
+        "reviews": 40,
+        "overflows": [],
+        "minBlankHeight": 40,
+        "minBankHeight": 44,
+        "below44px": 128,
+        "font": "system fallback; no external font requests"
+      }
+    },
+    {
+      "id": "responsive-tablet",
+      "status": "PASS",
+      "details": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "shell": {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 1024
+        },
+        "componentPassages": 40,
+        "reviews": 40,
+        "overflows": [],
+        "minBlankHeight": 40,
+        "minBankHeight": 44,
+        "below44px": 128,
+        "font": "system fallback; no external font requests"
+      }
+    },
+    {
+      "id": "responsive-mobile",
+      "status": "PASS",
+      "details": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "shell": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 1075
+        },
+        "componentPassages": 40,
+        "reviews": 40,
+        "overflows": [],
+        "minBlankHeight": 48,
+        "minBankHeight": 44,
+        "below44px": 0,
+        "font": "system fallback; no external font requests"
+      }
+    },
+    {
+      "id": "actual-review-route",
+      "status": "PASS",
+      "details": {
+        "submittedAndCorrectAnswersVisible": true,
+        "vietnameseExplanationVisible": true,
+        "note": "completed response fixture; actual review page/router"
+      }
+    },
+    {
+      "id": "runtime-errors",
+      "status": "PASS",
+      "details": {
+        "pageErrors": [],
+        "externalRequestsBlocked": 0
+      }
+    }
+  ],
+  "screenshots": [
+    "desktop-auto-locked.png",
+    "desktop-full-page.png",
+    "desktop-multiword-tokens.png",
+    "tablet-full-page.png",
+    "tablet-multiword-tokens.png",
+    "mobile-full-page.png",
+    "mobile-multiword-tokens.png",
+    "mobile-completed-review.png"
+  ],
+  "network": [],
+  "pageErrors": []
+}

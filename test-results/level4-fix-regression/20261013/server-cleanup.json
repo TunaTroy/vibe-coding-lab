@@ -1,0 +1,11 @@
+﻿{
+    "VerifiedNoQaListeners":  true,
+    "StoppedOnlyVerifiedQaPorts":  [
+                                       4204,
+                                       4205,
+                                       4283
+                                   ],
+    "SharedServersUntouched":  true,
+    "StopProcessCmdletFailedForTwoBackends":  true,
+    "NativeTaskkillSucceeded":  true
+}

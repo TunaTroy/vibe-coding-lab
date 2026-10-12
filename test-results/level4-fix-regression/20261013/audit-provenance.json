@@ -1,0 +1,27 @@
+{
+  "sharedReport": "docs/qa/present-simple-level4-technical-readiness.md",
+  "overwritten": true,
+  "note": "Earlier conversation report text and Audit A evidence differ from current Audit B report. Original Audit A Markdown is not recoverable from the current untracked file; no reconstructed document is presented as an original.",
+  "auditA": {
+    "evidence": "test-results/level4-technical-readiness/20261013",
+    "browser": {
+      "PASS": 14,
+      "FAIL": 5
+    },
+    "scope": "Real Chrome production React pages; auth and APIs replaced in-memory, no database/publication/login. Existing built CSS used. Not full application integration UAT.",
+    "backend": "Real HTTP/auth with in-memory Prisma read fixtures; legacy POST was source-only, not executed."
+  },
+  "auditB": {
+    "evidence": "docs/qa/level4-technical-readiness-artifacts",
+    "browser": {
+      "PASS": 10,
+      "FAIL": 3
+    },
+    "scope": "actual installed Chrome, real components/layout/CSS, mocked API, synthetic learner; no server or database",
+    "backend": "Real HTTP/auth with in-memory Prisma; executed legacy POST key oracle with an ACTIVE normal attempt; no actual SQL reward races."
+  },
+  "archivedReport": "test-results/level4-fix-regression/20261013/audit-b-report-before-fixes.md",
+  "archivedSha256": "c7f5b91b110f72e387190e9a41ba2ea826e3832f7bc12f70d6d759ab40769a07",
+  "currentAuditReportUnchanged": true,
+  "discrepancy": "Audit A mobile-only target PASS did not assert desktop/tablet target heights. Audit B source-CSS sweep measured 40px desktop/tablet blanks; live regression now checks all three sizes at >=44px."
+}

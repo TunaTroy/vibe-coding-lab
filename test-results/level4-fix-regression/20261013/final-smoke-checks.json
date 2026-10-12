@@ -1,0 +1,44 @@
+[
+  {
+    "id": "login-final-smoke",
+    "result": "PASS",
+    "notes": "Normal password login to isolated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "held-cancel-status",
+    "result": "PASS",
+    "notes": "Final code announces cancelling held token consistently with aria-pressed.",
+    "evidence": []
+  },
+  {
+    "id": "keyboard-real-app",
+    "result": "PASS",
+    "notes": "Enter/Space fills blank through actual app and writes learner draft.",
+    "evidence": []
+  },
+  {
+    "id": "back-forward-draft",
+    "result": "PASS",
+    "notes": "Browser Back/Forward preserves exact draft and active attempt.",
+    "evidence": []
+  },
+  {
+    "id": "server-answer-priority",
+    "result": "PASS",
+    "notes": "Server accepted PUT but response was lost: reload uses saved server answer, clears local draft, advances within same active attempt, no final grade/reward.",
+    "evidence": []
+  },
+  {
+    "id": "legacy-final-smoke",
+    "result": "PASS",
+    "notes": "Both legacy GET and forged POST return 410, no keys or payload, on flag-enabled 4204 and flag-disabled 4205.",
+    "evidence": []
+  },
+  {
+    "id": "console-final-smoke",
+    "result": "PASS",
+    "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+    "evidence": []
+  }
+]

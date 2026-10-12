@@ -1,0 +1,454 @@
+{
+  "id": "cmv5q0jcp0056qdtqe79u7td3",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2x000dwmnk8p2svrja",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 3,
+    "name": "Nối Câu",
+    "passScore": 70,
+    "coinReward": 20
+  },
+  "questions": [
+    {
+      "id": "cmv5q0jcp0058qdtq7uhlkhkn",
+      "questionId": "cmv5nlp54001z12ot4pknkux6",
+      "position": 1,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Mệnh đề When là khẳng định; chỉ mệnh đề sau dấu phẩy là phủ định. Đây là thói quen trong giờ học.",
+      "payload": {
+        "left": [
+          "When the bells ___, the children ___ the room. (ring / leave; phủ định)",
+          "When the bells ___, our teacher ___ the room. (ring / leave; phủ định)",
+          "When the bell ___, our teacher ___ the room. (ring / leave; phủ định)",
+          "When the bell ___, the children ___ the room. (ring / leave; phủ định)"
+        ],
+        "right": [
+          "ring / does not leave",
+          "ring / do not leave",
+          "rings / does not leave",
+          "rings / do not leave"
+        ]
+      },
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "When the bell ___, our teacher ___ the room. (ring / leave; phủ định) → rings / does not leave. The bell số ít dùng rings; our teacher số ít dùng does not leave.\nWhen the bells ___, our teacher ___ the room. (ring / leave; phủ định) → ring / does not leave. The bells số nhiều dùng ring; our teacher vẫn số ít nên does not leave.\nWhen the bell ___, the children ___ the room. (ring / leave; phủ định) → rings / do not leave. The bell số ít dùng rings; the children số nhiều dùng do not leave.\nWhen the bells ___, the children ___ the room. (ring / leave; phủ định) → ring / do not leave. The bells và the children đều số nhiều: ring và do not leave."
+      }
+    },
+    {
+      "id": "cmv5q0jcp0059qdtq0f4h99pw",
+      "questionId": "cmv5nlp54001x12otld9cc8ty",
+      "position": 2,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Each of the children ___ chess, and their teacher ___ music. (like / enjoy)",
+          "My brothers and I ___ chess, and our friends ___ music. (like / enjoy)",
+          "One of the twins ___ chess, and both twins ___ music. (like / enjoy)",
+          "Mia and Ben ___ chess, and their sister ___ music. (like / enjoy)"
+        ],
+        "right": [
+          "likes / enjoy",
+          "like / enjoys",
+          "like / enjoy",
+          "likes / enjoys"
+        ]
+      },
+      "answer": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "One of the twins ___ chess, and both twins ___ music. (like / enjoy) → likes / enjoy. One là từ chính số ít nên likes; both twins số nhiều nên enjoy.\nEach of the children ___ chess, and their teacher ___ music. (like / enjoy) → likes / enjoys. Each là số ít nên likes; their teacher số ít nên enjoys.\nMia and Ben ___ chess, and their sister ___ music. (like / enjoy) → like / enjoys. Mia and Ben là hai người nên like; their sister số ít nên enjoys.\nMy brothers and I ___ chess, and our friends ___ music. (like / enjoy) → like / enjoy. My brothers and I và our friends đều là chủ ngữ số nhiều: like và enjoy."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005aqdtq0rlxu59c",
+      "questionId": "cmv5nlp4e000512ot1rfx8zaz",
+      "position": 3,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "You ___ the birds from this window. (watch)",
+          "The boys ___ their hands before lunch. (wash)",
+          "My brother ___ his face every morning. (wash)",
+          "My aunt ___ a cartoon with me on Saturdays. (watch)"
+        ],
+        "right": [
+          "washes",
+          "watches",
+          "watch",
+          "wash"
+        ]
+      },
+      "answer": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "My aunt ___ a cartoon with me on Saturdays. (watch) → watches. Watch tận cùng -ch; my aunt số ít nên dùng watches.\nYou ___ the birds from this window. (watch) → watch. You đi với watch nguyên mẫu.\nThe boys ___ their hands before lunch. (wash) → wash. The boys số nhiều nên dùng wash.\nMy brother ___ his face every morning. (wash) → washes. Wash tận cùng -sh; my brother số ít nên thêm -es."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005bqdtqb4n6flu0",
+      "questionId": "cmv5nlp4j000f12otr7jxxps3",
+      "position": 4,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "You ___ to the library on Mondays. (go)",
+          "I ___ a comic before bed. (read)",
+          "My dad ___ a story to me every night. (read)",
+          "Our teacher ___ to school by bus. (go)"
+        ],
+        "right": [
+          "read",
+          "go",
+          "reads",
+          "goes"
+        ]
+      },
+      "answer": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Our teacher ___ to school by bus. (go) → goes. Our teacher số ít: go đổi thành goes.\nYou ___ to the library on Mondays. (go) → go. You dùng go nguyên mẫu.\nI ___ a comic before bed. (read) → read. I dùng read, không thêm -s.\nMy dad ___ a story to me every night. (read) → reads. My dad số ít nên dùng reads."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005cqdtqw6gmcfwa",
+      "questionId": "cmv5nlp51001r12oteymwt7l8",
+      "position": 5,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Is the art room open? Yes, it ___.",
+          "Are you ready, Nam? Yes, I ___.",
+          "Is your sister in the choir? No, she ___.",
+          "Are these your pencils? Yes, they ___."
+        ],
+        "right": [
+          "is",
+          "is not",
+          "are",
+          "am"
+        ]
+      },
+      "answer": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Are you ready, Nam? Yes, I ___. → am. Nam trả lời về mình bằng I; I am.\nIs the art room open? Yes, it ___. → is. The art room được thay bằng it; Yes, it is.\nAre these your pencils? Yes, they ___. → are. These pencils số nhiều được thay bằng they; they are.\nIs your sister in the choir? No, she ___. → is not. No yêu cầu phủ định; she is not."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005dqdtqvbfcbqmw",
+      "questionId": "cmv5nlp4y001j12otg671m0n2",
+      "position": 6,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự. Dùng phủ định not usually; đặt usually ngay sau not.",
+      "payload": {
+        "left": [
+          "Nina ___ breakfast at seven. (not / usually / eat)",
+          "We ___ breakfast at seven. (not / usually / eat)",
+          "The school bus ___ late. (not / usually / be)",
+          "The school buses ___ late. (not / usually / be)"
+        ],
+        "right": [
+          "is not usually",
+          "does not usually eat",
+          "do not usually eat",
+          "are not usually"
+        ]
+      },
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Nina ___ breakfast at seven. (not / usually / eat) → does not usually eat. Nina số ít; thứ tự does not + usually + eat nguyên mẫu.\nWe ___ breakfast at seven. (not / usually / eat) → do not usually eat. We dùng do not + usually + eat.\nThe school bus ___ late. (not / usually / be) → is not usually. The school bus số ít; be phủ định là is not rồi usually.\nThe school buses ___ late. (not / usually / be) → are not usually. The school buses số nhiều; are not rồi usually."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005eqdtqeybevdno",
+      "questionId": "cmv5nlp4v001912otdq8zg26h",
+      "position": 7,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "The new art teacher ___ us on Mondays. (help; khẳng định)",
+          "My three best friends ___ in our street. (live; phủ định)",
+          "The two art teachers ___ us on Fridays. (help; khẳng định)",
+          "My best friend ___ in our street. (live; phủ định)"
+        ],
+        "right": [
+          "does not live",
+          "helps",
+          "help",
+          "do not live"
+        ]
+      },
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "The new art teacher ___ us on Mondays. (help; khẳng định) → helps. Từ chính teacher số ít; new và art không đổi số của chủ ngữ.\nThe two art teachers ___ us on Fridays. (help; khẳng định) → help. Two teachers số nhiều nên dùng help.\nMy best friend ___ in our street. (live; phủ định) → does not live. Friend số ít nên dùng does not live.\nMy three best friends ___ in our street. (live; phủ định) → do not live. Three friends số nhiều nên dùng do not live."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005fqdtqthmq5znn",
+      "questionId": "cmv5nlp4q000x12otvck2ar67",
+      "position": 8,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "___ this shop ___ at nine? (open)",
+          "___ the school gates ___ at eight? (open)",
+          "___ your parents ___ lunch at home? (eat)",
+          "___ your brother ___ rice for lunch? (eat)"
+        ],
+        "right": [
+          "Do / open",
+          "Does / eat",
+          "Do / eat",
+          "Does / open"
+        ]
+      },
+      "answer": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "___ your brother ___ rice for lunch? (eat) → Does / eat. Your brother số ít: Does + chủ ngữ + eat nguyên mẫu.\n___ your parents ___ lunch at home? (eat) → Do / eat. Your parents số nhiều: Do + chủ ngữ + eat.\n___ this shop ___ at nine? (open) → Does / open. This shop số ít nên dùng Does; open giữ nguyên.\n___ the school gates ___ at eight? (open) → Do / open. The school gates số nhiều nên dùng Do; open giữ nguyên."
+      }
+    },
+    {
+      "id": "cmv5q0jcp005gqdtqo5vfbhj9",
+      "questionId": "cmv5nlp4s001112ottjgcfcg3",
+      "position": 9,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "Where ___ your aunt ___? (live)",
+          "Where ___ the children ___ their coats? (keep)",
+          "Where ___ Sam ___ his crayons? (keep)",
+          "Where ___ your grandparents ___? (live)"
+        ],
+        "right": [
+          "do / keep",
+          "do / live",
+          "does / keep",
+          "does / live"
+        ]
+      },
+      "answer": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Where ___ your aunt ___? (live) → does / live. Sau Where dùng does vì your aunt số ít; live nguyên mẫu.\nWhere ___ your grandparents ___? (live) → do / live. Your grandparents số nhiều: Where do ... live?\nWhere ___ Sam ___ his crayons? (keep) → does / keep. Sam số ít: Where does Sam keep ...?\nWhere ___ the children ___ their coats? (keep) → do / keep. The children số nhiều: Where do ... keep ...?"
+      }
+    },
+    {
+      "id": "cmv5q0jcp005hqdtqnjhj7q29",
+      "questionId": "cmv5nlp4h000b12ot5iwgebp1",
+      "position": 10,
+      "type": "MATCHING",
+      "prompt": "Nối mỗi câu với lựa chọn hoàn thành câu ở hiện tại đơn. Mỗi lựa chọn dùng một lần. Dùng động từ và yêu cầu trong ngoặc. Dấu / tách các phần điền vào các ô ___ theo thứ tự.",
+      "payload": {
+        "left": [
+          "I ___ in the kitchen, and my shoes ___ by the door. (be / be)",
+          "We ___ in class, and our books ___ on the desks. (be / be)",
+          "I ___ ready for school, and my bag ___ here. (be / be)",
+          "Kim ___ at home, and her bike ___ outside. (be / be)"
+        ],
+        "right": [
+          "are / are",
+          "am / are",
+          "is / is",
+          "am / is"
+        ]
+      },
+      "answer": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "I ___ ready for school, and my bag ___ here. (be / be) → am / is. I am; my bag là số ít nên dùng is.\nI ___ in the kitchen, and my shoes ___ by the door. (be / be) → am / are. I am; my shoes số nhiều nên dùng are.\nKim ___ at home, and her bike ___ outside. (be / be) → is / is. Kim và her bike đều số ít; mỗi chỗ dùng is.\nWe ___ in class, and our books ___ on the desks. (be / be) → are / are. We và our books đều dùng are."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED",
+    "correctAnswers": {
+      "cmv5q0jcp0058qdtq7uhlkhkn": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "cmv5q0jcp0059qdtq0f4h99pw": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "cmv5q0jcp005aqdtq0rlxu59c": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "cmv5q0jcp005bqdtqb4n6flu0": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "cmv5q0jcp005cqdtqw6gmcfwa": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "cmv5q0jcp005dqdtqvbfcbqmw": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "cmv5q0jcp005eqdtqeybevdno": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "cmv5q0jcp005fqdtqthmq5znn": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "cmv5q0jcp005gqdtqo5vfbhj9": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "cmv5q0jcp005hqdtqnjhj7q29": [
+        1,
+        0,
+        3,
+        2
+      ]
+    }
+  }
+}

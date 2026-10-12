@@ -1,0 +1,35 @@
+{
+  "redactedFields": 5599,
+  "files": [
+    {
+      "file": "level3-ux-durability-sanitized-trace.zip",
+      "bytes": 1851513
+    },
+    {
+      "file": "level3-ux-fixes-sanitized-trace.zip",
+      "bytes": 2290688
+    },
+    {
+      "file": "level3-ux-privacy-logout-sanitized-trace.zip",
+      "bytes": 399268
+    },
+    {
+      "file": "level3-ux-privacy-other-sanitized-trace.zip",
+      "bytes": 228026
+    },
+    {
+      "file": "level3-ux-privacy-sanitized-trace.zip",
+      "bytes": 1814953
+    },
+    {
+      "file": "level3-ux-rewards-sanitized-trace.zip",
+      "bytes": 5935378
+    },
+    {
+      "file": "level3-ux-unlock-sanitized-trace.zip",
+      "bytes": 1281968
+    }
+  ],
+  "passwordAndJwtScan": "PASS",
+  "screencast": "One original frame per second per page; all action, DOM and network events retained."
+}

@@ -1,0 +1,226 @@
+{
+  "id": "cmv5rxc2r000zcitcrd3kb66m",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2h0001wmnkkck81474",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 2,
+    "name": "Điền Từ",
+    "passScore": 70,
+    "coinReward": 15
+  },
+  "questions": [
+    {
+      "id": "cmv5rxc2s0011citcj4xvp6g9",
+      "questionId": "cmv3es0h30020wy064tpfzd4p",
+      "position": 1,
+      "type": "FILL_BLANK",
+      "prompt": "Hỏi về một người duy nhất mở cửa lớp mỗi sáng. Điền một từ: dạng hiện tại đơn của open.",
+      "payload": {
+        "sentence": "Who ___ the classroom door every morning?"
+      },
+      "answer": "opens",
+      "review": {
+        "correctAnswer": "opens",
+        "isCorrect": true,
+        "explanation": "Who là chủ ngữ của câu hỏi và đề bài nói rõ chỉ hỏi về một người, nên động từ open thêm -s thành opens. Đây là câu hỏi về chủ ngữ, không cần thêm do hoặc does. Every morning diễn tả thói quen ở hiện tại đơn; đề yêu cầu điền một từ.",
+        "acceptedAnswers": [
+          "opens"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0012citcr46j4gx5",
+      "questionId": "cmv3es0gv001cwy06okwffnxk",
+      "position": 2,
+      "type": "FILL_BLANK",
+      "prompt": "Điền dạng phủ định hiện tại đơn của be. Có thể dùng dạng đầy đủ hoặc dạng viết tắt.",
+      "payload": {
+        "sentence": "These socks ___ clean."
+      },
+      "answer": "are not",
+      "review": {
+        "correctAnswer": "are not",
+        "isCorrect": true,
+        "explanation": "These socks là chủ ngữ số nhiều nên dùng are. Thêm not thành are not, hoặc viết tắt là aren't. Không dùng don't với be.",
+        "acceptedAnswers": [
+          "are not",
+          "aren't"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0013citcy1lg2r65",
+      "questionId": "cmv3es0gi000ewy06tjdaf4iu",
+      "position": 3,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của tidy.",
+      "payload": {
+        "sentence": "We ___ our desks at the end of each lesson."
+      },
+      "answer": "tidy",
+      "review": {
+        "correctAnswer": "tidy",
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ we, dùng động từ nguyên mẫu tidy. Quy tắc đổi y thành -ies chỉ áp dụng cho ngôi thứ ba số ít, không áp dụng cho we.",
+        "acceptedAnswers": [
+          "tidy"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0014citccadxmy75",
+      "questionId": "cmv3es0go000qwy06hga1uajc",
+      "position": 4,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "Sam ___ a small notebook for new words."
+      },
+      "answer": "has",
+      "review": {
+        "correctAnswer": "has",
+        "isCorrect": true,
+        "explanation": "Sam là một người nên have đổi thành has trong câu khẳng định. Have là động từ bất quy tắc ở ngôi thứ ba số ít.",
+        "acceptedAnswers": [
+          "has"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0015citcromxtbz7",
+      "questionId": "cmv3es0gp000uwy06y6uwcn2b",
+      "position": 5,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "The cat ___ white paws and a black tail."
+      },
+      "answer": "has",
+      "review": {
+        "correctAnswer": "has",
+        "isCorrect": true,
+        "explanation": "The cat là chủ ngữ số ít nên dùng has. White paws và a black tail là những thứ con mèo có, không quyết định dạng của động từ.",
+        "acceptedAnswers": [
+          "has"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0016citcmman91z0",
+      "questionId": "cmv3es0h40024wy06d5ajy3jo",
+      "position": 6,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng trợ động từ do để viết cụm phủ định hiện tại đơn của have. Có thể viết đầy đủ hoặc viết tắt.",
+      "payload": {
+        "sentence": "The boy with two sisters ___ a bike, but both of his sisters have one."
+      },
+      "answer": "does not have",
+      "review": {
+        "correctAnswer": "does not have",
+        "isCorrect": true,
+        "explanation": "Danh từ chính của chủ ngữ là boy, số ít; with two sisters chỉ bổ nghĩa. Dùng does not / doesn't rồi đến have nguyên mẫu. Both of his sisters ở mệnh đề sau là một chủ ngữ số nhiều khác, không quyết định trợ động từ của the boy.",
+        "acceptedAnswers": [
+          "does not have",
+          "doesn't have"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0017citcjw8viixn",
+      "questionId": "cmv3es0gr0010wy06c89g1z28",
+      "position": 7,
+      "type": "FILL_BLANK",
+      "prompt": "Hoàn thành câu hỏi có/không ở hiện tại đơn, không dùng dạng phủ định. Điền một từ: dạng trợ động từ của do.",
+      "payload": {
+        "sentence": "___ Ella help at home?"
+      },
+      "answer": "does",
+      "review": {
+        "correctAnswer": "does",
+        "isCorrect": true,
+        "explanation": "Ella là một người nên dùng Does ở đầu câu hỏi. Sau Does, động từ help giữ dạng nguyên mẫu, không thêm -s.",
+        "acceptedAnswers": [
+          "does"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0018citcnr4t6owz",
+      "questionId": "cmv3es0gq000wwy06ujzotr5a",
+      "position": 8,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "I ___ breakfast at half past six on school days."
+      },
+      "answer": "have",
+      "review": {
+        "correctAnswer": "have",
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ I, dùng have ở dạng nguyên mẫu. Have breakfast nghĩa là ăn sáng; on school days diễn tả thói quen.",
+        "acceptedAnswers": [
+          "have"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s0019citccke6lrw8",
+      "questionId": "cmv3es0gy001mwy06wlrfunsy",
+      "position": 9,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ, dùng get để hoàn thành câu hỏi hiện tại đơn.",
+      "payload": {
+        "sentence": "What time does Ben ___ home on school days?"
+      },
+      "answer": "get",
+      "review": {
+        "correctAnswer": "get",
+        "isCorrect": true,
+        "explanation": "Câu hỏi What time đã có does, nên dùng get ở dạng nguyên mẫu. Get home nghĩa là về đến nhà; không dùng gets sau does.",
+        "acceptedAnswers": [
+          "get"
+        ]
+      }
+    },
+    {
+      "id": "cmv5rxc2s001acitckipehib5",
+      "questionId": "cmv3es0h0001uwy06159mypfv",
+      "position": 10,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của face (hướng ra).",
+      "payload": {
+        "sentence": "The windows in this room ___ the garden."
+      },
+      "answer": "face",
+      "review": {
+        "correctAnswer": "face",
+        "isCorrect": true,
+        "explanation": "Danh từ chính của chủ ngữ là windows, ở số nhiều, nên dùng face. In this room chỉ bổ nghĩa cho windows; room không quyết định dạng động từ.",
+        "acceptedAnswers": [
+          "face"
+        ]
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 15,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmv5rxc2s0011citcj4xvp6g9": "opens",
+      "cmv5rxc2s0012citcr46j4gx5": "are not",
+      "cmv5rxc2s0013citcy1lg2r65": "tidy",
+      "cmv5rxc2s0014citccadxmy75": "has",
+      "cmv5rxc2s0015citcromxtbz7": "has",
+      "cmv5rxc2s0016citcmman91z0": "does not have",
+      "cmv5rxc2s0017citcjw8viixn": "does",
+      "cmv5rxc2s0018citcnr4t6owz": "have",
+      "cmv5rxc2s0019citccke6lrw8": "get",
+      "cmv5rxc2s001acitckipehib5": "face"
+    }
+  }
+}

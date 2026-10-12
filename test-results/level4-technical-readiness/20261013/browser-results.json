@@ -1,0 +1,113 @@
+{
+  "scope": "Real Chrome production React pages; auth and APIs replaced in-memory, no database/publication/login. Existing built CSS used. Not full application integration UAT.",
+  "browser": "154.0.8037.98",
+  "url": "http://127.0.0.1:52693",
+  "checks": [
+    {
+      "id": "B01",
+      "result": "PASS",
+      "notes": "Actual PlayLevelPage renders four-blank HARD fixture with eight tokens."
+    },
+    {
+      "id": "B02",
+      "result": "PASS",
+      "notes": "Used token is visibly struck out and disabled; cannot assign same bank index twice."
+    },
+    {
+      "id": "B03",
+      "result": "PASS",
+      "notes": "Click filled blank clears it and returns token before completion."
+    },
+    {
+      "id": "B04",
+      "result": "PASS",
+      "notes": "Selecting another token then filled blank replaces it before completion."
+    },
+    {
+      "id": "B05",
+      "result": "FAIL",
+      "notes": "One partial selection disappears after real browser reload; no save was sent."
+    },
+    {
+      "id": "B06",
+      "result": "FAIL",
+      "notes": "Three partial selections disappear after reload; saved bank order and attempt remain unchanged."
+    },
+    {
+      "id": "B07",
+      "result": "FAIL",
+      "notes": "Client navigation away/back remounts Cloze with all partial choices lost."
+    },
+    {
+      "id": "B08",
+      "result": "FAIL",
+      "notes": "Final fill immediately sends save and disables every blank/token; no deliberate confirmation."
+    },
+    {
+      "id": "B09",
+      "result": "PASS",
+      "notes": "Automatic per-question save does not grade or complete the ten-passage attempt."
+    },
+    {
+      "id": "B10",
+      "result": "PASS",
+      "notes": "Reload resumes same fixture attempt and skips already saved passage; one complete answer remains saved."
+    },
+    {
+      "id": "B11",
+      "result": "PASS",
+      "notes": "Native button keyboard Enter/Space fills a blank."
+    },
+    {
+      "id": "B12",
+      "result": "PASS",
+      "notes": "Desktop/tablet/mobile production page fixture wraps the four-blank passage and token bank without horizontal document overflow; actual touch taps fill a blank."
+    },
+    {
+      "id": "B13",
+      "result": "PASS",
+      "notes": "0 mobile controls below 44×44; measured sizes in viewport-metrics.json."
+    },
+    {
+      "id": "B14",
+      "result": "FAIL",
+      "notes": "No all-blanks-required passage scoring explanation visible before answering."
+    },
+    {
+      "id": "B15",
+      "result": "PASS",
+      "notes": "Simulated save 503 shows error, unlocks UI and retains local choices; no persisted answer."
+    },
+    {
+      "id": "B16",
+      "result": "PASS",
+      "notes": "Clear/reselect final blank retries successfully after simulated save failure."
+    },
+    {
+      "id": "B17",
+      "result": "PASS",
+      "notes": "Actual page completes ten fixture passages, result opens review, and all ten saved answer lists/explanations resolve to the same shuffled bank. Fixture grading/reward is NOT backend integration evidence."
+    },
+    {
+      "id": "B19",
+      "result": "PASS",
+      "notes": "Actual multiword token from approved draft displays inside blank and bank at all three viewports without horizontal document overflow."
+    },
+    {
+      "id": "B18",
+      "result": "PASS",
+      "notes": "No React/page exceptions in exercised fixture UI. Simulated save 503 is intentional."
+    }
+  ],
+  "diagnostics": [
+    {
+      "type": "http",
+      "path": "/fixture/answer",
+      "status": 503
+    },
+    {
+      "type": "console",
+      "message": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    }
+  ]
+}

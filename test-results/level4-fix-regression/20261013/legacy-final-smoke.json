@@ -1,0 +1,34 @@
+[
+  {
+    "port": 4204,
+    "method": "GET",
+    "status": 410,
+    "body": {
+      "message": "Use level attempts for Cloze."
+    }
+  },
+  {
+    "port": 4204,
+    "method": "POST",
+    "status": 410,
+    "body": {
+      "message": "Use level attempts for Cloze."
+    }
+  },
+  {
+    "port": 4205,
+    "method": "GET",
+    "status": 410,
+    "body": {
+      "message": "Use level attempts."
+    }
+  },
+  {
+    "port": 4205,
+    "method": "POST",
+    "status": 410,
+    "body": {
+      "message": "Use level attempts."
+    }
+  }
+]

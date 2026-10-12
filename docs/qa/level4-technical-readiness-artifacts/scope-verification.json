@@ -1,0 +1,20 @@
+{
+  "sourceFilesChecked": 80,
+  "sourceDriftSinceTests": [],
+  "curriculum": {
+    "docs/curriculum/present-simple-level4-draft.json": "bddf5582599f147efcbed120d7fff0b0adffb7e7203ac44dcf5e364eb93357a7",
+    "docs/curriculum/present-simple-level4-review.md": "5186a0dd6190205c7a749cb87dcb2505955b58f751de232e05ad3e5f1da31782",
+    "docs/curriculum/present-simple-level4-coverage.md": "0c71cd387fff9ce51367281eedb9b4c5d5d0f1f89ab18dd3125822a9a45866c7",
+    "docs/curriculum/present-simple-level4-editorial.md": "50d18a1b05ae597be77947f54e84dcd99a71a3c5940a490a8b6cc988db5a2ae5"
+  },
+  "expectedApprovedDraftHash": "bddf5582599f147efcbed120d7fff0b0adffb7e7203ac44dcf5e364eb93357a7",
+  "approvedDraftUnchanged": true,
+  "counts": {
+    "EASY": 8,
+    "MEDIUM": 16,
+    "HARD": 16
+  },
+  "blanks": 128,
+  "uniqueCodes": 40,
+  "published": false
+}

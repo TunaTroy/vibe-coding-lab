@@ -1,0 +1,22 @@
+[
+  {
+    "file": "docs/curriculum/present-simple-level4-draft.json",
+    "sha256": "bddf5582599f147efcbed120d7fff0b0adffb7e7203ac44dcf5e364eb93357a7",
+    "matchesAuditBaseline": true
+  },
+  {
+    "file": "docs/curriculum/present-simple-level4-review.md",
+    "sha256": "5186a0dd6190205c7a749cb87dcb2505955b58f751de232e05ad3e5f1da31782",
+    "matchesAuditBaseline": true
+  },
+  {
+    "file": "docs/curriculum/present-simple-level4-coverage.md",
+    "sha256": "0c71cd387fff9ce51367281eedb9b4c5d5d0f1f89ab18dd3125822a9a45866c7",
+    "matchesAuditBaseline": true
+  },
+  {
+    "file": "docs/curriculum/present-simple-level4-editorial.md",
+    "sha256": "50d18a1b05ae597be77947f54e84dcd99a71a3c5940a490a8b6cc988db5a2ae5",
+    "matchesAuditBaseline": true
+  }
+]

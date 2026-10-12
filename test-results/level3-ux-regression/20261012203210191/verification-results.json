@@ -1,0 +1,28 @@
+{
+  "backend": {
+    "command": "node .local-backups/run-level3-isolated-npm.js",
+    "database": "todo_app_coin_test_20261011044851",
+    "exitCode": 0,
+    "suites": 28,
+    "tests": 336,
+    "coverage": [
+      "Level 1",
+      "Level 2",
+      "Level 3 grading and 3/5/2",
+      "Boss",
+      "Coin Economy V1",
+      "first perfect +20 / repeat +0"
+    ]
+  },
+  "frontend": {
+    "tests": 17,
+    "componentChromeChecks": 14,
+    "legacyChromeFixture": "40 reviews at two widths, legacy/Boss matching PASS"
+  },
+  "builds": {
+    "backend": "PASS",
+    "frontend": "PASS",
+    "prismaValidate": "PASS"
+  },
+  "source": "Observed command results from this execution; frontend stdout/stderr captured in adjacent log files."
+}

@@ -1,0 +1,456 @@
+{
+  "id": "cmv5s19n80065citc7ec4g4ip",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj37000pwmnk7m2wxvux",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 4,
+    "name": "Điền Đoạn Văn",
+    "passScore": 70,
+    "coinReward": 30
+  },
+  "questions": [
+    {
+      "id": "cmv5s19n80067citcucpi5ajw",
+      "questionId": "cmv5rsoif001stp1uqucsnovs",
+      "position": 1,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) be trong câu hỏi khẳng định; (2) hang; (3) do not; (4) keep.",
+      "payload": {
+        "segments": [
+          "Where ",
+          " the key to Dad's bike lock? The house keys ",
+          " beside the front door, but Dad ",
+          " use those for his bike. He always ",
+          " the bike key in a small pocket in his work bag."
+        ],
+        "bank": [
+          "don't",
+          "hang",
+          "doesn't",
+          "keeps",
+          "are",
+          "keep",
+          "hangs",
+          "is"
+        ]
+      },
+      "answer": [
+        7,
+        1,
+        2,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          7,
+          1,
+          2,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: is. Chủ ngữ the key là số ít nên câu hỏi Where dùng is. Dad's bike lock chỉ bổ nghĩa cho key.\nÔ 2: hang. The house keys là số nhiều nên dùng hang.\nÔ 3: doesn't. Dad là số ít nên dùng doesn't với use; those chỉ chìa khóa nhà.\nÔ 4: keeps. He chỉ Dad nên dùng keeps. Always đứng trước động từ chính."
+      }
+    },
+    {
+      "id": "cmv5s19n80068citc4h9a87bh",
+      "questionId": "cmv5rsoid000wtp1ujrtp7uo2",
+      "position": 2,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) stop; (3) wait.",
+      "payload": {
+        "segments": [
+          "What time ",
+          " the school bus arrive on our street? It ",
+          " outside the bakery at seven. The children ",
+          " there with their school bags each morning."
+        ],
+        "bank": [
+          "wait",
+          "waits",
+          "do",
+          "stops",
+          "stop",
+          "does"
+        ]
+      },
+      "answer": [
+        5,
+        3,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          5,
+          3,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: does. The school bus là số ít nên dùng does; arrive sau trợ động từ giữ nguyên mẫu.\nÔ 2: stops. It chỉ xe buýt nên dùng stops.\nÔ 3: wait. The children là số nhiều nên dùng wait."
+      }
+    },
+    {
+      "id": "cmv5s19n80069citcxkefzbuy",
+      "questionId": "cmv5rsoid000otp1u4xph1joy",
+      "position": 3,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) meet; (3) practise.",
+      "payload": {
+        "segments": [
+          "",
+          " Leo play chess after school? He ",
+          " his friends in the library on Tuesdays. They ",
+          " together for an hour."
+        ],
+        "bank": [
+          "practises",
+          "meets",
+          "Does",
+          "meet",
+          "Do",
+          "practise"
+        ]
+      },
+      "answer": [
+        2,
+        1,
+        5
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          1,
+          5
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: Does. Leo là một người nên câu hỏi dùng Does; play giữ nguyên mẫu.\nÔ 2: meets. He chỉ Leo nên dùng meets.\nÔ 3: practise. They chỉ Leo và các bạn nên dùng practise nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5s19n8006acitc3ipg6o3c",
+      "questionId": "cmv5rsoif0020tp1uq6i90zeu",
+      "position": 4,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) have; (3) do not; (4) check.",
+      "payload": {
+        "segments": [
+          "",
+          " each child bring a water bottle on the weekly nature walk? The children ",
+          " small bags for their bottles. Their teacher ",
+          " carry all the water herself. She ",
+          " that everyone brings a drink before they leave."
+        ],
+        "bank": [
+          "have",
+          "checks",
+          "Do",
+          "don't",
+          "doesn't",
+          "Does",
+          "check",
+          "has"
+        ]
+      },
+      "answer": [
+        5,
+        0,
+        4,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          5,
+          0,
+          4,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: Does. Each child là số ít nên câu hỏi dùng Does với bring nguyên mẫu.\nÔ 2: have. The children là số nhiều nên dùng have.\nÔ 3: doesn't. Their teacher là một người nên dùng doesn't trước carry.\nÔ 4: checks. She chỉ cô giáo nên dùng checks. Everyone thuộc mệnh đề sau that, không phải chủ ngữ của checks."
+      }
+    },
+    {
+      "id": "cmv5s19n8006bcitcguprqip7",
+      "questionId": "cmv5rsoic000ctp1unq309ndj",
+      "position": 5,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) have; (2) ride.",
+      "payload": {
+        "segments": [
+          "My sister ",
+          " a red kite. My cousins ",
+          " their small bikes. We all play in the park on Sundays."
+        ],
+        "bank": [
+          "rides",
+          "has",
+          "have",
+          "ride"
+        ]
+      },
+      "answer": [
+        1,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: has. My sister là một người nên dùng has.\nÔ 2: ride. My cousins là số nhiều nên dùng ride nguyên mẫu."
+      }
+    },
+    {
+      "id": "cmv5s19n8006ccitcml85xwzj",
+      "questionId": "cmv5rsoif001qtp1ummgkipzq",
+      "position": 6,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) choose; (3) help; (4) be.",
+      "payload": {
+        "segments": [
+          "When ",
+          " the children visit the school library? They go there after lunch on Wednesdays. Each child ",
+          " one book to take home. The librarian ",
+          " them find books they like. The low shelves ",
+          " easy for everyone to reach."
+        ],
+        "bank": [
+          "helps",
+          "do",
+          "chooses",
+          "choose",
+          "are",
+          "does",
+          "is",
+          "help"
+        ]
+      },
+      "answer": [
+        1,
+        2,
+        0,
+        4
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          2,
+          0,
+          4
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: do. The children là số nhiều nên câu hỏi When dùng do với visit.\nÔ 2: chooses. Each child nói về từng em nên dùng chooses.\nÔ 3: helps. The librarian là một người nên dùng helps; them chỉ các em nhỏ.\nÔ 4: are. The low shelves là số nhiều nên dùng are."
+      }
+    },
+    {
+      "id": "cmv5s19n8006dcitc3ffzhyoy",
+      "questionId": "cmv5rsoic000gtp1um5io8hxv",
+      "position": 7,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) go; (2) run.",
+      "payload": {
+        "segments": [
+          "We ",
+          " to the park every afternoon. Our dog comes with us. It ",
+          " beside us on the path."
+        ],
+        "bank": [
+          "goes",
+          "run",
+          "go",
+          "runs"
+        ]
+      },
+      "answer": [
+        2,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: go. We đi với go nguyên mẫu.\nÔ 2: runs. It chỉ con chó; ngôi thứ ba số ít dùng runs."
+      }
+    },
+    {
+      "id": "cmv5s19n8006ecitc52bz0wuf",
+      "questionId": "cmv5rsoid000utp1utl6b4mwo",
+      "position": 8,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) build; (3) have.",
+      "payload": {
+        "segments": [
+          "What ",
+          " the two brothers make at their art club? They ",
+          " toy cars from small boxes. Each car ",
+          " four wheels made from bottle tops."
+        ],
+        "bank": [
+          "does",
+          "have",
+          "build",
+          "builds",
+          "do",
+          "has"
+        ]
+      },
+      "answer": [
+        4,
+        2,
+        5
+      ],
+      "review": {
+        "correctAnswer": [
+          4,
+          2,
+          5
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: do. The two brothers là số nhiều nên dùng do trong câu hỏi What.\nÔ 2: build. They chỉ hai anh em nên dùng build nguyên mẫu.\nÔ 3: has. Each car nói về từng chiếc xe riêng lẻ, nên dùng has."
+      }
+    },
+    {
+      "id": "cmv5s19n8006fcitc64l8v3q1",
+      "questionId": "cmv5rsoie0014tp1u9iucqkxn",
+      "position": 9,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) be trong câu hỏi khẳng định; (2) have; (3) carry.",
+      "payload": {
+        "segments": [
+          "",
+          " my school bag heavy? It ",
+          " only two thin books and a pencil case inside. I ",
+          " it easily on the short walk to school."
+        ],
+        "bank": [
+          "Is",
+          "has",
+          "carries",
+          "Are",
+          "carry",
+          "have"
+        ]
+      },
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          1,
+          4
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: Is. My school bag là số ít; câu hỏi với be bắt đầu bằng Is.\nÔ 2: has. It chỉ chiếc cặp nên dùng has.\nÔ 3: carry. I dùng carry nguyên mẫu, không đổi thành carries."
+      }
+    },
+    {
+      "id": "cmv5s19n8006gcitclzy01lkf",
+      "questionId": "cmv5rsoig0022tp1uqgggve3w",
+      "position": 10,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) lead; Who là chủ ngữ, hỏi về một người; (2) know; (3) trợ động từ do trong câu hỏi khẳng định; Who là tân ngữ; (4) be.",
+      "payload": {
+        "segments": [
+          "One pupil is in charge of our lunchtime games. Who ",
+          " the group? Sara is the leader. She ",
+          " many fun games. Who ",
+          " she invite to join in? Her classmates ",
+          " always welcome."
+        ],
+        "bank": [
+          "lead",
+          "do",
+          "knows",
+          "know",
+          "leads",
+          "are",
+          "be",
+          "does"
+        ]
+      },
+      "answer": [
+        4,
+        2,
+        7,
+        5
+      ],
+      "review": {
+        "correctAnswer": [
+          4,
+          2,
+          7,
+          5
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: leads. One pupil xác định một người. Who làm chủ ngữ nên dùng leads, không đảo do/does.\nÔ 2: knows. She chỉ Sara nên dùng knows.\nÔ 3: does. Ở câu này she là chủ ngữ, Who hỏi người được mời. Dùng Who does she invite với invite nguyên mẫu.\nÔ 4: are. Her classmates là số nhiều nên dùng are. Always đứng sau be."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED",
+    "correctAnswers": {
+      "cmv5s19n80067citcucpi5ajw": [
+        7,
+        1,
+        2,
+        3
+      ],
+      "cmv5s19n80068citc4h9a87bh": [
+        5,
+        3,
+        0
+      ],
+      "cmv5s19n80069citcxkefzbuy": [
+        2,
+        1,
+        5
+      ],
+      "cmv5s19n8006acitc3ipg6o3c": [
+        5,
+        0,
+        4,
+        1
+      ],
+      "cmv5s19n8006bcitcguprqip7": [
+        1,
+        3
+      ],
+      "cmv5s19n8006ccitcml85xwzj": [
+        1,
+        2,
+        0,
+        4
+      ],
+      "cmv5s19n8006dcitc3ffzhyoy": [
+        2,
+        3
+      ],
+      "cmv5s19n8006ecitc52bz0wuf": [
+        4,
+        2,
+        5
+      ],
+      "cmv5s19n8006fcitc64l8v3q1": [
+        0,
+        1,
+        4
+      ],
+      "cmv5s19n8006gcitclzy01lkf": [
+        4,
+        2,
+        7,
+        5
+      ]
+    }
+  }
+}

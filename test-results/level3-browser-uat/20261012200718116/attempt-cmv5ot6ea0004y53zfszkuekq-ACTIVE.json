@@ -1,0 +1,176 @@
+{
+  "id": "cmv5ot6ea0004y53zfszkuekq",
+  "status": "ACTIVE",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmt78ayzk00038jkj21e8qsxi",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 1,
+    "name": "Trắc Nghiệm",
+    "passScore": 70,
+    "coinReward": 10
+  },
+  "questions": [
+    {
+      "id": "cmv5ot6ea0006y53zplnrlbz1",
+      "questionId": "cmv2gn2am0026ybbvn2bh67ft",
+      "position": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "___ your brother and sister ___ breakfast at home?",
+      "payload": {
+        "options": [
+          "Do / eat",
+          "Do / eats",
+          "Does / eat",
+          "Does / eats"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea0007y53znn1uc4sf",
+      "questionId": "cmv2gn2a7000kybbvoeal8mrr",
+      "position": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My friends ___ in music class.",
+      "payload": {
+        "options": [
+          "sang",
+          "singing",
+          "sings",
+          "sing"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea0008y53zrx6bfbf8",
+      "questionId": "cmv2gn2ai001oybbvqe6nctzj",
+      "position": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "At school, one child ___ the door while the others ___ their books.",
+      "payload": {
+        "options": [
+          "open / reads",
+          "opens / read",
+          "open / read",
+          "opens / reads"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea0009y53zmlm3901e",
+      "questionId": "cmv2gn2ag001iybbv0vgbsmuc",
+      "position": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Our teacher ___ us new words every week.",
+      "payload": {
+        "options": [
+          "teaches",
+          "taught",
+          "teach",
+          "teaching"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea000ay53ze6z9z3cu",
+      "questionId": "cmv2gn2a9000oybbvsr7rnib4",
+      "position": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Mia ___ her hands before lunch.",
+      "payload": {
+        "options": [
+          "washed",
+          "wash",
+          "washing",
+          "washes"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea000by53zwvnikps1",
+      "questionId": "cmv2gn2aa000uybbvbqj361r4",
+      "position": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ two pencils in my bag.",
+      "payload": {
+        "options": [
+          "have",
+          "has",
+          "having",
+          "had"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea000cy53zbybkk2ro",
+      "questionId": "cmv2gn2aj001sybbvkgemp5ud",
+      "position": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The books in Maya's bag ___ to her brother.",
+      "payload": {
+        "options": [
+          "belongs",
+          "belong",
+          "belonging",
+          "belonged"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea000dy53zn52kpiir",
+      "questionId": "cmv2gn2a40008ybbveqr1c12q",
+      "position": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ my teeth after breakfast.",
+      "payload": {
+        "options": [
+          "brushing",
+          "brushes",
+          "brushed",
+          "brush"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea000ey53z7f813ryt",
+      "questionId": "cmv2gn2ae001aybbv0bui7eab",
+      "position": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "A fish ___ in water.",
+      "payload": {
+        "options": [
+          "swam",
+          "swim",
+          "swims",
+          "swimming"
+        ]
+      },
+      "answer": null
+    },
+    {
+      "id": "cmv5ot6ea000fy53zr4b168m4",
+      "questionId": "cmv2gn2ad0014ybbvrelcevt5",
+      "position": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "We ___ not watch TV before school.",
+      "payload": {
+        "options": [
+          "is",
+          "are",
+          "does",
+          "do"
+        ]
+      },
+      "answer": null
+    }
+  ],
+  "result": null
+}

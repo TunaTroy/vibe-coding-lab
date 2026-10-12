@@ -1,0 +1,24 @@
+[
+  {
+    "id": "LOGIN-unlock",
+    "result": "PASS",
+    "notes": "Normal password login succeeded for the dedicated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "U1",
+    "result": "PASS",
+    "notes": "Completed prerequisite Level 1 through normal UI; TRẬN ĐẤU KẾT THÚC\n\nCHIẾN THẮNG!\n\n10/10\n\nCÂU ĐÚNG\n\n+10\n\nCOIN CHINH PHỤC\n\nĐã vượt Level · 100/100 điểm · 3/3 sao\n\nLần đầu đạt 10/10: nhận 10 Coin chinh phục.\n\nXEM LẠI BÀI LÀM\nTIẾP TỤC HÀNH TRÌNH ⚽\nCHƠI LẠI LEVEL NÀY",
+    "evidence": [
+      "unlock-level1-result.png"
+    ]
+  },
+  {
+    "id": "U2",
+    "result": "PASS",
+    "notes": "Completed prerequisite Level 2 through normal UI; TRẬN ĐẤU KẾT THÚC\n\nCHIẾN THẮNG!\n\n10/10\n\nCÂU ĐÚNG\n\n+15\n\nCOIN CHINH PHỤC\n\nĐã vượt Level · 100/100 điểm · 3/3 sao\n\nLần đầu đạt 10/10: nhận 15 Coin chinh phục.\n\nXEM LẠI BÀI LÀM\nTIẾP TỤC HÀNH TRÌNH ⚽\nCHƠI LẠI LEVEL NÀY",
+    "evidence": [
+      "unlock-level2-result.png"
+    ]
+  }
+]

@@ -1,0 +1,456 @@
+{
+  "id": "cmv5s0sal005acitcp297jbml",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj37000pwmnk7m2wxvux",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 4,
+    "name": "Điền Đoạn Văn",
+    "passScore": 70,
+    "coinReward": 30
+  },
+  "questions": [
+    {
+      "id": "cmv5s0sal005ccitcx5bxiqi2",
+      "questionId": "cmv5rsoig0028tp1u656cciqd",
+      "position": 1,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) have; (2) practise; (3) trợ động từ do trong câu hỏi khẳng định; (4) be.",
+      "payload": {
+        "segments": [
+          "Each of my cousins ",
+          " a musical instrument. They ",
+          " together after school twice a week. Where ",
+          " my cousin Nina keep her violin? Her violin case ",
+          " under her bed during the school day."
+        ],
+        "bank": [
+          "have",
+          "does",
+          "practise",
+          "practises",
+          "is",
+          "do",
+          "are",
+          "has"
+        ]
+      },
+      "answer": [
+        7,
+        2,
+        1,
+        4
+      ],
+      "review": {
+        "correctAnswer": [
+          7,
+          2,
+          1,
+          4
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: has. Each of my cousins nói về từng người riêng lẻ nên dùng has, không theo cousins số nhiều.\nÔ 2: practise. They chỉ những người anh/chị/em họ nên dùng practise nguyên mẫu.\nÔ 3: does. My cousin Nina chỉ một người nên câu hỏi Where dùng does với keep nguyên mẫu.\nÔ 4: is. Her violin case là số ít nên dùng is. Her chỉ Nina, không làm case thành số nhiều."
+      }
+    },
+    {
+      "id": "cmv5s0sam005dcitcpot35np0",
+      "questionId": "cmv5rsoic000atp1ue9448leg",
+      "position": 2,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) be; (2) be.",
+      "payload": {
+        "segments": [
+          "I ",
+          " in the school art club. My two best friends ",
+          " in the club too. We paint together on Fridays."
+        ],
+        "bank": [
+          "am",
+          "are",
+          "be",
+          "is"
+        ]
+      },
+      "answer": [
+        0,
+        1
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          1
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: am. Với I, dạng hiện tại đơn của be là am.\nÔ 2: are. My two best friends là số nhiều nên dùng are, không dùng be nguyên mẫu trong câu này."
+      }
+    },
+    {
+      "id": "cmv5s0sam005ecitcxoiixsc1",
+      "questionId": "cmv5rsoid000qtp1uira8lghr",
+      "position": 3,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) trợ động từ do trong câu hỏi khẳng định; (2) carry; (3) be.",
+      "payload": {
+        "segments": [
+          "",
+          " the girls walk to school together? Lily ",
+          " a bright school bag, and her friends walk beside her. Their school ",
+          " near the park."
+        ],
+        "bank": [
+          "Do",
+          "carry",
+          "Does",
+          "is",
+          "carries",
+          "are"
+        ]
+      },
+      "answer": [
+        0,
+        4,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          4,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: Do. The girls là số nhiều nên câu hỏi dùng Do trước walk nguyên mẫu.\nÔ 2: carries. Lily là số ít; carry có phụ âm trước y nên dùng carries.\nÔ 3: is. Their school là số ít nên dùng is; their không làm school thành số nhiều."
+      }
+    },
+    {
+      "id": "cmv5s0sam005fcitcqqa74wo6",
+      "questionId": "cmv5rsoid000ytp1u2ha4bui4",
+      "position": 4,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) usually + read; đặt trạng từ trước động từ; (2) be + always; đặt trạng từ sau be; (3) keep.",
+      "payload": {
+        "segments": [
+          "Ana ",
+          " after dinner. Her room ",
+          " quiet at that time because everyone else stays downstairs. She ",
+          " a small lamp beside her book."
+        ],
+        "bank": [
+          "keeps",
+          "is always",
+          "keep",
+          "reads usually",
+          "always is",
+          "usually reads"
+        ]
+      },
+      "answer": [
+        5,
+        1,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          5,
+          1,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: usually reads. Theo vị trí được yêu cầu, usually đứng trước read; Ana là số ít nên dùng usually reads.\nÔ 2: is always. Her room là số ít nên dùng is; always đứng sau be theo yêu cầu: is always.\nÔ 3: keeps. She chỉ Ana nên keep thêm -s: keeps."
+      }
+    },
+    {
+      "id": "cmv5s0sam005gcitc3159fop9",
+      "questionId": "cmv5rsoid000mtp1u4ftgyoio",
+      "position": 5,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) be not; (2) arrive; (3) be.",
+      "payload": {
+        "segments": [
+          "Mai ",
+          " late for school. She ",
+          " ten minutes before the bell every day. Her friends ",
+          " ready to read when she joins them."
+        ],
+        "bank": [
+          "isn't",
+          "arrive",
+          "arrives",
+          "are",
+          "aren't",
+          "is"
+        ]
+      },
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          2,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: isn't. Mai là số ít nên dùng isn't để nói Mai không đi học muộn.\nÔ 2: arrives. She chỉ Mai nên arrive thêm -s.\nÔ 3: are. Her friends là chủ ngữ số nhiều nên dùng are trước ready."
+      }
+    },
+    {
+      "id": "cmv5s0sam005hcitcl2au22qy",
+      "questionId": "cmv5rsoic0002tp1unc1ievtj",
+      "position": 6,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) pack; (2) walk.",
+      "payload": {
+        "segments": [
+          "Linh ",
+          " her school bag after breakfast. She ",
+          " to school with her brother every morning."
+        ],
+        "bank": [
+          "packs",
+          "walk",
+          "pack",
+          "walks"
+        ]
+      },
+      "answer": [
+        0,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          0,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: packs. Linh là một người nên pack thêm -s: packs.\nÔ 2: walks. She chỉ Linh; chủ ngữ ngôi thứ ba số ít dùng walks."
+      }
+    },
+    {
+      "id": "cmv5s0sam005icitcuzjo5wc2",
+      "questionId": "cmv5rsoig0024tp1umhdme7dn",
+      "position": 7,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) be; (2) cook; (3) do not; (4) do.",
+      "payload": {
+        "segments": [
+          "When my parents ",
+          " at home on Saturdays, Dad ",
+          " lunch. Mum ",
+          " wash the dishes because she works in the garden after lunch. I ",
+          " that job while she looks after the plants."
+        ],
+        "bank": [
+          "doesn't",
+          "don't",
+          "do",
+          "does",
+          "cooks",
+          "cook",
+          "is",
+          "are"
+        ]
+      },
+      "answer": [
+        7,
+        4,
+        0,
+        2
+      ],
+      "review": {
+        "correctAnswer": [
+          7,
+          4,
+          0,
+          2
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: are. Trong mệnh đề When, my parents là số nhiều nên dùng are.\nÔ 2: cooks. Chủ ngữ mệnh đề chính là Dad nên dùng cooks, không theo parents ở mệnh đề trước.\nÔ 3: doesn't. Mum là một người nên dùng doesn't trước wash nguyên mẫu.\nÔ 4: do. I đi với do nguyên mẫu. That job chỉ việc rửa bát, không chỉ việc làm vườn."
+      }
+    },
+    {
+      "id": "cmv5s0sam005jcitcxq2w0rm9",
+      "questionId": "cmv5rsoie0018tp1u89u5gfcz",
+      "position": 8,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) do not; (2) drive; (3) take.",
+      "payload": {
+        "segments": [
+          "Mia ",
+          " walk to her music lesson because it is far from home. Her parents ",
+          " her there on Saturdays. She ",
+          " her violin with her every week."
+        ],
+        "bank": [
+          "drives",
+          "drive",
+          "doesn't",
+          "don't",
+          "take",
+          "takes"
+        ]
+      },
+      "answer": [
+        2,
+        1,
+        5
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          1,
+          5
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: doesn't. Mia là số ít nên dùng doesn't trước walk nguyên mẫu.\nÔ 2: drive. Her parents là số nhiều nên dùng drive.\nÔ 3: takes. She chỉ Mia, không chỉ her parents, nên dùng takes."
+      }
+    },
+    {
+      "id": "cmv5s0sam005kcitcq2g1zm7i",
+      "questionId": "cmv5rsoif001otp1u9s7qvbcs",
+      "position": 9,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) have; (2) buy; (3) be + always; đặt trạng từ sau be; (4) do not.",
+      "payload": {
+        "segments": [
+          "My aunt ",
+          " a little bakery near our home. Many people ",
+          " bread there before work. The shop ",
+          " busy on weekday mornings. My aunt ",
+          " open it on Sundays, so she rests at home that day."
+        ],
+        "bank": [
+          "don't",
+          "has",
+          "buy",
+          "doesn't",
+          "is always",
+          "buys",
+          "always is",
+          "have"
+        ]
+      },
+      "answer": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "review": {
+        "correctAnswer": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: has. My aunt là một người nên dùng has.\nÔ 2: buy. Many people là số nhiều nên dùng buy.\nÔ 3: is always. The shop là số ít nên dùng is; always đứng sau be theo vị trí yêu cầu.\nÔ 4: doesn't. My aunt là số ít nên dùng doesn't trước open nguyên mẫu. It chỉ cửa hàng."
+      }
+    },
+    {
+      "id": "cmv5s0sam005lcitc9gppz3ua",
+      "questionId": "cmv5rsoif001utp1upwpf1nmg",
+      "position": 10,
+      "type": "CLOZE",
+      "prompt": "Chọn thẻ để hoàn thành đoạn văn ở hiện tại đơn theo gợi ý. Mỗi thẻ dùng tối đa một lần; có thẻ dư. Một thẻ có thể gồm nhiều từ. Gợi ý theo thứ tự ô: (1) usually + check; đặt trạng từ trước động từ; (2) be + always; đặt trạng từ sau be; (3) do not; (4) bring.",
+      "payload": {
+        "segments": [
+          "Before the first lesson starts, Ruby ",
+          " her pencil case. Her pencils ",
+          " sharp because she sharpens them at home. She ",
+          " borrow pencils from other pupils. Her friends ",
+          " their own pencil cases too."
+        ],
+        "bank": [
+          "bring",
+          "brings",
+          "usually checks",
+          "doesn't",
+          "are always",
+          "checks usually",
+          "don't",
+          "always are"
+        ]
+      },
+      "answer": [
+        2,
+        4,
+        3,
+        0
+      ],
+      "review": {
+        "correctAnswer": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "isCorrect": true,
+        "explanation": "Ô 1: usually checks. Ruby là chủ ngữ của mệnh đề chính, nên dùng checks; usually đứng trước động từ theo yêu cầu.\nÔ 2: are always. Her pencils là số nhiều nên dùng are; always đứng sau be theo yêu cầu.\nÔ 3: doesn't. She chỉ Ruby nên dùng doesn't với borrow nguyên mẫu.\nÔ 4: bring. Her friends là số nhiều nên dùng bring, dù Ruby ở câu trước là số ít."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 30,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmv5s0sal005ccitcx5bxiqi2": [
+        7,
+        2,
+        1,
+        4
+      ],
+      "cmv5s0sam005dcitcpot35np0": [
+        0,
+        1
+      ],
+      "cmv5s0sam005ecitcxoiixsc1": [
+        0,
+        4,
+        3
+      ],
+      "cmv5s0sam005fcitcqqa74wo6": [
+        5,
+        1,
+        0
+      ],
+      "cmv5s0sam005gcitc3159fop9": [
+        0,
+        2,
+        3
+      ],
+      "cmv5s0sam005hcitcl2au22qy": [
+        0,
+        3
+      ],
+      "cmv5s0sam005icitcuzjo5wc2": [
+        7,
+        4,
+        0,
+        2
+      ],
+      "cmv5s0sam005jcitcxq2w0rm9": [
+        2,
+        1,
+        5
+      ],
+      "cmv5s0sam005kcitcq2g1zm7i": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "cmv5s0sam005lcitc9gppz3ua": [
+        2,
+        4,
+        3,
+        0
+      ]
+    }
+  }
+}

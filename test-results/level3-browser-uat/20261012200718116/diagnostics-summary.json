@@ -1,0 +1,721 @@
+{
+  "pageExceptions": 0,
+  "server5xx": 0,
+  "errorEvents": [
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "at": "2026-10-12T20:09:35.782Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4000",
+      "status": 401
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "at": "2026-10-12T20:09:35.783Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4000",
+      "status": 401
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "at": "2026-10-12T20:09:37.075Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "at": "2026-10-12T20:09:37.075Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "at": "2026-10-12T20:17:26.914Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "at": "2026-10-12T20:17:26.914Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/api/levels/attempts/cmv5p1dug005yy53zbx0f5vie/answers",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "at": "2026-10-12T20:17:36.065Z",
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmv5p1dug005yy53zbx0f5vie/answers",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "at": "2026-10-12T20:17:37.229Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "at": "2026-10-12T20:17:37.229Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "extras-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "at": "2026-10-12T20:12:41.675Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "at": "2026-10-12T20:12:41.676Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "matching-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "at": "2026-10-12T20:18:53.568Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "at": "2026-10-12T20:18:53.568Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "responsive-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "at": "2026-10-12T20:20:03.586Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "at": "2026-10-12T20:20:03.587Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4173/favicon.ico",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "review-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "at": "2026-10-12T20:14:29.569Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "at": "2026-10-12T20:14:29.570Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "at": "2026-10-12T20:11:03.100Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "at": "2026-10-12T20:11:03.101Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock-diagnostics.json",
+      "type": "console",
+      "severity": "error",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    }
+  ]
+}

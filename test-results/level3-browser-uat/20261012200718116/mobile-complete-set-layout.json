@@ -1,0 +1,12 @@
+{
+  "width": 390,
+  "documentWidth": 390,
+  "smallButtons": [
+    {
+      "label": "← Levels",
+      "width": 52.78125,
+      "height": 16
+    }
+  ],
+  "overflow": []
+}

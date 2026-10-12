@@ -1,0 +1,58 @@
+[
+  {
+    "text": "My cousins ___ oranges. (like; khẳng định)\nchọn bên phải →",
+    "x": 42,
+    "y": 475.5,
+    "width": 306,
+    "height": 76
+  },
+  {
+    "text": "My sister ___ olives. (like; phủ định)\nchưa nối",
+    "x": 42,
+    "y": 565.5,
+    "width": 306,
+    "height": 76
+  },
+  {
+    "text": "My sister ___ pears. (like; khẳng định)\nchưa nối",
+    "x": 42,
+    "y": 653.5,
+    "width": 306,
+    "height": 76
+  },
+  {
+    "text": "My cousins ___ lemons. (like; phủ định)\nchưa nối",
+    "x": 42,
+    "y": 741.5,
+    "width": 306,
+    "height": 76
+  },
+  {
+    "text": "do not like",
+    "x": 42,
+    "y": 870,
+    "width": 306,
+    "height": 52
+  },
+  {
+    "text": "like",
+    "x": 42,
+    "y": 934,
+    "width": 306,
+    "height": 52
+  },
+  {
+    "text": "likes",
+    "x": 42,
+    "y": 998,
+    "width": 306,
+    "height": 52
+  },
+  {
+    "text": "does not like",
+    "x": 42,
+    "y": 1062,
+    "width": 306,
+    "height": 52
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "name": "desktop",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "buttons": [
+      {
+        "text": "← Levels",
+        "label": null,
+        "width": 68.78125,
+        "height": 44
+      },
+      {
+        "text": "have",
+        "label": "Chỗ trống số 1",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 2",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 3",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 4",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "have",
+        "label": null,
+        "width": 71.421875,
+        "height": 44
+      },
+      {
+        "text": "is",
+        "label": null,
+        "width": 47.59375,
+        "height": 44
+      },
+      {
+        "text": "do",
+        "label": null,
+        "width": 55.6875,
+        "height": 44
+      },
+      {
+        "text": "practise",
+        "label": null,
+        "width": 95.046875,
+        "height": 44
+      },
+      {
+        "text": "has",
+        "label": null,
+        "width": 61.28125,
+        "height": 44
+      },
+      {
+        "text": "are",
+        "label": null,
+        "width": 59.578125,
+        "height": 44
+      },
+      {
+        "text": "does",
+        "label": null,
+        "width": 71.390625,
+        "height": 44
+      },
+      {
+        "text": "practises",
+        "label": null,
+        "width": 102.09375,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "name": "tablet",
+    "viewport": 768,
+    "documentWidth": 768,
+    "buttons": [
+      {
+        "text": "← Levels",
+        "label": null,
+        "width": 68.78125,
+        "height": 44
+      },
+      {
+        "text": "have",
+        "label": "Chỗ trống số 1",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 2",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 3",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 4",
+        "width": 96,
+        "height": 40
+      },
+      {
+        "text": "have",
+        "label": null,
+        "width": 71.421875,
+        "height": 44
+      },
+      {
+        "text": "is",
+        "label": null,
+        "width": 47.59375,
+        "height": 44
+      },
+      {
+        "text": "do",
+        "label": null,
+        "width": 55.6875,
+        "height": 44
+      },
+      {
+        "text": "practise",
+        "label": null,
+        "width": 95.046875,
+        "height": 44
+      },
+      {
+        "text": "has",
+        "label": null,
+        "width": 61.28125,
+        "height": 44
+      },
+      {
+        "text": "are",
+        "label": null,
+        "width": 59.578125,
+        "height": 44
+      },
+      {
+        "text": "does",
+        "label": null,
+        "width": 71.390625,
+        "height": 44
+      },
+      {
+        "text": "practises",
+        "label": null,
+        "width": 102.09375,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "name": "mobile",
+    "viewport": 390,
+    "documentWidth": 390,
+    "buttons": [
+      {
+        "text": "← Levels",
+        "label": null,
+        "width": 68.78125,
+        "height": 44
+      },
+      {
+        "text": "have",
+        "label": "Chỗ trống số 1",
+        "width": 96,
+        "height": 48
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 2",
+        "width": 96,
+        "height": 48
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 3",
+        "width": 96,
+        "height": 48
+      },
+      {
+        "text": "…",
+        "label": "Chỗ trống số 4",
+        "width": 96,
+        "height": 48
+      },
+      {
+        "text": "have",
+        "label": null,
+        "width": 71.421875,
+        "height": 44
+      },
+      {
+        "text": "is",
+        "label": null,
+        "width": 47.59375,
+        "height": 44
+      },
+      {
+        "text": "do",
+        "label": null,
+        "width": 55.6875,
+        "height": 44
+      },
+      {
+        "text": "practise",
+        "label": null,
+        "width": 95.046875,
+        "height": 44
+      },
+      {
+        "text": "has",
+        "label": null,
+        "width": 61.28125,
+        "height": 44
+      },
+      {
+        "text": "are",
+        "label": null,
+        "width": 59.578125,
+        "height": 44
+      },
+      {
+        "text": "does",
+        "label": null,
+        "width": 71.390625,
+        "height": 44
+      },
+      {
+        "text": "practises",
+        "label": null,
+        "width": 102.09375,
+        "height": 44
+      }
+    ]
+  }
+]

@@ -1,0 +1,834 @@
+{
+  "pageExceptions": 0,
+  "backend5xx": 0,
+  "faviconErrors": 0,
+  "errors": [
+    {
+      "phase": "auth",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth",
+      "at": "2026-10-12T20:39:57.858Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4000",
+      "status": 401
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4000/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth",
+      "at": "2026-10-12T20:39:57.862Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4000",
+      "status": 401
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4000/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth",
+      "at": "2026-10-12T20:40:00.096Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth",
+      "at": "2026-10-12T20:40:00.098Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "auth",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "auth",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "at": "2026-10-12T20:40:31.888Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "unlock",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "unlock",
+      "at": "2026-10-12T20:40:31.890Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "unlock",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "unlock",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "unlock",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "at": "2026-10-12T20:42:19.343Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "fixes",
+      "at": "2026-10-12T20:42:19.343Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei/answers",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "fixes",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "fixes",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4173/favicon.ico",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "rewards",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "at": "2026-10-12T20:43:33.051Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "rewards",
+      "at": "2026-10-12T20:43:33.051Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "rewards",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "rewards",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:04.571Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:04.571Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:10.652Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:10.653Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://accounts.google.com/gsi/client",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://accounts.google.com/gsi/client",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:11.803Z",
+      "method": "POST",
+      "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+      "port": "4100",
+      "status": 403
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:11.804Z",
+      "method": "POST",
+      "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts",
+      "port": "4100",
+      "status": 403
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:12.966Z",
+      "method": "GET",
+      "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+      "port": "4100",
+      "status": 404
+    },
+    {
+      "phase": "privacy",
+      "at": "2026-10-12T20:47:12.967Z",
+      "method": "GET",
+      "path": "/api/levels/attempts/cmv5pxdgq001sqdtq47vnxbei",
+      "port": "4100",
+      "status": 404
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://accounts.google.com/gsi/client",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://accounts.google.com/gsi/client",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://accounts.google.com/gsi/client",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/gsi/client",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://accounts.google.com/gsi/client",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "privacy",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "at": "2026-10-12T20:49:08.156Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "durability",
+      "at": "2026-10-12T20:49:08.156Z",
+      "method": "GET",
+      "path": "/auth/me",
+      "port": "4100",
+      "status": 401
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/auth/me",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/auth/me",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "http://localhost:4100/auth/me",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "requestfailed",
+      "path": "/css2",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "phase": "durability",
+      "type": "console",
+      "severity": "error",
+      "location": "https://fonts.googleapis.com/css2",
+      "text": "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+    }
+  ]
+}

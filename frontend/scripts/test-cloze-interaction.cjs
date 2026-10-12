@@ -1,0 +1,38 @@
+const fs=require('fs'),path=require('path'),{spawnSync}=require('child_process'),{pathToFileURL}=require('url'),{buildSync}=require('esbuild');
+const frontend=path.resolve(__dirname,'..'),out=path.resolve(frontend,'../test-results/level4-fix-regression/20261013');
+const source=String.raw`
+import React from 'react';import {createRoot} from 'react-dom/client';import {flushSync} from 'react-dom';
+import Cloze from './src/components/quiz/type/ClozeQuestion.jsx';
+const el=document.getElementById('root'),root=createRoot(el),checks=[];
+const q={id:'q',type:'CLOZE',answer:null,prompt:'Cloze',payload:{segments:['A ',' B ',' C ',' D ','.'],bank:['does not','have','has','is always','are','do','goes','go']}};
+const expected=[2,3,0,7];let drafts=[],saves=0,release;
+const assert=(v,m)=>{if(!v)throw Error(m);};const render=n=>flushSync(()=>root.render(n));
+const blank=i=>el.querySelector('[data-cloze-blank="'+i+'"]'),token=i=>el.querySelector('[data-cloze-token="'+i+'"]');
+const click=b=>flushSync(()=>b.click());const confirm=()=>[...el.querySelectorAll('button')].find(b=>b.textContent==='Chốt đáp án'||b.textContent==='Thử lưu lại');
+const mount=(props={})=>{render(null);drafts=[];saves=0;render(<Cloze question={q} onSelect={()=>{saves++;return true;}} clozeInteraction={{onDraftChange:p=>drafts.push(p)}} {...props}/>);};
+const pair=(i,t)=>{click(token(t));click(blank(i));};const full=()=>expected.forEach((t,i)=>pair(i,t));
+const check=(name,fn)=>{fn();checks.push(name);};const tick=()=>new Promise(r=>setTimeout(r,0));
+(async()=>{try{
+check('last fill is ready, editable, and emits no save',()=>{mount();full();assert(saves===0,'Auto save');assert([...el.querySelectorAll('[data-cloze-blank]')].every(b=>!b.disabled),'Auto lock');assert(!confirm().disabled,'Not ready');});
+check('replace final and earlier blanks; clear releases token',()=>{pair(3,4);assert(blank(3).textContent==='are','Last replace');click(blank(0));assert(!token(2).disabled,'Token not released');assert(confirm().disabled,'Incomplete confirm');pair(0,2);pair(3,7);});
+check('blank-first then token also works',()=>{mount();click(blank(0));click(token(2));assert(blank(0).textContent==='has','Blank-first failed');});
+check('duplicate and rapid same-turn events preserve uniqueness',()=>{mount();flushSync(()=>{token(2).click();blank(0).click();token(2).click();blank(1).click();});assert(blank(0).textContent==='has'&&blank(1).textContent==='…','Duplicate assigned');assert(new Set(drafts.at(-1).filter(n=>n!==null)).size===1,'Duplicate');});
+check('double-click detail=2 does not clear newly filled blank',()=>{mount();pair(0,2);flushSync(()=>blank(0).dispatchEvent(new MouseEvent('click',{bubbles:true,detail:2})));assert(blank(0).textContent==='has','Double-click cleared');});
+check('incomplete confirm cannot save',()=>{mount();pair(0,2);click(confirm());assert(saves===0,'Incomplete saved');});
+check('partial draft remount retains exact indexes and multiword tokens',()=>{mount({clozeInteraction:{initialDraft:[2,3,null,null]}});assert(blank(0).textContent==='has'&&blank(1).textContent==='is always','Draft changed');});
+check('authoritative selected answer wins over draft',()=>{mount({selected:expected,locked:true,clozeInteraction:{initialDraft:[1,0,2,3]}});assert(blank(1).textContent==='is always'&&blank(1).disabled,'Server priority');assert(!confirm(),'Finished confirm');});
+check('no key or rationale rendered',()=>{mount({question:{...q,correctAnswer:expected,payload:{...q.payload,explanation:'PRIVATE KEY',metadata:{key:expected}}}});assert(!el.textContent.includes('PRIVATE KEY'),'Key leak');});
+check('pending confirmation sends once, disables editing and announces save',()=>{mount({onSelect:()=>{saves++;return new Promise(r=>release=r);}});full();flushSync(()=>{confirm().click();const b=confirm();if(b)b.click();});assert(saves===1,'Double save');assert(blank(0).disabled,'Pending edit');assert(el.textContent.includes('Đang lưu đáp án'),'No pending status');});
+release(false);await tick();await tick();
+check('save failure keeps choices and exposes explicit retry',()=>{assert(confirm().textContent==='Thử lưu lại','Retry absent');assert(blank(0).textContent==='has'&&!blank(0).disabled,'Lost choices');});
+check('Boss draft remains editable and emits partial arrays without local confirm',()=>{mount({draftMode:true,onSelect:p=>drafts.push(p)});pair(0,2);assert(drafts.at(-1)[0]===2,'Boss partial');click(blank(0));full();assert(JSON.stringify(drafts.at(-1))===JSON.stringify(expected),'Boss complete draft');assert(!confirm(),'New Boss confirmation');assert(!blank(3).disabled,'Boss auto-lock');});
+check('accessible held and filled states identify token and blank',()=>{mount();click(token(2));assert(token(2).getAttribute('aria-pressed')==='true','Held not announced');click(blank(0));assert(blank(0).getAttribute('aria-label').includes('has'),'Selected label missing');});
+check('cancelling held token updates both visual and announced state',()=>{mount();click(token(2));click(token(2));assert(token(2).getAttribute('aria-pressed')==='false','Still held');assert(el.textContent.includes('Đã bỏ chọn thẻ has.'),'Stale held announcement');});
+document.body.dataset.result='PASS';document.body.dataset.count=checks.length;document.getElementById('results').textContent=JSON.stringify(checks);
+}catch(e){document.body.dataset.result='FAIL';document.getElementById('results').textContent=e.stack;}})();`;
+const bundle=buildSync({stdin:{contents:source,resolveDir:frontend,loader:'jsx'},bundle:true,write:false,format:'iife',jsx:'automatic'}).outputFiles[0].text;
+const file=path.join(out,'cloze-component-tests.html');fs.writeFileSync(file,'<!doctype html><meta charset="utf-8"><div id="root"></div><pre id="results"></pre><script>'+bundle+'</script>');
+const result=spawnSync('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless','--no-sandbox','--disable-gpu','--virtual-time-budget=3000','--dump-dom',pathToFileURL(file).href],{encoding:'utf8',windowsHide:true,maxBuffer:12*1024*1024});
+const passed=result.stdout.includes('data-result="PASS"'),checks=result.stdout.match(/<pre id="results">([\s\S]*?)<\/pre>/)?.[1];
+fs.writeFileSync(path.join(out,'cloze-component-tests.json'),JSON.stringify({result:passed?'PASS':'FAIL',checks},null,2));
+if(!passed)throw Error(checks||result.stderr);console.log('PASS Chrome Cloze component: '+result.stdout.match(/data-count="(\d+)"/)[1]+' checks.');

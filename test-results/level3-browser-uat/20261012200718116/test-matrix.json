@@ -1,0 +1,382 @@
+{
+  "totals": {
+    "PASS": 39,
+    "FAIL": 6,
+    "BLOCKED": 1,
+    "NOT TESTED": 4,
+    "KNOWN LIMITATION": 3
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "scenario": "Requested URL opens in real Chrome; unauthenticated redirect",
+      "result": "PASS",
+      "evidence": "01-original-url-login.png",
+      "notes": "Original :5173 was inspected without logging in or writing gameplay data."
+    },
+    {
+      "id": "A02",
+      "scenario": "Normal QA registration and password login",
+      "result": "PASS",
+      "evidence": "auth-checks.json",
+      "notes": "Disposable account; no authentication bypass."
+    },
+    {
+      "id": "A03",
+      "scenario": "Correct Present Simple journey; new-user Level 3 lock",
+      "result": "PASS",
+      "evidence": "journey-auth.json",
+      "notes": "Level 1 available; Levels 2–5 and Boss locked."
+    },
+    {
+      "id": "A04",
+      "scenario": "Normal prerequisite progression",
+      "result": "PASS",
+      "evidence": "unlock-checks.json",
+      "notes": "Played L1 and L2 through UI, 10/10 each; Level 3 unlocked."
+    },
+    {
+      "id": "A05",
+      "scenario": "Level 3 loads ten four-pair sets",
+      "result": "PASS",
+      "evidence": "04-level3-desktop.png",
+      "notes": "Seven normal attempts; no crash or missing/duplicate options."
+    },
+    {
+      "id": "B01",
+      "scenario": "Four distinct correct choices save and grade correctly",
+      "result": "PASS",
+      "evidence": "I-perfect-first-result.json",
+      "notes": "One entire set counts as one of ten questions."
+    },
+    {
+      "id": "C01",
+      "scenario": "Exactly one wrong pair / three correct pairs",
+      "result": "PASS",
+      "evidence": "matching-result.json",
+      "notes": "Duplicated an option to make exactly one pair wrong; whole set incorrect."
+    },
+    {
+      "id": "C02",
+      "scenario": "Two swapped pairs",
+      "result": "PASS",
+      "evidence": "matching-result.json",
+      "notes": "Whole set incorrect."
+    },
+    {
+      "id": "C03",
+      "scenario": "Entirely incorrect mapping",
+      "result": "PASS",
+      "evidence": "matching-result.json",
+      "notes": "Whole set incorrect."
+    },
+    {
+      "id": "C04",
+      "scenario": "Three pairs and one incomplete",
+      "result": "PASS",
+      "evidence": "07-three-pairs-incomplete.png",
+      "notes": "No Next/Submit control until the fourth choice."
+    },
+    {
+      "id": "C05",
+      "scenario": "Correct an earlier mistake before fourth choice",
+      "result": "PASS",
+      "evidence": "matching-checks.json",
+      "notes": "Correct final mapping accepted."
+    },
+    {
+      "id": "C06",
+      "scenario": "Correct a mistake after fourth choice",
+      "result": "FAIL",
+      "evidence": "09-fourth-pair-auto-lock.png",
+      "notes": "L3-UAT-001: all controls disabled despite edit instruction."
+    },
+    {
+      "id": "D01",
+      "scenario": "Duplicate right-option selection",
+      "result": "FAIL",
+      "evidence": "10-duplicate-options-accepted.png",
+      "notes": "L3-UAT-002: accepts, saves and locks duplicates without warning. Server grades them incorrect."
+    },
+    {
+      "id": "E01",
+      "scenario": "One partial pair then refresh",
+      "result": "KNOWN LIMITATION",
+      "evidence": "06-one-partial-after-refresh.png",
+      "notes": "L3-UAT-003: unsaved pair disappears."
+    },
+    {
+      "id": "E02",
+      "scenario": "Three partial pairs then refresh",
+      "result": "KNOWN LIMITATION",
+      "evidence": "08-three-pairs-after-refresh.png",
+      "notes": "L3-UAT-003: all three disappear."
+    },
+    {
+      "id": "E03",
+      "scenario": "Partial pair, leave and return",
+      "result": "KNOWN LIMITATION",
+      "evidence": "matching-checks.json",
+      "notes": "L3-UAT-003: partial choice disappears; attempt resumes."
+    },
+    {
+      "id": "E04",
+      "scenario": "Stable attempt, questions and shuffle on resume",
+      "result": "PASS",
+      "evidence": "matching-checks.json",
+      "notes": "IDs and both column orders compared across refresh/navigation."
+    },
+    {
+      "id": "E05",
+      "scenario": "Previously saved complete answer survives refresh",
+      "result": "PASS",
+      "evidence": "matching-checks.json",
+      "notes": "Reload advances to first unanswered set and retains saved mapping."
+    },
+    {
+      "id": "F01",
+      "scenario": "Ten-question 3 EASY / 5 MEDIUM / 2 HARD quota",
+      "result": "PASS",
+      "evidence": "sampling-summary.json",
+      "notes": "Observed in all seven browser-created attempts."
+    },
+    {
+      "id": "F02",
+      "scenario": "Independent column ordering and correct remapping",
+      "result": "PASS",
+      "evidence": "sampling-summary.json",
+      "notes": "69/70 sets have different left/right permutations; one coincidental equal permutation is valid. All reviewed keys agree with offline oracle."
+    },
+    {
+      "id": "F03",
+      "scenario": "Random selection and recent-repeat preference",
+      "result": "PASS",
+      "evidence": "sampling-summary.json",
+      "notes": "No overlap with either preceding attempt, across all seven attempts. Finite observations, not a statistical proof."
+    },
+    {
+      "id": "F04",
+      "scenario": "Pre-submission answer privacy",
+      "result": "PASS",
+      "evidence": "attempt-cmv5ov9sx001sy53zihb5km8l-ACTIVE.json",
+      "notes": "Observed active question payloads contain only left/right; no correctAnswer, explanation, review or author metadata. Correct answers came from local approved curriculum."
+    },
+    {
+      "id": "G01",
+      "scenario": "Pass result, score and stars",
+      "result": "PASS",
+      "evidence": "11-seven-correct-result.png",
+      "notes": "7/10 = 70/100, two stars, pass. Also observed 8/10 and 9/10."
+    },
+    {
+      "id": "G02",
+      "scenario": "Fail result and score",
+      "result": "PASS",
+      "evidence": "fail-result.png",
+      "notes": "1/10 = 10/100, zero stars, fail, +0 Coin."
+    },
+    {
+      "id": "G03",
+      "scenario": "Rapid double-click Submit and result refresh",
+      "result": "PASS",
+      "evidence": "qa-final.json",
+      "notes": "Consistent completed attempts and one Level 3 claim; no duplicate reward. Normal UI can send only its permitted requests."
+    },
+    {
+      "id": "G04",
+      "scenario": "Completed result contains no raw object/undefined/null",
+      "result": "PASS",
+      "evidence": "extras-checks.json",
+      "notes": "Observed result dialog and review text."
+    },
+    {
+      "id": "H01",
+      "scenario": "All reviewed sets: four correct pairings and submitted choices",
+      "result": "PASS",
+      "evidence": "responsive-checks.json",
+      "notes": "70 sets across seven completed attempts reviewed; 39 distinct authored questions."
+    },
+    {
+      "id": "H02",
+      "scenario": "Vietnamese explanations and original shuffled labels",
+      "result": "PASS",
+      "evidence": "12-review-incorrect-2.png",
+      "notes": "Exact approved explanation and all four index-to-label pairs compared on every reviewed set."
+    },
+    {
+      "id": "H03",
+      "scenario": "Older attempt review remains unchanged after replay",
+      "result": "PASS",
+      "evidence": "extras-checks.json",
+      "notes": "Original 7/10 attempt reopened after later attempts."
+    },
+    {
+      "id": "H04",
+      "scenario": "Completed-attempt history UI",
+      "result": "PASS",
+      "evidence": "history-completed-attempts.png",
+      "notes": "Saved history displayed; UI limits list to five most recent attempts."
+    },
+    {
+      "id": "I01",
+      "scenario": "7/10, 8/10 and 9/10 give no conquest Coin",
+      "result": "PASS",
+      "evidence": "qa-final.json",
+      "notes": "All three scores executed through UI before first perfect."
+    },
+    {
+      "id": "I02",
+      "scenario": "First eligible 10/10 awards +20 once",
+      "result": "PASS",
+      "evidence": "I-perfect-first-result.png",
+      "notes": "Browser response FIRST_PERFECT; isolated balance 25 → 45."
+    },
+    {
+      "id": "I03",
+      "scenario": "Repeated perfect awards +0",
+      "result": "PASS",
+      "evidence": "I-perfect-repeat-result.png",
+      "notes": "Two later perfect runs both ALREADY_CLAIMED, +0."
+    },
+    {
+      "id": "I04",
+      "scenario": "Coin claims/ledger remain idempotent",
+      "result": "PASS",
+      "evidence": "qa-final.json",
+      "notes": "Exactly one Level 3 +20 transaction and claim after double-clicks, refresh and replays."
+    },
+    {
+      "id": "I05",
+      "scenario": "Progression unlock and best score preservation",
+      "result": "PASS",
+      "evidence": "progression-after-replays.png",
+      "notes": "L4 unlock visible after L3 pass; later failure preserves prior progress. L5/Boss remain locked; neither started."
+    },
+    {
+      "id": "UX01",
+      "scenario": "Desktop active layout, 1440×900",
+      "result": "PASS",
+      "evidence": "active-desktop.png",
+      "notes": "No unwanted horizontal scrolling, clipping or overlap observed."
+    },
+    {
+      "id": "UX02",
+      "scenario": "Tablet active layout and real selections, 768×1024",
+      "result": "PASS",
+      "evidence": "tablet-complete-set.png",
+      "notes": "Four selections saved correctly; no horizontal overflow."
+    },
+    {
+      "id": "UX03",
+      "scenario": "Mobile active layout and real selections, 390×844",
+      "result": "PASS",
+      "evidence": "mobile-complete-set.png",
+      "notes": "Changed a partial pair, completed set and graded correctly; no horizontal overflow."
+    },
+    {
+      "id": "UX04",
+      "scenario": "Long HARD review at all three widths",
+      "result": "PASS",
+      "evidence": "hard-review-mobile.png",
+      "notes": "Wrapped without clipped/overlapping answers; mobile requires substantial vertical scrolling."
+    },
+    {
+      "id": "UX05",
+      "scenario": "Child-friendly mobile pairing directions",
+      "result": "FAIL",
+      "evidence": "active-mobile.png",
+      "notes": "L3-UAT-004: says right, but choices are below the viewport."
+    },
+    {
+      "id": "UX06",
+      "scenario": "Explain all-or-nothing scoring before play",
+      "result": "FAIL",
+      "evidence": "04-level3-desktop.png",
+      "notes": "L3-UAT-005: no explicit warning that one wrong pair loses the entire set."
+    },
+    {
+      "id": "UX07",
+      "scenario": "Navigation tap-target size",
+      "result": "FAIL",
+      "evidence": "active-mobile-layout.json",
+      "notes": "L3-UAT-006: Levels control is 16px high; review navigation links are 20px high. Pair buttons themselves are ≥52px high in measured sample."
+    },
+    {
+      "id": "T01",
+      "scenario": "Browser Back/Forward",
+      "result": "PASS",
+      "evidence": "extras-checks.json",
+      "notes": "Same attempt retained."
+    },
+    {
+      "id": "T02",
+      "scenario": "Temporary offline save and recovery",
+      "result": "PASS",
+      "evidence": "network-offline-save-error.png",
+      "notes": "Error shown; picks retained in current page; reselecting a pair after reconnect saves. Retry interaction is not obvious."
+    },
+    {
+      "id": "T03",
+      "scenario": "Stale session after logout in second tab",
+      "result": "PASS",
+      "evidence": "session-expired-save.png",
+      "notes": "HTTP 401 with Vietnamese expiry message; reload redirects to login."
+    },
+    {
+      "id": "T04",
+      "scenario": "Normal relogin resumes saved data",
+      "result": "PASS",
+      "evidence": "extras-checks.json",
+      "notes": "Same attempt; previously committed answer survives, rejected unsaved answer absent."
+    },
+    {
+      "id": "T05",
+      "scenario": "React exceptions and unexpected backend 5xx",
+      "result": "PASS",
+      "evidence": "diagnostics-summary.json",
+      "notes": "Zero observed page exceptions and backend 5xx. Expected 401/offline errors were captured."
+    },
+    {
+      "id": "T06",
+      "scenario": "Browser favicon resource",
+      "result": "FAIL",
+      "evidence": "review-diagnostics.json",
+      "notes": "L3-UAT-007: /favicon.ico returns 404."
+    },
+    {
+      "id": "T07",
+      "scenario": "External font / Google sign-in resource loading",
+      "result": "BLOCKED",
+      "evidence": "review-diagnostics.json",
+      "notes": "Environment denied fonts.googleapis.com and accounts.google.com. Password flow remained usable; Google OAuth not exercised."
+    },
+    {
+      "id": "N01",
+      "scenario": "Natural JWT expiry after eight hours",
+      "result": "NOT TESTED",
+      "evidence": "extras-checks.json",
+      "notes": "Logout-induced stale session tested; did not wait eight hours."
+    },
+    {
+      "id": "N02",
+      "scenario": "Cross-account attempt ownership attack",
+      "result": "NOT TESTED",
+      "evidence": "auth-checks.json",
+      "notes": "Only one disposable user used; no second-user authenticated ownership test."
+    },
+    {
+      "id": "N03",
+      "scenario": "Tampered/foreign IDs or malformed index API requests",
+      "result": "NOT TESTED",
+      "evidence": "matching-checks.json",
+      "notes": "No request forgery substituted for normal UI actions; UI duplicate submission was tested."
+    },
+    {
+      "id": "N04",
+      "scenario": "PS-L3-E05 rendered and reviewed in a browser",
+      "result": "NOT TESTED",
+      "evidence": "sampling-summary.json",
+      "notes": "Only authored set not sampled in seven attempts. No claim of 40/40 browser coverage."
+    }
+  ]
+}

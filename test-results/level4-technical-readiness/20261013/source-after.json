@@ -1,0 +1,13 @@
+{
+  "frontend/src/components/quiz/type/ClozeQuestion.jsx": "7ca235dda3668cccb85d756b9f1e070301f34fcd731e5050b356f6c89366ff3c",
+  "frontend/src/pages/PlayLevelPage.jsx": "c3f27aa77d6c8e60027ddec3a90bb55feb358a7e8f949ee1a33d5386995c43a6",
+  "frontend/src/components/quiz/QuestionRenderer.jsx": "fb836bf00efdd15bdc9850cc4d33553cf2a950c5ba704deebffdd8a2ed2ed350",
+  "frontend/src/components/quiz/AnswerReviewQuestion.jsx": "242f66efc6953a786f1e0622a67f70bd99316000b6bb4825b193af4e73bffb06",
+  "frontend/src/services/matchingDrafts.js": "2fce3ae17ae22fa46c875e5b574092337c475998a613496c887e588587551f45",
+  "fullstack-todo-app-jwt-authentication/src/services/levelAttemptService.ts": "8a5e01d13efa53702331dd482c8b6f22029ebf6b083a41329788f148e7e747ac",
+  "fullstack-todo-app-jwt-authentication/src/services/levelService.ts": "c2da1612e2c8e2d812a5c00267639e7aeab306e67155b57f62fd0f5532648481",
+  "docs/curriculum/present-simple-level4-draft.json": "bddf5582599f147efcbed120d7fff0b0adffb7e7203ac44dcf5e364eb93357a7",
+  "docs/curriculum/present-simple-level4-review.md": "5186a0dd6190205c7a749cb87dcb2505955b58f751de232e05ad3e5f1da31782",
+  "docs/curriculum/present-simple-level4-coverage.md": "0c71cd387fff9ce51367281eedb9b4c5d5d0f1f89ab18dd3125822a9a45866c7",
+  "docs/curriculum/present-simple-level4-editorial.md": "50d18a1b05ae597be77947f54e84dcd99a71a3c5940a490a8b6cc988db5a2ae5"
+}

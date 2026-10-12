@@ -10,6 +10,7 @@ import ResultModal from "../components/ui/ResultModal";
 import { useAuth } from "../hooks/useAuth";
 import { getErrorMessage } from "../services/api";
 import { fetchLevelAttempt, saveLevelAnswer, startLevelAttempt, submitLevelAttempt } from "../services/levelService";
+import { clearMatchingDrafts, readMatchingDraft, readQuestionDraft, reconcileMatchingDrafts, removeMatchingDraft, supportsClozeDraft, supportsMatchingDraft, writeMatchingDraft, writeQuestionDraft } from "../services/matchingDrafts";
 
 /* ============================================================
    PlayLevelPage — flow backend THẬT:
@@ -38,8 +39,12 @@ export default function PlayLevelPage() {
   const [retryKey, setRetryKey] = useState(0);
   const creditedAttempt = useRef(null);
   const savingAnswer = useRef(false);
+  const submittingAttempt = useRef(false);
+  const advancedQuestion = useRef(null);
+  const [storageWarning, setStorageWarning] = useState(false);
 
   useEffect(() => {
+    if (!user) return undefined;
     let mounted = true;
     setData(null);
     setLoadError("");
@@ -47,6 +52,8 @@ export default function PlayLevelPage() {
       .then((res) => {
         if (!mounted) return;
         if (completedAttemptId && (res.status !== "COMPLETED" || res.level.id !== levelId)) throw new Error("Bài làm này chưa sẵn sàng để xem lại.");
+        reconcileMatchingDrafts(user.id, res);
+        setStorageWarning(false);
         setData(res);
         const saved = Object.fromEntries(res.questions.filter((q) => q.answer !== null).map((q) => [q.id, q.answer]));
         setAnswers(saved);
@@ -60,11 +67,14 @@ export default function PlayLevelPage() {
         setIndex(next < 0 ? res.questions.length - 1 : next);
         setPhase(next < 0 ? "selected" : "answering");
       })
-      .catch((err) => mounted && setLoadError(getErrorMessage(err)));
+      .catch((err) => {
+        if ([401, 403, 404, 409].includes(err?.status)) clearMatchingDrafts();
+        if (mounted) setLoadError(getErrorMessage(err));
+      });
     return () => {
       mounted = false;
     };
-  }, [levelId, completedAttemptId, retryKey]);
+  }, [levelId, completedAttemptId, retryKey, user?.id]);
 
   const resetQuiz = () => {
     setPhase("answering");
@@ -145,27 +155,34 @@ export default function PlayLevelPage() {
   const selected = answers[question.id] ?? null;
 
   const handleSelect = async (optionIndex) => {
-    if (phase !== "answering" || savingAnswer.current) return;
+    if (phase !== "answering" || savingAnswer.current) return false;
     savingAnswer.current = true;
     setPhase("saving");
     try {
       await saveLevelAnswer(data.id, question.id, optionIndex);
+      removeMatchingDraft(user.id, data.id, question.id);
       setAnswers((prev) => ({ ...prev, [question.id]: optionIndex }));
       setSubmitError("");
       setPhase("selected");
+      return true;
     } catch (err) {
+      if ([401, 403, 404, 409].includes(err?.status)) clearMatchingDrafts();
       setSubmitError(getErrorMessage(err));
       setPhase("answering");
+      return false;
     } finally {
       savingAnswer.current = false;
     }
   };
 
   const handleSubmit = async () => {
+    if (submittingAttempt.current || data.status === "COMPLETED") return;
+    submittingAttempt.current = true;
     setPhase("submitting");
     try {
       const completed = await submitLevelAttempt(data.id);
       const res = completed.result;
+      reconcileMatchingDrafts(user.id, completed);
       setData(completed);
       setResult(res);
 
@@ -178,13 +195,19 @@ export default function PlayLevelPage() {
       setPhase("done");
       navigate(`/play/${levelId}?completed=${data.id}`, { replace: true, state: location.state });
     } catch (err) {
+      if ([401, 403, 404, 409].includes(err?.status)) clearMatchingDrafts();
       setSubmitError(getErrorMessage(err));
       setPhase("selected");
+    } finally {
+      submittingAttempt.current = false;
     }
   };
 
   const handleNext = () => {
+    if (phase !== "selected") return;
     if (!isLast) {
+      if (advancedQuestion.current === question.id) return;
+      advancedQuestion.current = question.id;
       setIndex((i) => i + 1);
       setPhase("answering");
       return;
@@ -205,7 +228,7 @@ export default function PlayLevelPage() {
           <button
             type="button"
             onClick={() => navigate(levelListPath)}
-            className="font-mono text-xs text-cream/60 hover:text-gold-bright transition-colors shrink-0"
+            className="min-h-11 min-w-11 rounded-lg px-2 font-mono text-xs text-cream/80 hover:text-gold-bright transition-colors shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-bright"
           >
             ← Levels
           </button>
@@ -229,11 +252,21 @@ export default function PlayLevelPage() {
 
         <Card shine className="p-6 sm:p-8 border-2 border-gold/25">
           <QuestionRenderer
-            key={question.id}
+            key={`${user.id}:${data.id}:${question.id}`}
             question={question}
             selected={selected}
             locked={phase !== "answering"}
             onSelect={handleSelect}
+            clozeInteraction={supportsClozeDraft(data, question) ? {
+              initialDraft: readQuestionDraft(user.id, data, question),
+              storageWarning,
+              onDraftChange: (picks) => setStorageWarning(!writeQuestionDraft(user.id, data, question, picks)),
+            } : null}
+            matchingInteraction={supportsMatchingDraft(data, question) ? {
+              initialDraft: readMatchingDraft(user.id, data, question),
+              storageWarning,
+              onDraftChange: (picks) => setStorageWarning(!writeMatchingDraft(user.id, data, question, picks)),
+            } : null}
           />
 
           {submitError && (
@@ -250,7 +283,7 @@ export default function PlayLevelPage() {
                 {question.payload?.hint || "Đáp án của bạn sẽ được chấm khi nộp bài."}
               </div>
               <div className="mt-4 flex justify-end">
-                <Button onClick={handleNext}>
+                <Button className="min-h-11" onClick={handleNext}>
                   {isLast ? "Nộp bài 🏁" : "Câu tiếp theo →"}
                 </Button>
               </div>

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "login-interaction",
+    "result": "PASS",
+    "notes": "Normal password login to isolated QA account.",
+    "evidence": []
+  },
+  {
+    "id": "legacy-interaction",
+    "result": "PASS",
+    "notes": "Both legacy GET and forged POST return 410, no keys or payload, on flag-enabled 4204 and flag-disabled 4205.",
+    "evidence": []
+  },
+  {
+    "id": "scoring-incomplete",
+    "result": "PASS",
+    "notes": "Whole-passage rule appears before answering; incomplete confirmation disabled.",
+    "evidence": []
+  },
+  {
+    "id": "refresh-one",
+    "result": "PASS",
+    "notes": "One draft choice restored on exact same attempt/saved bank.",
+    "evidence": [
+      "one-selection-after-refresh.png"
+    ]
+  },
+  {
+    "id": "refresh-three",
+    "result": "PASS",
+    "notes": "Three of four choices restore with original shuffled indexes.",
+    "evidence": []
+  },
+  {
+    "id": "navigation-draft",
+    "result": "PASS",
+    "notes": "Leave to journey and return resumes same unfinished passage and draft.",
+    "evidence": []
+  },
+  {
+    "id": "last-fill-editable",
+    "result": "PASS",
+    "notes": "Fourth selection stays editable and does not save or grade.",
+    "evidence": [
+      "four-filled-still-editable.png"
+    ]
+  },
+  {
+    "id": "edit-clear-rapid-unique",
+    "result": "PASS",
+    "notes": "Final and earlier blanks can be corrected; double-clicks do not corrupt choices; used tokens remain single-use.",
+    "evidence": []
+  },
+  {
+    "id": "layout-desktop",
+    "result": "PASS",
+    "notes": "Real Cloze touch interaction and all targets at least 44×44; no horizontal overflow.",
+    "evidence": [
+      "cloze-desktop.png"
+    ]
+  },
+  {
+    "id": "layout-tablet",
+    "result": "PASS",
+    "notes": "Real Cloze touch interaction and all targets at least 44×44; no horizontal overflow.",
+    "evidence": [
+      "cloze-tablet.png"
+    ]
+  },
+  {
+    "id": "layout-mobile",
+    "result": "PASS",
+    "notes": "Real Cloze touch interaction and all targets at least 44×44; no horizontal overflow.",
+    "evidence": [
+      "cloze-mobile.png"
+    ]
+  },
+  {
+    "id": "save-failure",
+    "result": "PASS",
+    "notes": "Aborted real answer request shows explicit retry and preserves choices/draft.",
+    "evidence": [
+      "network-save-error-retry.png"
+    ]
+  },
+  {
+    "id": "retry-save-state",
+    "result": "PASS",
+    "notes": "Explicit retry succeeds, pending message is visible, server confirmation clears draft.",
+    "evidence": []
+  },
+  {
+    "id": "one-wrong-blank",
+    "result": "PASS",
+    "notes": "31/32 blanks correct gives 9/10 passages, score 90 and +0 Coin.",
+    "evidence": [
+      "nine-correct-result.png"
+    ]
+  },
+  {
+    "id": "incorrect-review",
+    "result": "PASS",
+    "notes": "Ten passages review uses the same shuffled snapshot, distinguishes choices and correct answers, and shows approved Vietnamese explanations.",
+    "evidence": []
+  },
+  {
+    "id": "legacy-interaction",
+    "result": "PASS",
+    "notes": "Both legacy GET and forged POST return 410, no keys or payload, on flag-enabled 4204 and flag-disabled 4205.",
+    "evidence": []
+  },
+  {
+    "id": "completed-immutable",
+    "result": "PASS",
+    "notes": "Completed answer editing rejected by real server.",
+    "evidence": []
+  },
+  {
+    "id": "console-interaction",
+    "result": "PASS",
+    "notes": "No React/page exception; diagnostics distinguish intentional failures and external resource failures.",
+    "evidence": []
+  }
+]

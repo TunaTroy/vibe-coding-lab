@@ -1,0 +1,55 @@
+{
+  "attempts": 7,
+  "sets": 70,
+  "unique": 39,
+  "missing": [
+    "PS-L3-E11"
+  ],
+  "counts": [
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    },
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    },
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    },
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    },
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    },
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    },
+    {
+      "EASY": 3,
+      "MEDIUM": 5,
+      "HARD": 2
+    }
+  ],
+  "recentOverlap": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "differentColumnPermutations": 66
+}
