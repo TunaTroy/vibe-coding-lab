@@ -10,7 +10,7 @@ import ResultModal from "../components/ui/ResultModal";
 import { useAuth } from "../hooks/useAuth";
 import { getErrorMessage } from "../services/api";
 import { fetchLevelAttempt, saveLevelAnswer, startLevelAttempt, submitLevelAttempt } from "../services/levelService";
-import { clearMatchingDrafts, readMatchingDraft, readQuestionDraft, reconcileMatchingDrafts, removeMatchingDraft, supportsClozeDraft, supportsMatchingDraft, writeMatchingDraft, writeQuestionDraft } from "../services/matchingDrafts";
+import { clearMatchingDrafts, readMatchingDraft, readQuestionDraft, reconcileMatchingDrafts, removeMatchingDraft, supportsClozeDraft, supportsMatchingDraft, supportsTrueFalseDraft, writeMatchingDraft, writeQuestionDraft } from "../services/matchingDrafts";
 
 /* ============================================================
    PlayLevelPage — flow backend THẬT:
@@ -257,6 +257,11 @@ export default function PlayLevelPage() {
             selected={selected}
             locked={phase !== "answering"}
             onSelect={handleSelect}
+            trueFalseInteraction={supportsTrueFalseDraft(data, question) ? {
+              initialDraft: readQuestionDraft(user.id, data, question),
+              storageWarning,
+              onDraftChange: (choice) => setStorageWarning(!writeQuestionDraft(user.id, data, question, choice)),
+            } : null}
             clozeInteraction={supportsClozeDraft(data, question) ? {
               initialDraft: readQuestionDraft(user.id, data, question),
               storageWarning,

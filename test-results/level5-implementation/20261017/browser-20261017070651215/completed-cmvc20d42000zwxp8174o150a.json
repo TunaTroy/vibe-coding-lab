@@ -1,0 +1,227 @@
+{
+  "id": "cmvc20d42000zwxp8174o150a",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj2h0001wmnkkck81474",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 2,
+    "name": "Điền Từ",
+    "passScore": 70,
+    "coinReward": 15
+  },
+  "questions": [
+    {
+      "id": "cmvc20d420011wxp8p4um1mlp",
+      "questionId": "cmv3es0gu001awy06r6w4hwv6",
+      "position": 1,
+      "type": "FILL_BLANK",
+      "prompt": "Dùng trợ động từ do để viết cụm phủ định hiện tại đơn của have. Có thể viết đầy đủ hoặc viết tắt.",
+      "payload": {
+        "sentence": "My brother ___ a phone."
+      },
+      "answer": "does not have",
+      "review": {
+        "correctAnswer": "does not have",
+        "isCorrect": true,
+        "explanation": "My brother là một người nên dùng does not / doesn't. Sau trợ động từ does, dùng have, không dùng has: does not have / doesn't have. Đề yêu cầu cấu trúc với do nên không dùng cấu trúc have got.",
+        "acceptedAnswers": [
+          "does not have",
+          "doesn't have"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d420012wxp8h904kiky",
+      "questionId": "cmv3es0gs0014wy0694hwr4zm",
+      "position": 2,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của do.",
+      "payload": {
+        "sentence": "Leo ___ a spelling exercise before breakfast every day."
+      },
+      "answer": "does",
+      "review": {
+        "correctAnswer": "does",
+        "isCorrect": true,
+        "explanation": "Leo là chủ ngữ số ít. Trong câu khẳng định này, do là động từ chính và đổi thành does.",
+        "acceptedAnswers": [
+          "does"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430013wxp8xj91sbtr",
+      "questionId": "cmv3es0go000qwy06hga1uajc",
+      "position": 3,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của have.",
+      "payload": {
+        "sentence": "Sam ___ a small notebook for new words."
+      },
+      "answer": "has",
+      "review": {
+        "correctAnswer": "has",
+        "isCorrect": true,
+        "explanation": "Sam là một người nên have đổi thành has trong câu khẳng định. Have là động từ bất quy tắc ở ngôi thứ ba số ít.",
+        "acceptedAnswers": [
+          "has"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430014wxp8t9oxhto6",
+      "questionId": "cmv3es0gt0016wy06nzfyr8cc",
+      "position": 4,
+      "type": "FILL_BLANK",
+      "prompt": "Điền cụm phủ định hiện tại đơn của like. Có thể dùng dạng đầy đủ hoặc dạng viết tắt.",
+      "payload": {
+        "sentence": "Lena ___ spicy food."
+      },
+      "answer": "does not like",
+      "review": {
+        "correctAnswer": "does not like",
+        "isCorrect": true,
+        "explanation": "Lena là chủ ngữ số ít nên dùng does not hoặc doesn't. Sau does, like giữ dạng nguyên mẫu: does not like / doesn't like, không phải doesn't likes.",
+        "acceptedAnswers": [
+          "does not like",
+          "doesn't like"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430015wxp8od1nwvbz",
+      "questionId": "cmv3es0gl000iwy063l69bgpe",
+      "position": 5,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của be.",
+      "payload": {
+        "sentence": "I ___ a member of the school art club."
+      },
+      "answer": "am",
+      "review": {
+        "correctAnswer": "am",
+        "isCorrect": true,
+        "explanation": "Động từ be đi với I có dạng am: I am. Không dùng is hoặc are với I trong câu này.",
+        "acceptedAnswers": [
+          "am"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430016wxp8fkdpzfua",
+      "questionId": "cmv3es0gw001iwy06xnvfbbf8",
+      "position": 6,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ, dùng walk để hoàn thành câu hỏi hiện tại đơn.",
+      "payload": {
+        "sentence": "Does your friend ___ to school?"
+      },
+      "answer": "walk",
+      "review": {
+        "correctAnswer": "walk",
+        "isCorrect": true,
+        "explanation": "Câu hỏi đã có Does nên động từ chính dùng dạng nguyên mẫu walk. Không thêm -s vào walk dù your friend là số ít.",
+        "acceptedAnswers": [
+          "walk"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430017wxp8sm1xre18",
+      "questionId": "cmv3es0gt0018wy06eulr9h49",
+      "position": 7,
+      "type": "FILL_BLANK",
+      "prompt": "Điền cụm phủ định hiện tại đơn của play. Có thể dùng dạng đầy đủ hoặc dạng viết tắt.",
+      "payload": {
+        "sentence": "We ___ video games before school."
+      },
+      "answer": "do not play",
+      "review": {
+        "correctAnswer": "do not play",
+        "isCorrect": true,
+        "explanation": "Với we, dùng do not hoặc don't rồi đến động từ nguyên mẫu play. Cả do not play và don't play đều diễn tả cùng một ý phủ định.",
+        "acceptedAnswers": [
+          "do not play",
+          "don't play"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430018wxp8n00fzhm9",
+      "questionId": "cmv3es0ge0004wy064n5haifx",
+      "position": 8,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của catch.",
+      "payload": {
+        "sentence": "Max ___ the bus at seven every morning."
+      },
+      "answer": "catches",
+      "review": {
+        "correctAnswer": "catches",
+        "isCorrect": true,
+        "explanation": "Max là một người. Động từ catch kết thúc bằng -ch nên thêm -es: catches. Không viết catchs.",
+        "acceptedAnswers": [
+          "catches"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d430019wxp8jzevg9gn",
+      "questionId": "cmv3es0gm000kwy06e02k3r2i",
+      "position": 9,
+      "type": "FILL_BLANK",
+      "prompt": "Điền một từ: dạng hiện tại đơn của be.",
+      "payload": {
+        "sentence": "The playground ___ behind our classroom."
+      },
+      "answer": "is",
+      "review": {
+        "correctAnswer": "is",
+        "isCorrect": true,
+        "explanation": "The playground là một địa điểm, chủ ngữ số ít. Dạng hiện tại đơn của be phù hợp là is.",
+        "acceptedAnswers": [
+          "is"
+        ]
+      }
+    },
+    {
+      "id": "cmvc20d43001awxp8onthptfg",
+      "questionId": "cmv3es0h60028wy06bo8b0li5",
+      "position": 10,
+      "type": "FILL_BLANK",
+      "prompt": "Điền cụm gồm dạng hiện tại đơn của be và always. Đặt trạng từ tần suất sau be.",
+      "payload": {
+        "sentence": "Her friends often arrive late, but Mia ___ on time."
+      },
+      "answer": "is always",
+      "review": {
+        "correctAnswer": "is always",
+        "isCorrect": true,
+        "explanation": "Mệnh đề cần điền có chủ ngữ Mia, số ít, nên dùng is; always đứng sau be thành is always. Ở mệnh đề đầu, her friends là số nhiều và often đứng trước động từ thường arrive. Hai mệnh đề dùng hai cách đặt trạng từ khác nhau.",
+        "acceptedAnswers": [
+          "is always"
+        ]
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 15,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmvc20d420011wxp8p4um1mlp": "does not have",
+      "cmvc20d420012wxp8h904kiky": "does",
+      "cmvc20d430013wxp8xj91sbtr": "has",
+      "cmvc20d430014wxp8t9oxhto6": "does not like",
+      "cmvc20d430015wxp8od1nwvbz": "am",
+      "cmvc20d430016wxp8fkdpzfua": "walk",
+      "cmvc20d430017wxp8sm1xre18": "do not play",
+      "cmvc20d430018wxp8n00fzhm9": "catches",
+      "cmvc20d430019wxp8jzevg9gn": "is",
+      "cmvc20d43001awxp8onthptfg": "is always"
+    }
+  }
+}

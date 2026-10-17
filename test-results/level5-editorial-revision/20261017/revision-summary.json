@@ -1,0 +1,88 @@
+{
+  "beforeSha256": "2cdd4ba0c711deec847d97427c44d2b00ed05dd83678e567578ec38c88947011",
+  "afterSha256": "54c39bcf705538e5df00dcf37807c1d032a973a14099fe9ff8aef6d80368c14b",
+  "changedCodes": [
+    "PS-L5-E04",
+    "PS-L5-M10",
+    "PS-L5-H01",
+    "PS-L5-H02",
+    "PS-L5-H03",
+    "PS-L5-H04",
+    "PS-L5-H06",
+    "PS-L5-H07",
+    "PS-L5-H08",
+    "PS-L5-H09",
+    "PS-L5-H10",
+    "PS-L5-H11",
+    "PS-L5-H12",
+    "PS-L5-H13",
+    "PS-L5-H14",
+    "PS-L5-H15",
+    "PS-L5-H16",
+    "PS-L5-H17",
+    "PS-L5-H18",
+    "PS-L5-H19",
+    "PS-L5-H20",
+    "PS-L5-H21",
+    "PS-L5-H22",
+    "PS-L5-H23",
+    "PS-L5-H24"
+  ],
+  "changedPassages": 21,
+  "unchangedCodes": [
+    "PS-L5-E01",
+    "PS-L5-E02",
+    "PS-L5-E03",
+    "PS-L5-M01",
+    "PS-L5-M02",
+    "PS-L5-M03",
+    "PS-L5-M04",
+    "PS-L5-M05",
+    "PS-L5-M06",
+    "PS-L5-M07",
+    "PS-L5-M08",
+    "PS-L5-M09",
+    "PS-L5-M11",
+    "PS-L5-M12",
+    "PS-L5-H05"
+  ],
+  "changedKeys": [],
+  "tiers": [
+    {
+      "tier": "EASY",
+      "count": 4,
+      "quota": 1,
+      "wordsMin": 12,
+      "wordsMax": 17,
+      "labels": {
+        "TRUE": 2,
+        "FALSE": 1,
+        "NOT_GIVEN": 1
+      }
+    },
+    {
+      "tier": "MEDIUM",
+      "count": 12,
+      "quota": 3,
+      "wordsMin": 19,
+      "wordsMax": 26,
+      "labels": {
+        "TRUE": 4,
+        "FALSE": 4,
+        "NOT_GIVEN": 4
+      }
+    },
+    {
+      "tier": "HARD",
+      "count": 24,
+      "quota": 6,
+      "wordsMin": 24,
+      "wordsMax": 43,
+      "labels": {
+        "TRUE": 8,
+        "FALSE": 8,
+        "NOT_GIVEN": 8
+      }
+    }
+  ]
+}

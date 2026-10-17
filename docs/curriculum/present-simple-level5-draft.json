@@ -1,0 +1,934 @@
+{
+  "curriculum": "PRESENT_SIMPLE",
+  "levelOrder": 5,
+  "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+  "published": false,
+  "bankDistributionStatus": "PROPOSED_NOT_APPROVED",
+  "attemptQuota": {
+    "EASY": 1,
+    "MEDIUM": 3,
+    "HARD": 6
+  },
+  "questions": [
+    {
+      "code": "PS-L5-E01",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Anna likes apples and bananas. She eats an apple with her lunch every day.",
+        "statement": "Anna likes apples.",
+        "explanation": "Đoạn văn nói trực tiếp Anna thích táo và chuối. Nhận định chỉ nhắc lại thông tin về táo.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Fruit at lunch",
+          "topic": "FOOD",
+          "grammarSkill": "AFFIRMATIVE",
+          "evidence": "Anna likes apples and bananas.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-E02",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Nam walks to school every day. He never takes the bus to school.",
+        "statement": "Nam takes the bus to school every day.",
+        "explanation": "Nhận định nói Nam đi xe buýt mỗi ngày, trái với thông tin Nam không bao giờ đi xe buýt đến trường.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The walk to school",
+          "topic": "ROUTINES",
+          "grammarSkill": "NEGATIVE",
+          "evidence": "He never takes the bus to school.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-E03",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mai keeps a storybook beside her bed. She reads it every evening.",
+        "statement": "The cover of Mai's storybook is blue.",
+        "explanation": "Đoạn văn cho biết vị trí cuốn sách và thói quen đọc, không cho biết màu bìa. Không thể xác nhận hay phủ nhận màu xanh.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A book beside the bed",
+          "topic": "HOME",
+          "grammarSkill": "MISSING_DETAIL",
+          "evidence": "Mai keeps a storybook beside her bed.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-E04",
+      "difficulty": "EASY",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our English class starts at eight o'clock. The teacher opens the classroom at a quarter to eight.",
+        "statement": "The teacher opens the classroom before the English class starts.",
+        "explanation": "A quarter to eight là 7 giờ 45, sớm hơn 8 giờ. Vì vậy thầy/cô mở phòng trước khi lớp bắt đầu.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Before class",
+          "topic": "SCHOOL",
+          "grammarSkill": "TIME",
+          "evidence": "Our English class starts at eight o'clock. The teacher opens the classroom at a quarter to eight.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M01",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Linh and her brother visit the school library on Fridays. Linh returns their books at the desk. Her brother chooses two new books for them.",
+        "statement": "Linh's brother chooses the new books.",
+        "explanation": "Her brother chỉ anh/em trai của Linh. Người đó chọn hai cuốn mới, còn Linh trả sách.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The library desk",
+          "topic": "SCHOOL",
+          "grammarSkill": "SUBJECT_TRACKING",
+          "evidence": "Her brother chooses two new books for them.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M02",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Ben plays football only on Sundays. On Saturdays, he stays at home and draws with his sister. He does not play football on Saturdays.",
+        "statement": "Ben plays football on Saturdays.",
+        "explanation": "Đoạn văn phủ định rõ việc Ben chơi bóng vào thứ Bảy. Không suy ra FALSE chỉ từ việc có nhắc đến Chủ nhật.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Weekend football",
+          "topic": "HOBBIES",
+          "grammarSkill": "EXPLICIT_EXCLUSION",
+          "evidence": "He does not play football on Saturdays.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M03",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My aunt is a doctor. She leaves home at seven every morning and comes home at six. She enjoys her work.",
+        "statement": "My aunt works in a hospital.",
+        "explanation": "Nghề bác sĩ không tự chứng minh nơi làm việc là bệnh viện. Đoạn văn không nói nơi cô làm việc.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A doctor in the family",
+          "topic": "FAMILY",
+          "grammarSkill": "MISSING_WORKPLACE",
+          "evidence": "My aunt is a doctor.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M04",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Huy drinks only water after lunch. He does not drink juice at that time. He keeps a bottle of water in his school bag.",
+        "statement": "Huy does not drink juice after lunch.",
+        "explanation": "At that time chỉ thời điểm sau bữa trưa. Đoạn văn nói rõ Huy không uống nước trái cây vào lúc đó.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Water after lunch",
+          "topic": "FOOD",
+          "grammarSkill": "NEGATIVE_PARAPHRASE",
+          "evidence": "He does not drink juice at that time.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M05",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Lily reads stories every night. She never reads stories in the morning because she helps her father before school.",
+        "statement": "Lily reads stories every morning.",
+        "explanation": "Never ... in the morning phủ định trực tiếp việc đọc truyện vào buổi sáng; không chỉ dựa vào thói quen buổi tối.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The reading habit",
+          "topic": "ROUTINES",
+          "grammarSkill": "EXPLICIT_NEGATIVE",
+          "evidence": "She never reads stories in the morning because she helps her father before school.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M06",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Tuan has a guitar lesson on Wednesday afternoons. His teacher shows him a new song, and he practises it at home.",
+        "statement": "Each of Tuan's guitar lessons lasts one hour.",
+        "explanation": "Đoạn văn nêu ngày học và hoạt động, không nêu độ dài một buổi học. Một giờ là thông tin chưa được cung cấp.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A guitar lesson",
+          "topic": "HOBBIES",
+          "grammarSkill": "MISSING_DURATION",
+          "evidence": "Tuan has a guitar lesson on Wednesday afternoons.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M07",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Lan feeds the family cat every morning. Her father feeds it every evening. They keep the cat's food in the kitchen.",
+        "statement": "The cat gets food from Lan in the morning.",
+        "explanation": "Nhận định diễn đạt lại việc Lan cho mèo ăn mỗi sáng. Không đổi người thực hiện hoặc thời điểm.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Feeding the cat",
+          "topic": "FAMILY",
+          "grammarSkill": "FREQUENCY",
+          "evidence": "Lan feeds the family cat every morning.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M08",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our art club has twelve paintbrushes. Six are large and six are small. All twelve paintbrushes stay in the club cupboard.",
+        "statement": "The art club has only six paintbrushes in total.",
+        "explanation": "Sáu là số cọ lớn hoặc số cọ nhỏ; tổng được nêu rõ là mười hai. Nhận định nhầm một nhóm với toàn bộ.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Art club supplies",
+          "topic": "SCHOOL",
+          "grammarSkill": "QUANTITY",
+          "evidence": "Our art club has twelve paintbrushes.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M09",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Hoa rides a green bicycle to the park on Saturdays. She checks its tyres before each ride. She keeps it beside the front door.",
+        "statement": "The bicycle belongs to Hoa's sister.",
+        "explanation": "Sử dụng, kiểm tra và cất xe không xác định chủ sở hữu. Đoạn văn không nói xe thuộc Hoa hay chị/em gái của Hoa.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The green bicycle",
+          "topic": "DAILY_LIFE",
+          "grammarSkill": "MISSING_OWNER",
+          "evidence": "Hoa rides a green bicycle to the park on Saturdays.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M10",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "The school dining room is noisy at lunchtime. Minh usually eats in the garden instead. The garden is quiet and has two long benches.",
+        "statement": "Minh usually has lunch in a quiet place.",
+        "explanation": "Minh thường ăn ở khu vườn, và khu vườn được mô tả là yên tĩnh. Nhận định nối hai thông tin trực tiếp.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A quiet lunch",
+          "topic": "SCHOOL",
+          "grammarSkill": "BE_AND_LOCATION",
+          "evidence": "Minh usually eats in the garden instead. The garden is quiet and has two long benches.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M11",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "After dinner, Dad washes the plates and Mum dries them. Their son puts the clean plates in the cupboard. Mum never washes the plates after dinner.",
+        "statement": "Mum washes the plates after dinner.",
+        "explanation": "Đoạn văn nói Dad rửa, Mum lau khô và còn phủ định rõ việc Mum rửa sau bữa tối.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The evening jobs",
+          "topic": "HOME",
+          "grammarSkill": "SUBJECT_CONTRAST",
+          "evidence": "Mum never washes the plates after dinner.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-M12",
+      "difficulty": "MEDIUM",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Sofia visits the animal club every Monday. She gives water to the rabbits and cleans the birds' bowls. She likes helping at the club.",
+        "statement": "Sofia likes rabbits more than birds.",
+        "explanation": "Thích giúp ở câu lạc bộ không cho biết Sofia thích loài nào hơn. Không có so sánh sở thích giữa thỏ và chim.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The animal club",
+          "topic": "HOBBIES",
+          "grammarSkill": "MISSING_PREFERENCE",
+          "evidence": "She likes helping at the club.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H01",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Each pupil in our class joins either the red team or the blue team. Red team pupils water the plants on Mondays and tidy the books on Fridays. Blue team pupils do these jobs on the opposite days.",
+        "statement": "Every pupil waters the plants on one day and tidies the books on another.",
+        "explanation": "Mỗi học sinh thuộc một trong hai đội. Đội đỏ tưới cây thứ Hai và xếp sách thứ Sáu; đội xanh đổi hai ngày này nên cũng làm cả hai việc vào hai ngày khác nhau. Vì hai đội bao phủ cả lớp, nhận định every pupil được xác nhận.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Different classroom jobs",
+          "topic": "SCHOOL",
+          "grammarSkill": "ALL_MEMBERS_AND_REVERSED_SCHEDULE",
+          "evidence": "Each pupil in our class joins either the red team or the blue team. Red team pupils water the plants on Mondays and tidy the books on Fridays. Blue team pupils do these jobs on the opposite days.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H02",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Dad has three keys. He keeps the two house keys on a ring and the bicycle key separately in his coat pocket. Only the keys on the ring open doors in the house.",
+        "statement": "The key in Dad's coat pocket opens one of the doors in the house.",
+        "explanation": "Chìa trong túi áo là chìa xe đạp và nằm riêng, không thuộc hai chìa trên vòng. Chỉ các chìa trên vòng mở cửa nhà. Do đó chìa trong túi không mở một trong các cửa nhà như nhận định nói.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Two sets of keys",
+          "topic": "HOME",
+          "grammarSkill": "ONLY_AND_SET_MEMBERSHIP",
+          "evidence": "Dad has three keys. He keeps the two house keys on a ring and the bicycle key separately in his coat pocket. Only the keys on the ring open doors in the house.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H03",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "An starts her library work at four. She checks book labels for ten minutes, then puts books on the shelves. Bao starts work when An finishes checking labels and works for half an hour.",
+        "statement": "An and Bao finish their library work at the same time.",
+        "explanation": "An kiểm tra nhãn từ 4:00 đến 4:10 rồi xếp sách. Bao bắt đầu lúc 4:10 và làm nửa giờ, nên xong lúc 4:40. Bài không nói An xếp sách bao lâu; cô có thể xong lúc 4:40 hoặc lúc khác. Chưa thể xác nhận hay bác bỏ việc hai người xong cùng lúc.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The library helpers",
+          "topic": "SCHOOL",
+          "grammarSkill": "SEQUENCE_AND_MISSING_END_TIME",
+          "evidence": "An starts her library work at four. She checks book labels for ten minutes, then puts books on the shelves. Bao starts work when An finishes checking labels and works for half an hour.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H04",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Grandma finishes watering the beans before she makes breakfast. Grandpa waters the tomatoes while she makes breakfast. They eat together only after he finishes watering.",
+        "statement": "Both grandparents finish watering their plants before they start eating breakfast.",
+        "explanation": "Bà tưới xong trước khi làm bữa sáng. Ông tưới trong lúc bà làm bữa sáng, và hai người chỉ ăn cùng nhau sau khi ông tưới xong. Vì vậy cả hai đều hoàn thành việc tưới trước lúc bắt đầu ăn, dù không cùng tưới trước lúc nấu.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The family garden",
+          "topic": "FAMILY",
+          "grammarSkill": "SEQUENCE_AND_SHARED_EVENT",
+          "evidence": "Grandma finishes watering the beans before she makes breakfast. Grandpa waters the tomatoes while she makes breakfast. They eat together only after he finishes watering.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H05",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Rina usually takes the bus to school. Every Friday, she walks to school with her cousin instead and does not take the bus. The walk takes twenty minutes, and they talk about their lessons.",
+        "statement": "Rina takes the bus to school every school day.",
+        "explanation": "Every school day bao gồm thứ Sáu; đoạn văn nêu rõ thứ Sáu nào Rina cũng đi bộ và không đi xe buýt. Ngoại lệ rõ ràng bác bỏ nhận định.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A changing bus routine",
+          "topic": "DAILY_LIFE",
+          "grammarSkill": "FREQUENCY_CONTRADICTION",
+          "evidence": "Every Friday, she walks to school with her cousin instead and does not take the bus.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H06",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My uncle buys two rolls at the bakery for breakfast. Each roll costs less than a loaf of bread. The price of a roll stays the same when he buys two, with no special offer.",
+        "statement": "The two rolls cost less than a loaf of bread at the bakery.",
+        "explanation": "Bài chỉ so sánh giá một bánh cuộn với một ổ bánh mì. Hai bánh được tính theo cùng đơn giá, không có ưu đãi, nhưng tổng giá hai bánh có thể thấp hơn, bằng hoặc cao hơn giá ổ bánh mì. Chưa đủ dữ kiện để quyết định nhận định.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Breakfast at the bakery",
+          "topic": "FOOD",
+          "grammarSkill": "UNIT_PRICE_VS_TOTAL",
+          "evidence": "My uncle buys two rolls at the bakery for breakfast. Each roll costs less than a loaf of bread. The price of a roll stays the same when he buys two, with no special offer.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H07",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "When Nhi chooses a library book, she first looks at the pictures. Next she reads the first page, then asks the librarian about any difficult words.",
+        "statement": "Nhi both checks the pictures and reads the first page before she asks the librarian for help.",
+        "explanation": "Thứ tự là xem tranh trước, đọc trang đầu tiếp theo, rồi hỏi thủ thư về từ khó. Hai việc trong nhận định đều diễn ra trước khi hỏi thủ thư. Căn cứ cần cả bước xem tranh lẫn bước đọc trang đầu.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Choosing a book",
+          "topic": "SCHOOL",
+          "grammarSkill": "ORDER_OF_MULTIPLE_ACTIONS",
+          "evidence": "When Nhi chooses a library book, she first looks at the pictures. Next she reads the first page, then asks the librarian about any difficult words.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H08",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Leo and Eva each practise just one instrument. Leo plays the violin in the front room, and Eva plays the flute in the back room. On Saturdays they swap rooms but continue to practise the same instruments.",
+        "statement": "Eva practises the violin in the front room on Saturdays.",
+        "explanation": "Thứ Bảy Eva đổi sang phòng trước, nhưng hai người giữ nguyên nhạc cụ. Eva chỉ tập một nhạc cụ là sáo, nên phần violin trong nhận định mâu thuẫn dù phần phòng trước đúng.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Music in two rooms",
+          "topic": "FAMILY",
+          "grammarSkill": "CHANGED_LOCATION_UNCHANGED_ACTIVITY",
+          "evidence": "Leo and Eva each practise just one instrument. Leo plays the violin in the front room, and Eva plays the flute in the back room. On Saturdays they swap rooms but continue to practise the same instruments.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H09",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Each child puts a water bottle on either the blue table or the green table. Ms Mai checks every bottle on both tables. All the bottles on the blue table are metal, and every bottle on the green table has a blue lid.",
+        "statement": "All the bottles that Ms Mai checks are metal.",
+        "explanation": "Cô Mai kiểm tra bình trên cả hai bàn. Chất liệu kim loại chỉ được xác nhận cho nhóm bàn xanh dương; với nhóm bàn xanh lá, bài chỉ nêu màu nắp. Màu nắp không quyết định chất liệu bình, nên chưa biết mọi bình cô kiểm tra có đều bằng kim loại hay không.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The water bottles",
+          "topic": "DAILY_LIFE",
+          "grammarSkill": "KNOWN_SUBSET_VS_ALL_CHECKED",
+          "evidence": "Each child puts a water bottle on either the blue table or the green table. Ms Mai checks every bottle on both tables. All the bottles on the blue table are metal, and every bottle on the green table has a blue lid.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H10",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Hanh usually leads the playground game, but Duc leads it on Fridays. The leader explains the rules while the other child brings the ball.",
+        "statement": "On Fridays, Hanh brings the ball while Duc explains the rules.",
+        "explanation": "Thứ Sáu là ngoại lệ: Duc làm người dẫn trò chơi. Quy tắc giao việc nói người dẫn giải thích luật và người còn lại lấy bóng. Vì vậy hôm đó Duc giải thích còn Hanh lấy bóng, cùng lúc theo while.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A game after lunch",
+          "topic": "SCHOOL",
+          "grammarSkill": "EXCEPTION_AND_ROLE_MAPPING",
+          "evidence": "Hanh usually leads the playground game, but Duc leads it on Fridays. The leader explains the rules while the other child brings the ball.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H11",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "On Sundays, the sports centre opens its doors at nine for staff. Visitors with swimming lessons enter half an hour later. Other visitors enter only when the shop opens at ten.",
+        "statement": "Every visitor can enter the sports centre at half past nine on Sundays.",
+        "explanation": "9:00 dành cho nhân viên; học viên bơi vào sau nửa giờ, tức 9:30. Những khách khác chỉ vào lúc cửa hàng mở 10:00. Nhận định every visitor ở 9:30 mở rộng quyền vào của nhóm học bơi sang cả nhóm phải chờ đến 10:00, nên sai.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The sports centre",
+          "topic": "DAILY_LIFE",
+          "grammarSkill": "TIME_AND_VISITOR_SCOPE",
+          "evidence": "On Sundays, the sports centre opens its doors at nine for staff. Visitors with swimming lessons enter half an hour later. Other visitors enter only when the shop opens at ten.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H12",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Class 4 keeps its crayons on a low shelf because its youngest pupils cannot reach the high shelf. Class 5 also keeps its crayons on a low shelf.",
+        "statement": "Class 5 keeps its crayons on a low shelf because some of its pupils cannot reach the high shelf.",
+        "explanation": "Cả hai lớp đều đặt bút sáp ở kệ thấp, nhưng lý do học sinh không với tới kệ cao chỉ được nêu cho lớp 4. Bài không cho biết lý do của lớp 5 hoặc khả năng với tới kệ cao của học sinh lớp đó. Cùng cách đặt đồ không tự chứng minh cùng nguyên nhân.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A box of art materials",
+          "topic": "SCHOOL",
+          "grammarSkill": "CAUSE_BOUND_TO_SUBJECT",
+          "evidence": "Class 4 keeps its crayons on a low shelf because its youngest pupils cannot reach the high shelf. Class 5 also keeps its crayons on a low shelf.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H13",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My brother helps at our aunt's shop on Saturdays. He carries boxes and puts fruit on the shelves. Only people who work at the front desk take customers' payments. Our aunt and uncle are the only people who work at that desk.",
+        "statement": "My brother does not take payments from customers at the shop.",
+        "explanation": "Chỉ người làm ở quầy trước mới nhận tiền khách; chỉ cô và chú làm ở quầy đó. Anh/em trai không thuộc nhóm này nên không nhận tiền. Kết luận dựa vào cả hai giới hạn only, không suy ra chỉ từ việc người cô nhận tiền hoặc từ việc cậu ấy xếp trái cây.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Jobs at the shop",
+          "topic": "FAMILY",
+          "grammarSkill": "ONLY_ROLE_AND_EXCLUSIVE_MEMBERS",
+          "evidence": "My brother helps at our aunt's shop on Saturdays. He carries boxes and puts fruit on the shelves. Only people who work at the front desk take customers' payments. Our aunt and uncle are the only people who work at that desk.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H14",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My two sisters do their homework at the kitchen table after school. My brother uses the desk in his room. He never does his homework at the kitchen table because he needs a quiet place.",
+        "statement": "All three children do their homework at the kitchen table.",
+        "explanation": "All three gồm cả người em/anh trai. Bài nói rõ cậu ấy không bao giờ làm bài ở bàn bếp, nên nhận định toàn bộ ba người là sai.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Where the children do their homework",
+          "topic": "HOME",
+          "grammarSkill": "COMPOUND_SUBJECT_CONTRAST",
+          "evidence": "He never does his homework at the kitchen table because he needs a quiet place.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H15",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Omar and his neighbour play three games of chess every Thursday. Omar wins the first game, and his neighbour wins the second. They write the result of the third game in a notebook and discuss it together.",
+        "statement": "Omar wins more games than his neighbour every Thursday.",
+        "explanation": "Sau hai ván được mô tả, mỗi người thắng một ván. Kết quả ván thứ ba có trong sổ nhưng không được cho người đọc biết. Omar có thể thắng ván đó để hơn 2–1, hoặc không thắng để không hơn. Chưa đủ dữ kiện xác nhận hay bác bỏ nhận định mỗi thứ Năm.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The chess partners",
+          "topic": "HOBBIES",
+          "grammarSkill": "PARTIAL_RESULTS_AND_TOTAL",
+          "evidence": "Omar and his neighbour play three games of chess every Thursday. Omar wins the first game, and his neighbour wins the second. They write the result of the third game in a notebook and discuss it together.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H16",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Sami and his mother travel to the city on Saturdays. Sami takes the train for his lesson, while his mother drives her car there for work. After his lesson, she drives them both home.",
+        "statement": "On Saturdays, Sami uses two kinds of transport, but his mother uses the same kind in both directions.",
+        "explanation": "Chiều đi Sami đi tàu, mẹ lái ô tô đến thành phố. Chiều về mẹ lái xe đưa cả hai về. Sami dùng tàu rồi ô tô; mẹ dùng ô tô ở cả hai chiều. Cần đọc đủ phương tiện chiều đi và người cùng đi xe ở chiều về.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The return journey",
+          "topic": "DAILY_LIFE",
+          "grammarSkill": "SUBJECT_BY_DIRECTION_MAPPING",
+          "evidence": "Sami and his mother travel to the city on Saturdays. Sami takes the train for his lesson, while his mother drives her car there for work. After his lesson, she drives them both home.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H17",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Only the pupils on the morning team feed the classroom fish. Every pupil on that team also checks the water. The afternoon team checks the water too, but leaves all feeding to the morning team.",
+        "statement": "Every pupil who checks the water also feeds the fish.",
+        "explanation": "Đội sáng vừa cho cá ăn vừa kiểm tra nước. Đội chiều cũng kiểm tra nước nhưng dành toàn bộ việc cho ăn cho đội sáng. Vì vậy có người kiểm tra nước mà không cho ăn; không thể đảo quan hệ thành mọi người kiểm tra nước đều cho ăn.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The fish tank",
+          "topic": "SCHOOL",
+          "grammarSkill": "REVERSED_INCLUSION_AND_EXCEPTION",
+          "evidence": "Only the pupils on the morning team feed the classroom fish. Every pupil on that team also checks the water. The afternoon team checks the water too, but leaves all feeding to the morning team.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H18",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "The choir and the dance group share the spring concert. The choir practises in the music room, and the dancers practise in the hall. For the concert, both groups perform in the same room.",
+        "statement": "The choir performs in the music room at the spring concert.",
+        "explanation": "Bài cho biết hai địa điểm tập riêng và một địa điểm biểu diễn chung, nhưng không nêu phòng biểu diễn là phòng nào. Cùng biểu diễn một phòng không chứng minh đó là phòng tập của dàn hợp xướng. Phòng nhạc vẫn có thể là nơi biểu diễn, cũng có thể không.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The school concert",
+          "topic": "HOBBIES",
+          "grammarSkill": "SHARED_EVENT_VS_PRACTICE_LOCATIONS",
+          "evidence": "The choir and the dance group share the spring concert. The choir practises in the music room, and the dancers practise in the hall. For the concert, both groups perform in the same room.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H19",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "During football practice, our captain sometimes shouts to call players across the field. She never shouts at a player because of a mistake. When someone makes a mistake, she calmly explains the next step before the player tries again.",
+        "statement": "The captain sometimes shouts during practice, but she gives calm instructions instead of shouting when a player makes a mistake.",
+        "explanation": "Đội trưởng đôi lúc gọi to những người ở xa trên sân, nhưng never shouts chỉ rõ cô không quát vì một lỗi của cầu thủ. Trong tình huống mắc lỗi, cô bình tĩnh giải thích bước tiếp theo. Hai cách nói không mâu thuẫn vì áp dụng cho hai tình huống khác nhau; căn cứ gồm cả không quát vì lỗi và hướng dẫn bình tĩnh.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "A careful captain",
+          "topic": "HOBBIES",
+          "grammarSkill": "NEGATION_SCOPE_AND_CONTEXT",
+          "evidence": "During football practice, our captain sometimes shouts to call players across the field. She never shouts at a player because of a mistake. When someone makes a mistake, she calmly explains the next step before the player tries again.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H20",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "On Tuesdays, Ms Lan and Mr Nam each teach just one science lesson, in different classrooms. Ms Lan teaches Class 4B, and Mr Nam teaches our class, 5A. Ms Lan teaches us English on Mondays and Wednesdays.",
+        "statement": "On Tuesdays, Ms Lan teaches science to our class.",
+        "explanation": "Our class là 5A. Thứ Ba mỗi giáo viên chỉ dạy một tiết khoa học: cô Lan dạy 4B, thầy Nam dạy 5A ở phòng khác. Cô Lan dạy tiếng Anh cho 5A vào thứ Hai và thứ Tư không có nghĩa cô dạy tiết khoa học thứ Ba của lớp này.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Two kinds of lessons",
+          "topic": "SCHOOL",
+          "grammarSkill": "SUBJECT_CLASS_AND_DAY",
+          "evidence": "On Tuesdays, Ms Lan and Mr Nam each teach just one science lesson, in different classrooms. Ms Lan teaches Class 4B, and Mr Nam teaches our class, 5A. Ms Lan teaches us English on Mondays and Wednesdays.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H21",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our neighbour walks her dog by the river every morning. Her son walks the dog there every evening. On Friday evenings, she joins her son and the dog for their walk.",
+        "statement": "Our neighbour also walks her dog every evening.",
+        "explanation": "Every evening mô tả lịch của người con. Bài xác nhận người mẹ cùng đi vào tối thứ Sáu, nhưng không nói cô chỉ đi tối thứ Sáu hoặc có đi những tối khác hay không. Vì vậy chưa thể chuyển lịch mỗi tối của người con sang người mẹ, cũng chưa thể bác bỏ việc cô đi mỗi tối.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The neighbour's dog",
+          "topic": "DAILY_LIFE",
+          "grammarSkill": "PERSON_AND_PARTIAL_FREQUENCY",
+          "evidence": "Our neighbour walks her dog by the river every morning. Her son walks the dog there every evening. On Friday evenings, she joins her son and the dog for their walk.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H22",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mr Long checks who is at school and removes absent pupils' names from the lunch list. He then gives the list to the cook. The cook counts the remaining names before preparing one meal for each name.",
+        "statement": "The cook counts only pupils who are present when deciding how many meals to prepare.",
+        "explanation": "Thầy Long loại tên học sinh vắng trước khi giao danh sách. Đầu bếp đếm những tên còn lại và chuẩn bị một suất cho mỗi tên. Vì danh sách được sửa trước bước đếm, số đếm dùng chuẩn bị suất ăn không gồm học sinh vắng.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Checking the lunch list",
+          "topic": "SCHOOL",
+          "grammarSkill": "SEQUENCE_AND_RESULTING_SCOPE",
+          "evidence": "Mr Long checks who is at school and removes absent pupils' names from the lunch list. He then gives the list to the cook. The cook counts the remaining names before preparing one meal for each name.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "TRUE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H23",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mia usually goes shopping with her father on Saturdays. On the first Saturday of each month, her father shops alone and Mia stays at home. This is their regular monthly routine.",
+        "statement": "Mia goes shopping with her father every Saturday of the month.",
+        "explanation": "Thứ Bảy đầu tháng là ngoại lệ được nêu rõ: bố đi một mình, Mia ở nhà. Vì vậy every Saturday là khẳng định quá rộng.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "Saturday shopping",
+          "topic": "FAMILY",
+          "grammarSkill": "FREQUENCY_EXCEPTION",
+          "evidence": "On the first Saturday of each month, her father shops alone and Mia stays at home.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "FALSE",
+      "published": false,
+      "reviewedAt": null
+    },
+    {
+      "code": "PS-L5-H24",
+      "difficulty": "HARD",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Two boys, Binh and Cam, choose which plants to write about in their shared notebook. Binh chooses tomatoes because he likes them more than beans. Cam chooses beans because he knows how to grow them.",
+        "statement": "Both boys like the plant they write about more than the other plant.",
+        "explanation": "Binh chọn cà chua vì thích hơn đậu, nên nhận định đúng với Binh. Cam chọn đậu vì biết cách trồng; lý do đó không cho biết cậu thích đậu hơn cà chua hay không. Both cần đúng với cả hai, nhưng trường hợp Cam chưa xác định; không được coi thiếu thông tin là FALSE.",
+        "metadata": {
+          "schemaVersion": 1,
+          "title": "The shared notebook",
+          "topic": "SCHOOL",
+          "grammarSkill": "BOTH_AND_DIFFERENT_REASONS",
+          "evidence": "Two boys, Binh and Cam, choose which plants to write about in their shared notebook. Binh chooses tomatoes because he likes them more than beans. Cam chooses beans because he knows how to grow them.",
+          "reviewStatus": "DRAFT_AWAITING_USER_APPROVAL",
+          "independentApproval": false
+        }
+      },
+      "correctAnswer": "NOT_GIVEN",
+      "published": false,
+      "reviewedAt": null
+    }
+  ]
+}

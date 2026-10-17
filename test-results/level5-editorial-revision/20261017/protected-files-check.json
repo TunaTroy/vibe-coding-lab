@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "comparedFiles": 833,
+  "mismatches": [],
+  "unexpectedAdditions": [],
+  "scope": "Existing non-doc files tracked or unignored, including application, tests, schema/seed and previous test evidence; no database snapshot comparison in this content-only round."
+}

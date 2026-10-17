@@ -9,8 +9,13 @@ export class LegacyClozeUnavailableError extends Error {
 }
 
 const requireLegacyNonCloze = (level: { order: number }, questions: { type: string }[] = []) => {
+  if (level.order === 5 || questions.some(q => q.type === 'TRUE_FALSE_NOT_GIVEN')) throw new LegacyTrueFalseUnavailableError();
   if (level.order === 4 || questions.some(q => q.type === 'CLOZE')) throw new LegacyClozeUnavailableError();
 };
+
+export class LegacyTrueFalseUnavailableError extends Error {
+  constructor() { super('Use level attempts for True/False/Not Given.'); }
+}
 
 export interface AnswerInput {
   questionId: string;

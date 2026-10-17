@@ -1,0 +1,386 @@
+{
+  "status": "PASS",
+  "basis": "Existing completed browser/API artifacts + unchanged source; no new gameplay or database access",
+  "testedContentSha256": "2cdd4ba0c711deec847d97427c44d2b00ed05dd83678e567578ec38c88947011",
+  "currentContentSha256": "54c39bcf705538e5df00dcf37807c1d032a973a14099fe9ff8aef6d80368c14b",
+  "engine": {
+    "file": "fullstack-todo-app-jwt-authentication/src/services/levelAttemptService.ts",
+    "sha256": "fafc7d321030b46096501b3667980315660cf7a0d099c64022f6dd04dedc9cbe",
+    "matchesHistoricalManifest": true,
+    "samplerReadsAnswerKey": false,
+    "finalShuffleAfterTierSelection": true
+  },
+  "attempts": [
+    {
+      "id": "cmvc21x0h004fwxp8haa13ctl",
+      "file": "test-results/level5-implementation/20261017/browser-20261017070651215/completed-cmvc21x0h004fwxp8haa13ctl.json",
+      "sha256": "0a3d25df3090e34b032d19b1b6dae15a84999d556f7ad5282a3392e07971a1b3",
+      "counts": {
+        "EASY": 1,
+        "MEDIUM": 3,
+        "HARD": 6
+      },
+      "questions": [
+        {
+          "position": 1,
+          "code": "PS-L5-H05",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 2,
+          "code": "PS-L5-M11",
+          "difficulty": "MEDIUM",
+          "key": "FALSE"
+        },
+        {
+          "position": 3,
+          "code": "PS-L5-H15",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 4,
+          "code": "PS-L5-M01",
+          "difficulty": "MEDIUM",
+          "key": "TRUE"
+        },
+        {
+          "position": 5,
+          "code": "PS-L5-H14",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 6,
+          "code": "PS-L5-H04",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 7,
+          "code": "PS-L5-M03",
+          "difficulty": "MEDIUM",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 8,
+          "code": "PS-L5-H17",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 9,
+          "code": "PS-L5-E03",
+          "difficulty": "EASY",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 10,
+          "code": "PS-L5-H07",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        }
+      ],
+      "followsRepeatingPattern": false,
+      "followsSourceOrder": false
+    },
+    {
+      "id": "cmvc22cgy0058wxp8fcrt7wfn",
+      "file": "test-results/level5-implementation/20261017/browser-20261017070651215/completed-cmvc22cgy0058wxp8fcrt7wfn.json",
+      "sha256": "7e426023033b36d8e0bd043c25b0f40c30a9f7ff0d3f64762bf24e332c65f6c2",
+      "counts": {
+        "EASY": 1,
+        "MEDIUM": 3,
+        "HARD": 6
+      },
+      "questions": [
+        {
+          "position": 1,
+          "code": "PS-L5-M12",
+          "difficulty": "MEDIUM",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 2,
+          "code": "PS-L5-H22",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 3,
+          "code": "PS-L5-M08",
+          "difficulty": "MEDIUM",
+          "key": "FALSE"
+        },
+        {
+          "position": 4,
+          "code": "PS-L5-E02",
+          "difficulty": "EASY",
+          "key": "FALSE"
+        },
+        {
+          "position": 5,
+          "code": "PS-L5-H23",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 6,
+          "code": "PS-L5-H08",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 7,
+          "code": "PS-L5-H16",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 8,
+          "code": "PS-L5-M04",
+          "difficulty": "MEDIUM",
+          "key": "TRUE"
+        },
+        {
+          "position": 9,
+          "code": "PS-L5-H03",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 10,
+          "code": "PS-L5-H24",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        }
+      ],
+      "followsRepeatingPattern": false,
+      "followsSourceOrder": false
+    },
+    {
+      "id": "cmvc22qsu0061wxp8vsvi3nn3",
+      "file": "test-results/level5-implementation/20261017/browser-20261017070651215/completed-cmvc22qsu0061wxp8vsvi3nn3.json",
+      "sha256": "7e787226672abbd16566b79f6e1303089b641bd26bde573a13a08b62238d6f29",
+      "counts": {
+        "EASY": 1,
+        "MEDIUM": 3,
+        "HARD": 6
+      },
+      "questions": [
+        {
+          "position": 1,
+          "code": "PS-L5-H06",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 2,
+          "code": "PS-L5-E01",
+          "difficulty": "EASY",
+          "key": "TRUE"
+        },
+        {
+          "position": 3,
+          "code": "PS-L5-M09",
+          "difficulty": "MEDIUM",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 4,
+          "code": "PS-L5-H09",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 5,
+          "code": "PS-L5-M05",
+          "difficulty": "MEDIUM",
+          "key": "FALSE"
+        },
+        {
+          "position": 6,
+          "code": "PS-L5-H12",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 7,
+          "code": "PS-L5-H11",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 8,
+          "code": "PS-L5-M02",
+          "difficulty": "MEDIUM",
+          "key": "FALSE"
+        },
+        {
+          "position": 9,
+          "code": "PS-L5-H10",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 10,
+          "code": "PS-L5-H19",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        }
+      ],
+      "followsRepeatingPattern": false,
+      "followsSourceOrder": false
+    },
+    {
+      "id": "cmvc234fu006uwxp87v78tndk",
+      "file": "test-results/level5-implementation/20261017/browser-20261017070651215/completed-cmvc234fu006uwxp87v78tndk.json",
+      "sha256": "6da747457bf8927185630050433af5463afc2ba232beef7a1ee8c738089e5a5c",
+      "counts": {
+        "EASY": 1,
+        "MEDIUM": 3,
+        "HARD": 6
+      },
+      "questions": [
+        {
+          "position": 1,
+          "code": "PS-L5-H13",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 2,
+          "code": "PS-L5-M06",
+          "difficulty": "MEDIUM",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 3,
+          "code": "PS-L5-M11",
+          "difficulty": "MEDIUM",
+          "key": "FALSE"
+        },
+        {
+          "position": 4,
+          "code": "PS-L5-H14",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 5,
+          "code": "PS-L5-H05",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 6,
+          "code": "PS-L5-H01",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 7,
+          "code": "PS-L5-M07",
+          "difficulty": "MEDIUM",
+          "key": "TRUE"
+        },
+        {
+          "position": 8,
+          "code": "PS-L5-H02",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 9,
+          "code": "PS-L5-H20",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 10,
+          "code": "PS-L5-E03",
+          "difficulty": "EASY",
+          "key": "NOT_GIVEN"
+        }
+      ],
+      "followsRepeatingPattern": false,
+      "followsSourceOrder": false
+    },
+    {
+      "id": "cmvc23jnn007qwxp8prqe88d4",
+      "file": "test-results/level5-implementation/20261017/browser-20261017070651215/completed-cmvc23jnn007qwxp8prqe88d4.json",
+      "sha256": "3474edb7d042eed020a509cb299d8f1fb26e926f878f1df01c7ab32ea0da78e0",
+      "counts": {
+        "EASY": 1,
+        "MEDIUM": 3,
+        "HARD": 6
+      },
+      "questions": [
+        {
+          "position": 1,
+          "code": "PS-L5-H08",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 2,
+          "code": "PS-L5-H23",
+          "difficulty": "HARD",
+          "key": "FALSE"
+        },
+        {
+          "position": 3,
+          "code": "PS-L5-M03",
+          "difficulty": "MEDIUM",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 4,
+          "code": "PS-L5-H15",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 5,
+          "code": "PS-L5-E04",
+          "difficulty": "EASY",
+          "key": "TRUE"
+        },
+        {
+          "position": 6,
+          "code": "PS-L5-M10",
+          "difficulty": "MEDIUM",
+          "key": "TRUE"
+        },
+        {
+          "position": 7,
+          "code": "PS-L5-H22",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 8,
+          "code": "PS-L5-H04",
+          "difficulty": "HARD",
+          "key": "TRUE"
+        },
+        {
+          "position": 9,
+          "code": "PS-L5-H24",
+          "difficulty": "HARD",
+          "key": "NOT_GIVEN"
+        },
+        {
+          "position": 10,
+          "code": "PS-L5-M08",
+          "difficulty": "MEDIUM",
+          "key": "FALSE"
+        }
+      ],
+      "followsRepeatingPattern": false,
+      "followsSourceOrder": false
+    }
+  ],
+  "limits": "Five samples demonstrate observed order, not a statistical randomness test. Answer-independent code establishes the design. Revised passage wording has not been played."
+}

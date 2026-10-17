@@ -183,7 +183,7 @@ New test-only files:
 - `scripts/qa/report-level3-browser-uat.cjs` — evidence-based report assembly.
 - `docs/qa/present-simple-level3-browser-uat.md` and `test-results/level3-browser-uat/20261012200718116/` — report and evidence.
 
-Playwright Core was installed only under ignored `.local-backups/level3-uat-tools`; no application package manifest or lockfile changed. Private credentials, browser profile, raw traces and backup stay under ignored `.local-backups`; do not share those files. Run the phase scripts with Node after preparing a fresh isolated clone; the environment helper refuses to overwrite an existing state file. Do not repoint them at todo_app for gameplay.
+Playwright Core was installed only under ignored `.local-backups/level3-uat-tools`; no application package manifest or lockfile changed. Private credentials, browser profile and backup stay under ignored `.local-backups`; do not share those files. Raw traces were removed on 2026-10-17 after verification against retained sanitized traces; see the [cleanup report](present-simple-level3-5-cleanup-report.md). Run the phase scripts with Node after preparing a fresh isolated clone; the environment helper refuses to overwrite an existing state file. Do not repoint them at todo_app for gameplay.
 
 Verification: real browser phases completed; read-only source and clone-protected integrity checks passed; both new Node runners passed `node --check`; `git diff --check` passed (existing LF/CRLF warnings only). Existing 336 backend tests and frontend builds were **not rerun** for this test-only task and are not evidence for any browser PASS.
 

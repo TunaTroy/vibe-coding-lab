@@ -1,0 +1,62 @@
+[
+  {
+    "id": "actual teaching-enabled backend closes legacy GET and valid POST during ACTIVE Level 5",
+    "status": "PASS"
+  },
+  {
+    "id": "Boss TFNG remains editable with one parent confirmation",
+    "status": "PASS",
+    "replay": 0,
+    "position": 5
+  },
+  {
+    "id": "Boss TFNG remains editable with one parent confirmation",
+    "status": "PASS",
+    "replay": 0,
+    "position": 6
+  },
+  {
+    "id": "Boss full browser perfect 0",
+    "status": "PASS",
+    "score": 10,
+    "passed": true,
+    "stars": 3,
+    "bossHp": 0,
+    "coinAwarded": 60,
+    "coinReason": "FIRST_PERFECT"
+  },
+  {
+    "id": "Boss TFNG remains editable with one parent confirmation",
+    "status": "PASS",
+    "replay": 1,
+    "position": 8
+  },
+  {
+    "id": "Boss TFNG remains editable with one parent confirmation",
+    "status": "PASS",
+    "replay": 1,
+    "position": 10
+  },
+  {
+    "id": "Boss full browser perfect 1",
+    "status": "PASS",
+    "score": 10,
+    "passed": true,
+    "stars": 3,
+    "bossHp": 0,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED"
+  },
+  {
+    "id": "Boss reward stays separate: +60 once, repeat +0, total QA balance 175",
+    "status": "PASS"
+  },
+  {
+    "id": "real invalid-cookie 401 hides gameplay and clears TFNG draft",
+    "status": "PASS"
+  },
+  {
+    "id": "new real account has no stale draft and cannot read/save/submit another user attempt or unlock Level 5",
+    "status": "PASS"
+  }
+]

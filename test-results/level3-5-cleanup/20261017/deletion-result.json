@@ -1,0 +1,75 @@
+﻿{
+    "completedAt":  "2026-10-17T15:31:35.9591225+07:00",
+    "deleted":  [
+                    {
+                        "path":  ".local-backups/level3-uat-extras-private-trace.zip",
+                        "bytes":  16857035
+                    },
+                    {
+                        "path":  ".local-backups/level3-uat-matching-private-trace.zip",
+                        "bytes":  92058773
+                    },
+                    {
+                        "path":  ".local-backups/level3-uat-responsive-private-trace.zip",
+                        "bytes":  97164639
+                    },
+                    {
+                        "path":  ".local-backups/level3-uat-review-private-trace.zip",
+                        "bytes":  18857645
+                    },
+                    {
+                        "path":  ".local-backups/level3-uat-rewards-private-trace.zip",
+                        "bytes":  347969121
+                    },
+                    {
+                        "path":  ".local-backups/level3-uat-unlock-private-trace.zip",
+                        "bytes":  46158247
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-durability-private-trace.zip",
+                        "bytes":  69035676
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-fixes-private-trace.zip",
+                        "bytes":  84424772
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-privacy-logout-private-trace.zip",
+                        "bytes":  8394594
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-privacy-other-private-trace.zip",
+                        "bytes":  2116855
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-privacy-private-trace.zip",
+                        "bytes":  72315306
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-rewards-private-trace.zip",
+                        "bytes":  260034064
+                    },
+                    {
+                        "path":  ".local-backups/level3-ux-unlock-private-trace.zip",
+                        "bytes":  43230890
+                    },
+                    {
+                        "path":  ".local-backups/level4-fix-final-smoke-raw-trace.zip",
+                        "bytes":  7173120
+                    },
+                    {
+                        "path":  ".local-backups/level4-fix-interaction-raw-trace.zip",
+                        "bytes":  43720633
+                    },
+                    {
+                        "path":  ".local-backups/level4-fix-privacy-raw-trace.zip",
+                        "bytes":  8865778
+                    },
+                    {
+                        "path":  ".local-backups/level4-fix-rewards-raw-trace.zip",
+                        "bytes":  216859244
+                    }
+                ],
+    "deletedBytes":  1435236392,
+    "databaseAccess":  "NONE"
+}

@@ -1,0 +1,25 @@
+﻿{
+    "stopped":  [
+                    {
+                        "pid":  20768,
+                        "port":  4215,
+                        "command":  "\"C:\\Program Files\\nodejs\\node.exe\" dist/server.js"
+                    },
+                    {
+                        "pid":  4980,
+                        "port":  4295,
+                        "command":  "\"C:\\Program Files\\nodejs\\node.exe\" node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4295 --strictPort"
+                    }
+                ],
+    "qaListenersRemaining":  0,
+    "shared":  [
+                   {
+                       "LocalPort":  4000,
+                       "OwningProcess":  22996
+                   },
+                   {
+                       "LocalPort":  5173,
+                       "OwningProcess":  8872
+                   }
+               ]
+}

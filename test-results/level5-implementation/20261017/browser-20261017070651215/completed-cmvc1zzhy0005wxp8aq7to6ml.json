@@ -1,0 +1,244 @@
+{
+  "id": "cmvc1zzhy0005wxp8aq7to6ml",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmt78ayzk00038jkj21e8qsxi",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 1,
+    "name": "Trắc Nghiệm",
+    "passScore": 70,
+    "coinReward": 10
+  },
+  "questions": [
+    {
+      "id": "cmvc1zzhy0007wxp8v55r02q8",
+      "questionId": "cmv2gn2am0024ybbvrq4wqh2u",
+      "position": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My mother ___ English, but I ___ French.",
+      "payload": {
+        "options": [
+          "speak / speak",
+          "speak / speaks",
+          "speaks / speak",
+          "speaks / speaks"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "My mother là số ít nên dùng speaks; với I, dùng speak."
+      }
+    },
+    {
+      "id": "cmvc1zzhy0008wxp8d5r9elym",
+      "questionId": "cmv2gn2a6000gybbvstv8nwgs",
+      "position": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "You ___ water after playing outside.",
+      "payload": {
+        "options": [
+          "drink",
+          "drinking",
+          "drank",
+          "drinks"
+        ]
+      },
+      "answer": 0,
+      "review": {
+        "correctAnswer": 0,
+        "isCorrect": true,
+        "explanation": "Với chủ ngữ you, dùng dạng nguyên mẫu drink."
+      }
+    },
+    {
+      "id": "cmvc1zzhy0009wxp802mnicop",
+      "questionId": "cmv2gn2ai001qybbvybj2wfsm",
+      "position": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Lily ___ her homework and then ___ TV every evening.",
+      "payload": {
+        "options": [
+          "does / watch",
+          "does / watches",
+          "do / watches",
+          "do / watch"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "Lily là một người; do đổi thành does và watch thêm -es thành watches."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000awxp86relczn1",
+      "questionId": "cmv2gn2aa000sybbvfzdbfir8",
+      "position": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "He ___ a red backpack.",
+      "payload": {
+        "options": [
+          "have",
+          "had",
+          "having",
+          "has"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Với he ở thì hiện tại đơn, have đổi thành has."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000bwxp8q67ixs61",
+      "questionId": "cmv2gn2ae0018ybbvxdher2la",
+      "position": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "The bus ___ at our school every morning.",
+      "payload": {
+        "options": [
+          "stopping",
+          "stop",
+          "stopped",
+          "stops"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "The bus là chủ ngữ số ít; stop thêm -s thành stops."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000cwxp8an9h99t5",
+      "questionId": "cmv2gn2ac0010ybbv49kooegt",
+      "position": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "___ they play basketball on Sundays?",
+      "payload": {
+        "options": [
+          "Are",
+          "Do",
+          "Does",
+          "Is"
+        ]
+      },
+      "answer": 1,
+      "review": {
+        "correctAnswer": 1,
+        "isCorrect": true,
+        "explanation": "Câu hỏi hiện tại đơn với they bắt đầu bằng Do."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000dwxp8ez4xdflv",
+      "questionId": "cmv2gn2a9000oybbvsr7rnib4",
+      "position": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Mia ___ her hands before lunch.",
+      "payload": {
+        "options": [
+          "wash",
+          "washed",
+          "washes",
+          "washing"
+        ]
+      },
+      "answer": 2,
+      "review": {
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "explanation": "Mia là chủ ngữ số ít; wash kết thúc bằng -sh nên thêm -es thành washes."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000ewxp8iyeqpq5d",
+      "questionId": "cmv2gn2aa000uybbvbqj361r4",
+      "position": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "I ___ two pencils in my bag.",
+      "payload": {
+        "options": [
+          "has",
+          "having",
+          "had",
+          "have"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Với I ở thì hiện tại đơn, dùng have."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000fwxp80x8sixb2",
+      "questionId": "cmv2gn2ak001yybbvt2ba9cqn",
+      "position": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "One of the puppies ___ by the door every night.",
+      "payload": {
+        "options": [
+          "sleeping",
+          "sleep",
+          "slept",
+          "sleeps"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "Chủ ngữ chính là one, tức một chú chó con, nên dùng sleeps."
+      }
+    },
+    {
+      "id": "cmvc1zzhy000gwxp8hux83r05",
+      "questionId": "cmv2gn2a30006ybbvj9n06nie",
+      "position": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "My dad ___ dinner every evening.",
+      "payload": {
+        "options": [
+          "cooking",
+          "cook",
+          "cooked",
+          "cooks"
+        ]
+      },
+      "answer": 3,
+      "review": {
+        "correctAnswer": 3,
+        "isCorrect": true,
+        "explanation": "My dad chỉ một người; ở thì hiện tại đơn, cook thêm -s thành cooks."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 10,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmvc1zzhy0007wxp8v55r02q8": 2,
+      "cmvc1zzhy0008wxp8d5r9elym": 0,
+      "cmvc1zzhy0009wxp802mnicop": 1,
+      "cmvc1zzhy000awxp86relczn1": 3,
+      "cmvc1zzhy000bwxp8q67ixs61": 3,
+      "cmvc1zzhy000cwxp8an9h99t5": 1,
+      "cmvc1zzhy000dwxp8ez4xdflv": 2,
+      "cmvc1zzhy000ewxp8iyeqpq5d": 3,
+      "cmvc1zzhy000fwxp80x8sixb2": 3,
+      "cmvc1zzhy000gwxp8hux83r05": 3
+    }
+  }
+}

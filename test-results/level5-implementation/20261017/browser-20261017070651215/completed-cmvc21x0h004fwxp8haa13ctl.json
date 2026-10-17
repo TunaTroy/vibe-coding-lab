@@ -1,0 +1,204 @@
+{
+  "id": "cmvc21x0h004fwxp8haa13ctl",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj3c0011wmnkk0m9e5p1",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 5,
+    "name": "Đúng / Sai / Không Đề Cập",
+    "passScore": 70,
+    "coinReward": 40
+  },
+  "questions": [
+    {
+      "id": "cmvc21x0i004hwxp8p2xn3fy4",
+      "questionId": "cmvc1tklk000l800bz3zze2kj",
+      "position": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Rina usually takes the bus to school. Every Friday, she walks to school with her cousin instead and does not take the bus. The walk takes twenty minutes, and they talk about their lessons.",
+        "statement": "Rina takes the bus to school every school day."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Every school day bao gồm thứ Sáu; đoạn văn nêu rõ thứ Sáu nào Rina cũng đi bộ và không đi xe buýt. Ngoại lệ rõ ràng bác bỏ nhận định."
+      }
+    },
+    {
+      "id": "cmvc21x0i004iwxp8eigxjxq9",
+      "questionId": "cmvc1tklj000f800b2dovp0om",
+      "position": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "After dinner, Dad washes the plates and Mum dries them. Their son puts the clean plates in the cupboard. Mum never washes the plates after dinner.",
+        "statement": "Mum washes the plates after dinner."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Đoạn văn nói Dad rửa, Mum lau khô và còn phủ định rõ việc Mum rửa sau bữa tối."
+      }
+    },
+    {
+      "id": "cmvc21x0i004jwxp8d54fecbi",
+      "questionId": "cmvc1tklk000v800br53x3gh3",
+      "position": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Every Thursday, Omar plays chess with his neighbour. They take turns with the white pieces and keep their scores in a notebook. After each game, they discuss one difficult move.",
+        "statement": "Omar wins more games than his neighbour."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Có ghi kết quả không có nghĩa người đọc biết kết quả. Đoạn văn không cho số trận thắng hoặc so sánh thành tích."
+      }
+    },
+    {
+      "id": "cmvc21x0i004kwxp8ny8eku2s",
+      "questionId": "cmvc1tklj0005800bqutu8o35",
+      "position": 4,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Linh and her brother visit the school library on Fridays. Linh returns their books at the desk. Her brother chooses two new books for them.",
+        "statement": "Linh's brother chooses the new books."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Her brother chỉ anh/em trai của Linh. Người đó chọn hai cuốn mới, còn Linh trả sách."
+      }
+    },
+    {
+      "id": "cmvc21x0i004lwxp8prmpwz99",
+      "questionId": "cmvc1tklk000u800blk9sl0h6",
+      "position": 5,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My two sisters do their homework at the kitchen table after school. My brother uses the desk in his room. He never does his homework at the kitchen table because he needs a quiet place.",
+        "statement": "All three children do their homework at the kitchen table."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "All three gồm cả người em/anh trai. Bài nói rõ cậu ấy không bao giờ làm bài ở bàn bếp, nên nhận định toàn bộ ba người là sai."
+      }
+    },
+    {
+      "id": "cmvc21x0i004mwxp8b3ca917z",
+      "questionId": "cmvc1tklk000k800bhz8l6rqt",
+      "position": 6,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My grandparents share a small garden. Grandma grows beans, and Grandpa grows tomatoes. They both water the plants before breakfast. Their neighbour lends them a hose, but he does not work in their garden.",
+        "statement": "Both of my grandparents water the plants before breakfast."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "They both quay lại hai người là Grandma và Grandpa. Việc người hàng xóm cho mượn vòi không thay đổi chủ thể tưới cây."
+      }
+    },
+    {
+      "id": "cmvc21x0i004nwxp8qdcixhze",
+      "questionId": "cmvc1tklj0007800bj6les1jt",
+      "position": 7,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My aunt is a doctor. She leaves home at seven every morning and comes home at six. She enjoys her work.",
+        "statement": "My aunt works in a hospital."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Nghề bác sĩ không tự chứng minh nơi làm việc là bệnh viện. Đoạn văn không nói nơi cô làm việc."
+      }
+    },
+    {
+      "id": "cmvc21x0i004owxp8aq845n3g",
+      "questionId": "cmvc1tklk000x800bpyfarzia",
+      "position": 8,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our classroom tank contains exactly five fish. All five are orange, and there are no other fish in the tank. The pupils feed them in the morning and check the water after lunch.",
+        "statement": "The classroom tank contains six orange fish."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": false,
+        "explanation": "Exactly five và no other fish xác định tổng số cá là năm. Nhận định sáu con màu cam trái số lượng được nêu rõ."
+      }
+    },
+    {
+      "id": "cmvc21x0i004pwxp898u3bb0m",
+      "questionId": "cmvc1tklj0003800b6g2lbtb4",
+      "position": 9,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mai keeps a storybook beside her bed. She reads it every evening.",
+        "statement": "The cover of Mai's storybook is blue."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": false,
+        "explanation": "Đoạn văn cho biết vị trí cuốn sách và thói quen đọc, không cho biết màu bìa. Không thể xác nhận hay phủ nhận màu xanh."
+      }
+    },
+    {
+      "id": "cmvc21x0i004qwxp8woift655",
+      "questionId": "cmvc1tklk000n800bd490hbyg",
+      "position": 10,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Every Friday, Nhi chooses a book from the library. She checks the pictures first because they help her understand the story. She then reads the first page before she takes the book home.",
+        "statement": "Nhi looks at the pictures before she reads the first page."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": false,
+        "explanation": "First và then xác định thứ tự trong cùng một lần chọn sách: xem tranh trước, đọc trang đầu sau."
+      }
+    }
+  ],
+  "result": {
+    "score": 70,
+    "stars": 2,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmvc21x0i004hwxp8p2xn3fy4": "FALSE",
+      "cmvc21x0i004iwxp8eigxjxq9": "FALSE",
+      "cmvc21x0i004jwxp8d54fecbi": "NOT_GIVEN",
+      "cmvc21x0i004kwxp8ny8eku2s": "TRUE",
+      "cmvc21x0i004lwxp8prmpwz99": "FALSE",
+      "cmvc21x0i004mwxp8b3ca917z": "TRUE",
+      "cmvc21x0i004nwxp8qdcixhze": "NOT_GIVEN",
+      "cmvc21x0i004owxp8aq845n3g": "FALSE",
+      "cmvc21x0i004pwxp898u3bb0m": "NOT_GIVEN",
+      "cmvc21x0i004qwxp8woift655": "TRUE"
+    }
+  }
+}

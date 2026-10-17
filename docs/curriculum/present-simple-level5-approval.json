@@ -1,0 +1,51 @@
+{
+  "status": "USER_APPROVED_PUBLISHED_LOCAL",
+  "approvalAuthority": "Explicit user approval and local-publication authorization in the current conversation",
+  "approvedRevisionDate": "2026-10-17",
+  "sourceFiles": [
+    {
+      "path": "docs/curriculum/present-simple-level5-draft.json",
+      "sha256": "54c39bcf705538e5df00dcf37807c1d032a973a14099fe9ff8aef6d80368c14b"
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-review.md",
+      "sha256": "9131a4cc08045a17899bae46cd434cc381b858544516e6ea6f028ad8da751b8f"
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-editorial-changes.md",
+      "sha256": "31464b217fea547cb25c31d792d1662c1a79e1a763a3f7f046e3b16140618175"
+    }
+  ],
+  "changedCodesInApprovedRevision": 25,
+  "rewrittenHardPassages": 21,
+  "questions": 40,
+  "distribution": {
+    "EASY": 4,
+    "MEDIUM": 12,
+    "HARD": 24
+  },
+  "answers": {
+    "TRUE": 14,
+    "FALSE": 13,
+    "NOT_GIVEN": 13
+  },
+  "attemptQuota": {
+    "EASY": 1,
+    "MEDIUM": 3,
+    "HARD": 6
+  },
+  "publication": {
+    "publishedAt": "2026-10-17T08:06:11.897Z",
+    "identity": {
+      "database": "todo_app",
+      "schema": "public",
+      "address": "::1/128",
+      "port": 5432,
+      "oid": "16388"
+    },
+    "levelId": "cmtejaj3c0011wmnkk0m9e5p1",
+    "frontend": "http://localhost:5173",
+    "scope": "Present Simple Level 5 questions only; no existing rows changed"
+  },
+  "provenance": "Approved source bytes retain historical authoring flags. This approval receipt records current authorization; runtime questions have published=true and reviewedAt set. No new independent-review or learner-calibration claim."
+}

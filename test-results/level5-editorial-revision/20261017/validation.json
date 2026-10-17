@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "scope": "Offline structure, synchronization, unchanged source and re-analysis of existing sampling evidence; not automated semantic approval",
+  "canonicalFile": "docs/curriculum/present-simple-level5-draft.json",
+  "canonicalSha256": "54c39bcf705538e5df00dcf37807c1d032a973a14099fe9ff8aef6d80368c14b",
+  "beforeSha256": "2cdd4ba0c711deec847d97427c44d2b00ed05dd83678e567578ec38c88947011",
+  "checks": [
+    {
+      "name": "Existing strict offline schema",
+      "status": "PASS",
+      "records": 40
+    },
+    {
+      "name": "40 unique codes/passages, 4/12/24, quota 1/3/6, no key changes",
+      "status": "PASS",
+      "distribution": [
+        4,
+        12,
+        24
+      ],
+      "quota": [
+        1,
+        3,
+        6
+      ],
+      "changedKeys": 0
+    },
+    {
+      "name": "Only permitted question content fields change; unapproved flags retained",
+      "status": "PASS",
+      "changedCodes": 25,
+      "changedPassages": 21,
+      "unchangedCodes": 15
+    },
+    {
+      "name": "Review exactly matches all 40 canonical question fields",
+      "status": "PASS",
+      "comparedQuestions": 40,
+      "fieldsPerQuestion": 9
+    },
+    {
+      "name": "Coverage and all 25 before/after tables match canonical/archive",
+      "status": "PASS",
+      "diffTables": 25,
+      "comparedFieldsPerTable": 7
+    },
+    {
+      "name": "Specific review requests and semantic-decision records synchronized",
+      "status": "PASS",
+      "note": "Checks synchronization of editorial judgments; does not automatically verify those judgments."
+    },
+    {
+      "name": "Pre-edit archive remains byte-exact",
+      "status": "PASS",
+      "archivedFiles": 5
+    },
+    {
+      "name": "Existing browser artifacts and unchanged sampler establish independent question shuffle",
+      "status": "PASS",
+      "existingCompletedAttempts": 5,
+      "newlyPlayedAttempts": 0,
+      "quota": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "name": "Revised pool remains sufficient for quota and two recent-attempt exclusions",
+      "status": "PASS",
+      "basis": "Tier membership and sampler unchanged; even two disjoint prior attempts leave enough candidates in each tier. Historical gameplay supplies runtime evidence."
+    },
+    {
+      "name": "All 833 protected baseline files unchanged; no added application/tooling files",
+      "status": "PASS",
+      "comparedFiles": 833
+    },
+    {
+      "name": "Validator loaded no application database modules",
+      "status": "PASS",
+      "loadedDatabaseModules": 0
+    }
+  ],
+  "editorialSelfReview": "25 changed questions re-solved; all 24 HARD assessed; not independent approval",
+  "notTested": [
+    "New independent review",
+    "Learner difficulty calibration",
+    "Gameplay with revised wording",
+    "Database integrity query in this round"
+  ],
+  "databaseConnections": 0,
+  "newGameplayAttempts": 0
+}

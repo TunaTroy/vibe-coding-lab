@@ -1,0 +1,10 @@
+{
+  "browser": "155.0.8059.80",
+  "frontend": "http://localhost:4295",
+  "api": "http://localhost:4215",
+  "database": {
+    "database": "todo_app_coin_test_20261017065622554",
+    "oid": "31824"
+  },
+  "userId": "cmvc1zz4e0000wxp8t37sa3hg"
+}

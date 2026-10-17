@@ -32,7 +32,7 @@ const RENDERERS = {
   TRUE_FALSE_NOT_GIVEN: TrueFalseNotGivenQuestion,
 };
 
-export default function QuestionRenderer({ question, selected, locked, onSelect, draftMode = false, feedback = null, matchingInteraction = null, clozeInteraction = null }) {
+export default function QuestionRenderer({ question, selected, locked, onSelect, draftMode = false, feedback = null, matchingInteraction = null, clozeInteraction = null, trueFalseInteraction = null }) {
   const Renderer = RENDERERS[question.type] ?? MultipleChoiceQuestion;
   return (
     <Renderer
@@ -45,6 +45,7 @@ export default function QuestionRenderer({ question, selected, locked, onSelect,
       feedback={feedback}
       matchingInteraction={matchingInteraction}
       clozeInteraction={clozeInteraction}
+      trueFalseInteraction={trueFalseInteraction}
     />
   );
 }

@@ -1,0 +1,204 @@
+{
+  "id": "cmvc22cgy0058wxp8fcrt7wfn",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj3c0011wmnkk0m9e5p1",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 5,
+    "name": "Đúng / Sai / Không Đề Cập",
+    "passScore": 70,
+    "coinReward": 40
+  },
+  "questions": [
+    {
+      "id": "cmvc22cgy005awxp8q5mowmeq",
+      "questionId": "cmvc1tklk000g800bf0sjrtn6",
+      "position": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Sofia visits the animal club every Monday. She gives water to the rabbits and cleans the birds' bowls. She likes helping at the club.",
+        "statement": "Sofia likes rabbits more than birds."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Thích giúp ở câu lạc bộ không cho biết Sofia thích loài nào hơn. Không có so sánh sở thích giữa thỏ và chim."
+      }
+    },
+    {
+      "id": "cmvc22cgy005bwxp8ya5vckw1",
+      "questionId": "cmvc1tklk0012800bivdfl3s8",
+      "position": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Who checks the lunch list each day? Mr Long does. He counts the names before the cook prepares the meals. If a pupil is absent, Mr Long tells the cook before cooking begins.",
+        "statement": "Mr Long tells the cook about absent pupils before cooking begins."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Mr Long báo người vắng trước khi nấu, và kiểm đếm trước khi đầu bếp chuẩn bị. Nhận định giữ đúng người nhận và thứ tự thời gian."
+      }
+    },
+    {
+      "id": "cmvc22cgy005cwxp87kfzxdsw",
+      "questionId": "cmvc1tklj000c800b2k6z0xd3",
+      "position": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our art club has twelve paintbrushes. Six are large and six are small. All twelve paintbrushes stay in the club cupboard.",
+        "statement": "The art club has only six paintbrushes in total."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Sáu là số cọ lớn hoặc số cọ nhỏ; tổng được nêu rõ là mười hai. Nhận định nhầm một nhóm với toàn bộ."
+      }
+    },
+    {
+      "id": "cmvc22cgy005dwxp815vlkcso",
+      "questionId": "cmvc1tklj0002800bw4lztbzk",
+      "position": 4,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Nam walks to school every day. He never takes the bus to school.",
+        "statement": "Nam takes the bus to school every day."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Nhận định nói Nam đi xe buýt mỗi ngày, trái với thông tin Nam không bao giờ đi xe buýt đến trường."
+      }
+    },
+    {
+      "id": "cmvc22cgy005ewxp8hi8d6pop",
+      "questionId": "cmvc1tklk0013800bn420ynd4",
+      "position": 5,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mia usually goes shopping with her father on Saturdays. On the first Saturday of each month, her father shops alone and Mia stays at home. This is their regular monthly routine.",
+        "statement": "Mia goes shopping with her father on every Saturday of the month."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Thứ Bảy đầu tháng là ngoại lệ được nêu rõ: bố đi một mình, Mia ở nhà. Vì vậy every Saturday là khẳng định quá rộng."
+      }
+    },
+    {
+      "id": "cmvc22cgy005fwxp8ed46z6vz",
+      "questionId": "cmvc1tklk000o800bqkugtgxf",
+      "position": 6,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My cousins share a house but practise in different rooms. Leo plays the violin in the front room. His sister Eva practises the flute in the back room. Eva never plays the violin.",
+        "statement": "Eva practises the violin in the front room."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Người chơi violin ở phòng trước là Leo. Thông tin Eva never plays the violin bác bỏ trực tiếp nhận định về Eva."
+      }
+    },
+    {
+      "id": "cmvc22cgy005gwxp8b1rozpfc",
+      "questionId": "cmvc1tklk000w800bkehln0px",
+      "position": 7,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Sami takes a train to the city for his Saturday lesson. His mother drives him home after the lesson. He does not travel home by train on Saturdays. They usually stop at the market on the way home.",
+        "statement": "Sami travels to the city and back by different kinds of transport on Saturdays."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Chiều đi Sami đi tàu; chiều về mẹ lái xe đưa về và bài còn phủ định đi tàu về. Hai chiều dùng hai phương tiện khác nhau."
+      }
+    },
+    {
+      "id": "cmvc22cgy005hwxp8wdhhnkt7",
+      "questionId": "cmvc1tklj0008800bgi5sksse",
+      "position": 8,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Huy drinks only water after lunch. He does not drink juice at that time. He keeps a bottle of water in his school bag.",
+        "statement": "Huy does not drink juice after lunch."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "At that time chỉ thời điểm sau bữa trưa. Đoạn văn nói rõ Huy không uống nước trái cây vào lúc đó."
+      }
+    },
+    {
+      "id": "cmvc22cgy005iwxp8lgrny3yc",
+      "questionId": "cmvc1tklk000j800beq81zfem",
+      "position": 9,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "One of the library helpers is called An. She puts returned books on a trolley and checks their labels. Her friend Bao takes the trolley to the shelves. They both help on Tuesday afternoons.",
+        "statement": "An is older than Bao."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": false,
+        "explanation": "Tên, công việc và thời gian trực không cho biết tuổi. Không có thông tin để so sánh tuổi An và Bao."
+      }
+    },
+    {
+      "id": "cmvc22cgz005jwxp8nxlq9mr3",
+      "questionId": "cmvc1tklk0014800b50imch04",
+      "position": 10,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Three friends keep their gardening notes in one notebook. Binh writes about the tomatoes, Cam records the beans, and Diep draws the flowers. They read all the notes together at the end of each week.",
+        "statement": "Binh likes tomatoes more than beans."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": false,
+        "explanation": "Nhiệm vụ ghi chép không xác định món hoặc cây ưa thích. Không có thông tin so sánh sở thích của Binh đối với cà chua và đậu."
+      }
+    }
+  ],
+  "result": {
+    "score": 80,
+    "stars": 2,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmvc22cgy005awxp8q5mowmeq": "NOT_GIVEN",
+      "cmvc22cgy005bwxp8ya5vckw1": "TRUE",
+      "cmvc22cgy005cwxp87kfzxdsw": "FALSE",
+      "cmvc22cgy005dwxp815vlkcso": "FALSE",
+      "cmvc22cgy005ewxp8hi8d6pop": "FALSE",
+      "cmvc22cgy005fwxp8ed46z6vz": "FALSE",
+      "cmvc22cgy005gwxp8b1rozpfc": "TRUE",
+      "cmvc22cgy005hwxp8wdhhnkt7": "TRUE",
+      "cmvc22cgy005iwxp8lgrny3yc": "NOT_GIVEN",
+      "cmvc22cgz005jwxp8nxlq9mr3": "NOT_GIVEN"
+    }
+  }
+}

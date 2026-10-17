@@ -1,0 +1,204 @@
+{
+  "id": "cmvc22qsu0061wxp8vsvi3nn3",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj3c0011wmnkk0m9e5p1",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 5,
+    "name": "Đúng / Sai / Không Đề Cập",
+    "passScore": 70,
+    "coinReward": 40
+  },
+  "questions": [
+    {
+      "id": "cmvc22qsu0063wxp8fhpfx6g7",
+      "questionId": "cmvc1tklk000m800b5i1egckc",
+      "position": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "A bakery near our flat opens at six each morning. My uncle buys two rolls there before work. He shares them with my aunt at breakfast. The baker puts the rolls in a paper bag.",
+        "statement": "The two rolls cost less than a loaf of bread at the bakery."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Đoạn văn không nêu giá bánh cuộn hoặc giá ổ bánh mì. Số lượng hai chiếc không đủ để so sánh tổng giá."
+      }
+    },
+    {
+      "id": "cmvc22qsu0064wxp81myub2we",
+      "questionId": "cmvc1tkli0001800bm9khc8lu",
+      "position": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Anna likes apples and bananas. She eats an apple with her lunch every day.",
+        "statement": "Anna likes apples."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Đoạn văn nói trực tiếp Anna thích táo và chuối. Nhận định chỉ nhắc lại thông tin về táo."
+      }
+    },
+    {
+      "id": "cmvc22qsu0065wxp8ykgycal2",
+      "questionId": "cmvc1tklj000d800b60o61n79",
+      "position": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Hoa rides a green bicycle to the park on Saturdays. She checks its tyres before each ride. She keeps it beside the front door.",
+        "statement": "The bicycle belongs to Hoa's sister."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Sử dụng, kiểm tra và cất xe không xác định chủ sở hữu. Đoạn văn không nói xe thuộc Hoa hay chị/em gái của Hoa."
+      }
+    },
+    {
+      "id": "cmvc22qsu0066wxp8wulnxpjx",
+      "questionId": "cmvc1tklk000p800b0zukwif2",
+      "position": 4,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Each child brings a water bottle on the class walk. Ms Mai checks the lids before the children leave. The bottles stay in the children's bags until the group stops for a drink.",
+        "statement": "All the children's water bottles are metal bottles."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Each child nói mỗi em có bình; all trong nhận định lại nói về chất liệu mọi bình. Đoạn văn hoàn toàn không nêu chất liệu."
+      }
+    },
+    {
+      "id": "cmvc22qsu0067wxp8veiv1auk",
+      "questionId": "cmvc1tklj0009800bfyg1xf8t",
+      "position": 5,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Lily reads stories every night. She never reads stories in the morning because she helps her father before school.",
+        "statement": "Lily reads stories every morning."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Never ... in the morning phủ định trực tiếp việc đọc truyện vào buổi sáng; không chỉ dựa vào thói quen buổi tối."
+      }
+    },
+    {
+      "id": "cmvc22qsu0068wxp8aunf0ca4",
+      "questionId": "cmvc1tklk000s800bcheqw9qh",
+      "position": 6,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "A box of crayons belongs to our class. We keep it on a low shelf, and everyone returns the crayons after drawing. Our teacher checks the box every afternoon.",
+        "statement": "The class keeps the box on a low shelf because some pupils cannot reach the high shelf."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Vị trí chiếc hộp có trong bài nhưng lý do chọn vị trí không có. Một lý do có vẻ hợp lý vẫn không phải thông tin được xác nhận."
+      }
+    },
+    {
+      "id": "cmvc22qsu0069wxp83dmndu4q",
+      "questionId": "cmvc1tklk000r800bew94vh1v",
+      "position": 7,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "The sports centre opens at nine on Saturdays and at ten on Sundays. On Sundays, visitors can enter only from ten o'clock. A notice beside the door gives these opening times.",
+        "statement": "Visitors can enter the sports centre at nine on Sundays."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Khung giờ Chủ nhật được giới hạn rõ chỉ từ 10 giờ. 9 giờ là giờ mở cửa thứ Bảy, không áp dụng cho Chủ nhật."
+      }
+    },
+    {
+      "id": "cmvc22qsu006awxp8xh006t3o",
+      "questionId": "cmvc1tklj0006800bjln15ent",
+      "position": 8,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Ben plays football only on Sundays. On Saturdays, he stays at home and draws with his sister. He does not play football on Saturdays.",
+        "statement": "Ben plays football on Saturdays."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Đoạn văn phủ định rõ việc Ben chơi bóng vào thứ Bảy. Không suy ra FALSE chỉ từ việc có nhắc đến Chủ nhật."
+      }
+    },
+    {
+      "id": "cmvc22qsu006bwxp8qjivm8lj",
+      "questionId": "cmvc1tklk000q800bfx3oo5c7",
+      "position": 9,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Who leads the playground game after lunch? It is usually Hanh. She explains the rules while Duc brings the ball. The other children listen to her before the game begins.",
+        "statement": "Hanh usually explains the rules of the playground game."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Hanh là người thường dẫn trò chơi; she và her đều chỉ Hanh. Câu tiếp theo nói cô bé giải thích luật, còn Duc lấy bóng."
+      }
+    },
+    {
+      "id": "cmvc22qsu006cwxp8c2357g40",
+      "questionId": "cmvc1tklk000z800bto32ylql",
+      "position": 10,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "The captain of our football team is patient. She never shouts when someone makes a mistake. Instead, she speaks calmly, explains what to do and gives the player another chance during practice.",
+        "statement": "The captain explains things calmly instead of shouting at players who make mistakes."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": false,
+        "explanation": "Patient, never shouts và explains what to do mô tả cách đội trưởng hướng dẫn bình tĩnh thay vì quát khi có lỗi."
+      }
+    }
+  ],
+  "result": {
+    "score": 90,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmvc22qsu0063wxp8fhpfx6g7": "NOT_GIVEN",
+      "cmvc22qsu0064wxp81myub2we": "TRUE",
+      "cmvc22qsu0065wxp8ykgycal2": "NOT_GIVEN",
+      "cmvc22qsu0066wxp8wulnxpjx": "NOT_GIVEN",
+      "cmvc22qsu0067wxp8veiv1auk": "FALSE",
+      "cmvc22qsu0068wxp8aunf0ca4": "NOT_GIVEN",
+      "cmvc22qsu0069wxp83dmndu4q": "FALSE",
+      "cmvc22qsu006awxp8xh006t3o": "FALSE",
+      "cmvc22qsu006bwxp8qjivm8lj": "TRUE",
+      "cmvc22qsu006cwxp8c2357g40": "TRUE"
+    }
+  }
+}

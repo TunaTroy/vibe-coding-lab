@@ -1,0 +1,204 @@
+{
+  "id": "cmvc234fu006uwxp87v78tndk",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj3c0011wmnkk0m9e5p1",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 5,
+    "name": "Đúng / Sai / Không Đề Cập",
+    "passScore": 70,
+    "coinReward": 40
+  },
+  "questions": [
+    {
+      "id": "cmvc234fu006wwxp82funawqa",
+      "questionId": "cmvc1tklk000t800b0u7wyh7b",
+      "position": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My brother helps at our aunt's shop on Saturday mornings. He puts fruit on the shelves but never serves customers. He does not take payments. Our aunt talks to the customers and takes their payments.",
+        "statement": "My brother does not take payments from customers at the shop."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Anh/em trai không bao giờ phục vụ khách; người nói chuyện với khách và nhận tiền là người cô. Nhận định về việc không nhận tiền phù hợp phạm vi công việc được nêu."
+      }
+    },
+    {
+      "id": "cmvc234fu006xwxp8n983xhby",
+      "questionId": "cmvc1tklj000a800bdlj4gasx",
+      "position": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Tuan has a guitar lesson on Wednesday afternoons. His teacher shows him a new song, and he practises it at home.",
+        "statement": "Each of Tuan's guitar lessons lasts one hour."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Đoạn văn nêu ngày học và hoạt động, không nêu độ dài một buổi học. Một giờ là thông tin chưa được cung cấp."
+      }
+    },
+    {
+      "id": "cmvc234fu006ywxp8sgo9c1v0",
+      "questionId": "cmvc1tklj000f800b2dovp0om",
+      "position": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "After dinner, Dad washes the plates and Mum dries them. Their son puts the clean plates in the cupboard. Mum never washes the plates after dinner.",
+        "statement": "Mum washes the plates after dinner."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Đoạn văn nói Dad rửa, Mum lau khô và còn phủ định rõ việc Mum rửa sau bữa tối."
+      }
+    },
+    {
+      "id": "cmvc234fu006zwxp8pbzxh6aa",
+      "questionId": "cmvc1tklk000u800blk9sl0h6",
+      "position": 4,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My two sisters do their homework at the kitchen table after school. My brother uses the desk in his room. He never does his homework at the kitchen table because he needs a quiet place.",
+        "statement": "All three children do their homework at the kitchen table."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "All three gồm cả người em/anh trai. Bài nói rõ cậu ấy không bao giờ làm bài ở bàn bếp, nên nhận định toàn bộ ba người là sai."
+      }
+    },
+    {
+      "id": "cmvc234fu0070wxp8jhrfike9",
+      "questionId": "cmvc1tklk000l800bz3zze2kj",
+      "position": 5,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Rina usually takes the bus to school. Every Friday, she walks to school with her cousin instead and does not take the bus. The walk takes twenty minutes, and they talk about their lessons.",
+        "statement": "Rina takes the bus to school every school day."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Every school day bao gồm thứ Sáu; đoạn văn nêu rõ thứ Sáu nào Rina cũng đi bộ và không đi xe buýt. Ngoại lệ rõ ràng bác bỏ nhận định."
+      }
+    },
+    {
+      "id": "cmvc234fu0071wxp81mjo7ome",
+      "questionId": "cmvc1tklk000h800bwyfrvie4",
+      "position": 6,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Each pupil in our class has a classroom job. Two pupils water the plants, and three pupils tidy the books. The other pupils do different jobs. Our teacher checks the room but does not do the pupils' jobs.",
+        "statement": "Every pupil in the class has a job in the classroom."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Each pupil và every pupil cùng bao quát từng học sinh trong lớp. Các nhóm làm việc khác nhau nhưng không có học sinh nào được loại khỏi quy tắc."
+      }
+    },
+    {
+      "id": "cmvc234fu0072wxp8dw0s77xm",
+      "questionId": "cmvc1tklj000b800b1khvqire",
+      "position": 7,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Lan feeds the family cat every morning. Her father feeds it every evening. They keep the cat's food in the kitchen.",
+        "statement": "The cat gets food from Lan in the morning."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Nhận định diễn đạt lại việc Lan cho mèo ăn mỗi sáng. Không đổi người thực hiện hoặc thời điểm."
+      }
+    },
+    {
+      "id": "cmvc234fu0073wxp8dk47menn",
+      "questionId": "cmvc1tklk000i800b3mn4lvq9",
+      "position": 8,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Dad keeps his bicycle key in his coat pocket. The house keys hang beside the kitchen door. He never uses the house keys for the bicycle because its lock needs a different key.",
+        "statement": "Dad uses one of the house keys to unlock his bicycle."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Its lock chỉ ổ khóa xe đạp. Đoạn văn nói rõ Dad không bao giờ dùng chìa nhà cho xe đạp vì xe cần chìa khác."
+      }
+    },
+    {
+      "id": "cmvc234fu0074wxp81soxhqo9",
+      "questionId": "cmvc1tklk0010800b0zhsus4x",
+      "position": 9,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our class has English on Mondays and Wednesdays. We have science on Tuesdays. We do not have an English lesson on Tuesdays. The same teacher teaches both subjects.",
+        "statement": "Our class has English on Tuesdays."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Cùng một giáo viên không đồng nghĩa cùng môn học. Đoạn văn trực tiếp phủ định có tiết tiếng Anh thứ Ba."
+      }
+    },
+    {
+      "id": "cmvc234fu0075wxp8yqxtg8ii",
+      "questionId": "cmvc1tklj0003800b6g2lbtb4",
+      "position": 10,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mai keeps a storybook beside her bed. She reads it every evening.",
+        "statement": "The cover of Mai's storybook is blue."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Đoạn văn cho biết vị trí cuốn sách và thói quen đọc, không cho biết màu bìa. Không thể xác nhận hay phủ nhận màu xanh."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 40,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmvc234fu006wwxp82funawqa": "TRUE",
+      "cmvc234fu006xwxp8n983xhby": "NOT_GIVEN",
+      "cmvc234fu006ywxp8sgo9c1v0": "FALSE",
+      "cmvc234fu006zwxp8pbzxh6aa": "FALSE",
+      "cmvc234fu0070wxp8jhrfike9": "FALSE",
+      "cmvc234fu0071wxp81mjo7ome": "TRUE",
+      "cmvc234fu0072wxp8dw0s77xm": "TRUE",
+      "cmvc234fu0073wxp8dk47menn": "FALSE",
+      "cmvc234fu0074wxp81soxhqo9": "FALSE",
+      "cmvc234fu0075wxp8yqxtg8ii": "NOT_GIVEN"
+    }
+  }
+}

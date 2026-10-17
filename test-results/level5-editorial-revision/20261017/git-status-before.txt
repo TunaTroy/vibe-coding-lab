@@ -1,0 +1,32 @@
+ M frontend/package.json
+ M frontend/src/components/quiz/QuestionRenderer.jsx
+ M frontend/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx
+ M frontend/src/pages/PlayLevelPage.jsx
+ M frontend/src/services/matchingDrafts.js
+ M fullstack-todo-app-jwt-authentication/src/controllers/levelController.ts
+ M fullstack-todo-app-jwt-authentication/src/services/levelAttemptService.ts
+ M fullstack-todo-app-jwt-authentication/src/services/levelService.ts
+?? docs/curriculum/archive/
+?? docs/curriculum/present-simple-level4-publication-report.md
+?? docs/curriculum/present-simple-level5-coverage.md
+?? docs/curriculum/present-simple-level5-design.md
+?? docs/curriculum/present-simple-level5-draft.json
+?? docs/curriculum/present-simple-level5-review.md
+?? docs/qa/present-simple-level5-implementation-report.md
+?? frontend/scripts/test-true-false-interaction.cjs
+?? frontend/src/services/trueFalseDrafts.test.js
+?? fullstack-todo-app-jwt-authentication/src/curriculum/presentSimpleLevel5Draft.ts
+?? fullstack-todo-app-jwt-authentication/src/tests/level5AttemptIntegration.test.ts
+?? fullstack-todo-app-jwt-authentication/src/tests/level5Draft.test.ts
+?? scripts/qa/level4-publication-browser.cjs
+?? scripts/qa/level4-publication-checks.cjs
+?? scripts/qa/level4-publication-preflight.cjs
+?? scripts/qa/level5-boss-privacy-browser.cjs
+?? scripts/qa/level5-browser.cjs
+?? scripts/qa/level5-content-checks.cjs
+?? scripts/qa/level5-environment.cjs
+?? scripts/qa/level5-final-checks.cjs
+?? scripts/qa/level5-frontend-checks.cjs
+?? scripts/qa/publish-level4-local.cjs
+?? test-results/level5-editorial-revision/
+?? test-results/level5-implementation/

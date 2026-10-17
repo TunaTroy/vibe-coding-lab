@@ -1,0 +1,132 @@
+{
+  "status": "READY_FOR_REVIEW_UNPUBLISHED",
+  "createdAt": "2026-10-17T07:53:02.275298+00:00",
+  "files": [
+    {
+      "path": ".local-backups/render-level5-editorial.py",
+      "sha256": "876e48a482312db2362272c75713c74c434da388b59cee4fc235d5d17bcc2ca2",
+      "bytes": 14697
+    },
+    {
+      "path": ".local-backups/validate-level5-editorial.cjs",
+      "sha256": "9786355093b87d65e369aaf8c34e5aeda27f375c7c2c92d0237103f701a40c37",
+      "bytes": 15007
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/manifest.json",
+      "sha256": "a382b05bdb70896db228c705cf012fba8b16b836d8c79bb74340cacb27e56b47",
+      "bytes": 1655
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-coverage.md",
+      "sha256": "29398322d0d147553113a8abe0289606b25ac3e31f547ebeba7f0b8eb2d664e7",
+      "bytes": 4231
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-design.md",
+      "sha256": "6257223900e717d23a31be0db26298f695a627c864a80f40a68b412af64d6aff",
+      "bytes": 6565
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-draft.json",
+      "sha256": "2cdd4ba0c711deec847d97427c44d2b00ed05dd83678e567578ec38c88947011",
+      "bytes": 44336
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-implementation-report.md",
+      "sha256": "18e4778f3d598a39d4123b45cd2661d18d92dce0ceec40614d3d4dc2318fdc71",
+      "bytes": 14595
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-review.md",
+      "sha256": "5ca4b6d80f9e12b2ae5cf54bb59693ff96e96cb628a3424a59f23763a6ae27b5",
+      "bytes": 39870
+    },
+    {
+      "path": "docs/curriculum/archive/level5-before-editorial-20261017/README.md",
+      "sha256": "27b4a792bf6d9bd01fb100fe7c2f81a08290e24117c55147956d160bf8b07824",
+      "bytes": 833
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-coverage.md",
+      "sha256": "1f1c506ef0fbdcb5018e2b38386e8a9caf31e60b177880a6ac7ef4d2dfcd1aa0",
+      "bytes": 4582
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-design.md",
+      "sha256": "c0000d76e654ad20a0f559e6e9e66e11ec6fcb18750616d5eb329bcb9061fefa",
+      "bytes": 8167
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-draft.json",
+      "sha256": "54c39bcf705538e5df00dcf37807c1d032a973a14099fe9ff8aef6d80368c14b",
+      "bytes": 50883
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-editorial-changes.md",
+      "sha256": "31464b217fea547cb25c31d792d1662c1a79e1a763a3f7f046e3b16140618175",
+      "bytes": 70590
+    },
+    {
+      "path": "docs/curriculum/present-simple-level5-review.md",
+      "sha256": "9131a4cc08045a17899bae46cd434cc381b858544516e6ea6f028ad8da751b8f",
+      "bytes": 52535
+    },
+    {
+      "path": "docs/qa/present-simple-level5-editorial-revision-report.md",
+      "sha256": "e9f686b543766c2807b5c093d449443893d16cd16bafd636c83186b90eae0af0",
+      "bytes": 14574
+    },
+    {
+      "path": "docs/qa/present-simple-level5-implementation-report.md",
+      "sha256": "151afe69f7e263d15f3705c032ca2cb5334e4d6f15939dd5e675066a9a204265",
+      "bytes": 15633
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/changed-fields.json",
+      "sha256": "ed4e0813629f43945df619805492ba16da9b933cac5d2d442e7c0d674e5d9a59",
+      "bytes": 4713
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/document-checks.json",
+      "sha256": "2baa43ce3c295fedbbce624aac5fab7a23db2b4cc3c74da547b9badf5ba86778",
+      "bytes": 182
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/editorial-decisions.json",
+      "sha256": "38c71788eef6e05dbc59921f692d205031f956198d48cd04d7a3adf70c36c1fa",
+      "bytes": 33383
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/git-status-before.txt",
+      "sha256": "66f101b189592f002adfe8cea01101af72833e6b43d51a5c8222940c77ea0011",
+      "bytes": 1671
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/protected-files-before.json",
+      "sha256": "54002bedf524eac479a59ec74bc1d3848c87b84d058cb4d4a6aa98322abafe70",
+      "bytes": 124031
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/protected-files-check.json",
+      "sha256": "fca1e1eb5f945ecaffd1d6c807157c57520b5b423fbb378dd81f687337af3f98",
+      "bytes": 285
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/revision-summary.json",
+      "sha256": "e8a9c7b8a9018b52922115ec12f2fb248244289e9dcaf1b58957d010b28f9df6",
+      "bytes": 1580
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/sampling-evidence.json",
+      "sha256": "8cd05d0292f93045a62f054bee2c0bc02fe7531ffc5da83d2b4b50eb5bcc9965",
+      "bytes": 9881
+    },
+    {
+      "path": "test-results/level5-editorial-revision/20261017/validation.json",
+      "sha256": "206ee2d0b9918f6c6d002960bd0afc8c8587533ec26e43a59d5d5f091bb083df",
+      "bytes": 2909
+    }
+  ],
+  "note": "Manifest excludes its own hash. Historical protected-file manifest describes unchanged pre-existing files, not edits made in this round."
+}

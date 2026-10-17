@@ -1,0 +1,398 @@
+[
+  {
+    "id": "fresh learner cannot open Level 5",
+    "status": "PASS"
+  },
+  {
+    "id": "real UI regression Level 1",
+    "status": "PASS",
+    "score": 100,
+    "coin": 10
+  },
+  {
+    "id": "real UI regression Level 2",
+    "status": "PASS",
+    "score": 100,
+    "coin": 15
+  },
+  {
+    "id": "real UI regression Level 3",
+    "status": "PASS",
+    "score": 100,
+    "coin": 20
+  },
+  {
+    "id": "real UI regression Level 4",
+    "status": "PASS",
+    "score": 100,
+    "coin": 30
+  },
+  {
+    "id": "quota / enum mapping / active privacy cmvc21gvj003hwxp8ku1qrlsm",
+    "status": "PASS",
+    "counts": {
+      "EASY": 1,
+      "MEDIUM": 3,
+      "HARD": 6
+    },
+    "questionIds": [
+      "cmvc1tklj000a800bdlj4gasx",
+      "cmvc1tklj000b800b1khvqire",
+      "cmvc1tklk000p800b0zukwif2",
+      "cmvc1tkli0001800bm9khc8lu",
+      "cmvc1tklk000t800b0u7wyh7b",
+      "cmvc1tklk000z800bto32ylql",
+      "cmvc1tklk000h800bwyfrvie4",
+      "cmvc1tklk000i800b3mn4lvq9",
+      "cmvc1tklk000r800bew94vh1v",
+      "cmvc1tklj000d800b60o61n79"
+    ]
+  },
+  {
+    "id": "edit, clear, refresh and leave/return retain unconfirmed draft and same attempt",
+    "status": "PASS"
+  },
+  {
+    "id": "layout desktop",
+    "status": "PASS",
+    "sizes": [
+      {
+        "width": 225.328125,
+        "height": 68
+      },
+      {
+        "width": 225.328125,
+        "height": 68
+      },
+      {
+        "width": 225.328125,
+        "height": 68
+      },
+      {
+        "width": 146.5625,
+        "height": 44
+      },
+      {
+        "width": 145.28125,
+        "height": 44
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "layout tablet",
+    "status": "PASS",
+    "sizes": [
+      {
+        "width": 209.328125,
+        "height": 68
+      },
+      {
+        "width": 209.328125,
+        "height": 68
+      },
+      {
+        "width": 209.328125,
+        "height": 68
+      },
+      {
+        "width": 146.5625,
+        "height": 44
+      },
+      {
+        "width": 145.28125,
+        "height": 44
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "layout mobile",
+    "status": "PASS",
+    "sizes": [
+      {
+        "width": 306,
+        "height": 68
+      },
+      {
+        "width": 306,
+        "height": 68
+      },
+      {
+        "width": 306,
+        "height": 68
+      },
+      {
+        "width": 146.5625,
+        "height": 44
+      },
+      {
+        "width": 145.28125,
+        "height": 44
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "save network failure preserves choice and exposes explicit retry",
+    "status": "PASS"
+  },
+  {
+    "id": "saving feedback and double-confirm send once",
+    "status": "PASS"
+  },
+  {
+    "id": "lost save response: server answer wins on refresh and next unanswered question opens",
+    "status": "PASS"
+  },
+  {
+    "id": "6/10 fails, zero stars/Coin, Boss remains locked",
+    "status": "PASS"
+  },
+  {
+    "id": "review all ten questions and reload 60",
+    "status": "PASS"
+  },
+  {
+    "id": "quota / enum mapping / active privacy cmvc21x0h004fwxp8haa13ctl",
+    "status": "PASS",
+    "counts": {
+      "EASY": 1,
+      "MEDIUM": 3,
+      "HARD": 6
+    },
+    "questionIds": [
+      "cmvc1tklk000l800bz3zze2kj",
+      "cmvc1tklj000f800b2dovp0om",
+      "cmvc1tklk000v800br53x3gh3",
+      "cmvc1tklj0005800bqutu8o35",
+      "cmvc1tklk000u800blk9sl0h6",
+      "cmvc1tklk000k800bhz8l6rqt",
+      "cmvc1tklj0007800bj6les1jt",
+      "cmvc1tklk000x800bpyfarzia",
+      "cmvc1tklj0003800b6g2lbtb4",
+      "cmvc1tklk000n800bd490hbyg"
+    ]
+  },
+  {
+    "id": "submit failure preserves saved attempt and exposes retry",
+    "status": "PASS"
+  },
+  {
+    "id": "score/stars/reward run 0",
+    "status": "PASS",
+    "score": 70,
+    "stars": 2,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmvc21x0i004hwxp8p2xn3fy4": "FALSE",
+      "cmvc21x0i004iwxp8eigxjxq9": "FALSE",
+      "cmvc21x0i004jwxp8d54fecbi": "NOT_GIVEN",
+      "cmvc21x0i004kwxp8ny8eku2s": "TRUE",
+      "cmvc21x0i004lwxp8prmpwz99": "FALSE",
+      "cmvc21x0i004mwxp8b3ca917z": "TRUE",
+      "cmvc21x0i004nwxp8qdcixhze": "NOT_GIVEN",
+      "cmvc21x0i004owxp8aq845n3g": "FALSE",
+      "cmvc21x0i004pwxp898u3bb0m": "NOT_GIVEN",
+      "cmvc21x0i004qwxp8woift655": "TRUE"
+    }
+  },
+  {
+    "id": "review all ten questions and reload 70",
+    "status": "PASS"
+  },
+  {
+    "id": "quota / enum mapping / active privacy cmvc22cgy0058wxp8fcrt7wfn",
+    "status": "PASS",
+    "counts": {
+      "EASY": 1,
+      "MEDIUM": 3,
+      "HARD": 6
+    },
+    "questionIds": [
+      "cmvc1tklk000g800bf0sjrtn6",
+      "cmvc1tklk0012800bivdfl3s8",
+      "cmvc1tklj000c800b2k6z0xd3",
+      "cmvc1tklj0002800bw4lztbzk",
+      "cmvc1tklk0013800bn420ynd4",
+      "cmvc1tklk000o800bqkugtgxf",
+      "cmvc1tklk000w800bkehln0px",
+      "cmvc1tklj0008800bgi5sksse",
+      "cmvc1tklk000j800beq81zfem",
+      "cmvc1tklk0014800b50imch04"
+    ]
+  },
+  {
+    "id": "score/stars/reward run 1",
+    "status": "PASS",
+    "score": 80,
+    "stars": 2,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmvc22cgy005awxp8q5mowmeq": "NOT_GIVEN",
+      "cmvc22cgy005bwxp8ya5vckw1": "TRUE",
+      "cmvc22cgy005cwxp87kfzxdsw": "FALSE",
+      "cmvc22cgy005dwxp815vlkcso": "FALSE",
+      "cmvc22cgy005ewxp8hi8d6pop": "FALSE",
+      "cmvc22cgy005fwxp8ed46z6vz": "FALSE",
+      "cmvc22cgy005gwxp8b1rozpfc": "TRUE",
+      "cmvc22cgy005hwxp8wdhhnkt7": "TRUE",
+      "cmvc22cgy005iwxp8lgrny3yc": "NOT_GIVEN",
+      "cmvc22cgz005jwxp8nxlq9mr3": "NOT_GIVEN"
+    }
+  },
+  {
+    "id": "quota / enum mapping / active privacy cmvc22qsu0061wxp8vsvi3nn3",
+    "status": "PASS",
+    "counts": {
+      "EASY": 1,
+      "MEDIUM": 3,
+      "HARD": 6
+    },
+    "questionIds": [
+      "cmvc1tklk000m800b5i1egckc",
+      "cmvc1tkli0001800bm9khc8lu",
+      "cmvc1tklj000d800b60o61n79",
+      "cmvc1tklk000p800b0zukwif2",
+      "cmvc1tklj0009800bfyg1xf8t",
+      "cmvc1tklk000s800bcheqw9qh",
+      "cmvc1tklk000r800bew94vh1v",
+      "cmvc1tklj0006800bjln15ent",
+      "cmvc1tklk000q800bfx3oo5c7",
+      "cmvc1tklk000z800bto32ylql"
+    ]
+  },
+  {
+    "id": "score/stars/reward run 2",
+    "status": "PASS",
+    "score": 90,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "NOT_PERFECT",
+    "correctAnswers": {
+      "cmvc22qsu0063wxp8fhpfx6g7": "NOT_GIVEN",
+      "cmvc22qsu0064wxp81myub2we": "TRUE",
+      "cmvc22qsu0065wxp8ykgycal2": "NOT_GIVEN",
+      "cmvc22qsu0066wxp8wulnxpjx": "NOT_GIVEN",
+      "cmvc22qsu0067wxp8veiv1auk": "FALSE",
+      "cmvc22qsu0068wxp8aunf0ca4": "NOT_GIVEN",
+      "cmvc22qsu0069wxp83dmndu4q": "FALSE",
+      "cmvc22qsu006awxp8xh006t3o": "FALSE",
+      "cmvc22qsu006bwxp8qjivm8lj": "TRUE",
+      "cmvc22qsu006cwxp8c2357g40": "TRUE"
+    }
+  },
+  {
+    "id": "quota / enum mapping / active privacy cmvc234fu006uwxp87v78tndk",
+    "status": "PASS",
+    "counts": {
+      "EASY": 1,
+      "MEDIUM": 3,
+      "HARD": 6
+    },
+    "questionIds": [
+      "cmvc1tklk000t800b0u7wyh7b",
+      "cmvc1tklj000a800bdlj4gasx",
+      "cmvc1tklj000f800b2dovp0om",
+      "cmvc1tklk000u800blk9sl0h6",
+      "cmvc1tklk000l800bz3zze2kj",
+      "cmvc1tklk000h800bwyfrvie4",
+      "cmvc1tklj000b800b1khvqire",
+      "cmvc1tklk000i800b3mn4lvq9",
+      "cmvc1tklk0010800b0zhsus4x",
+      "cmvc1tklj0003800b6g2lbtb4"
+    ]
+  },
+  {
+    "id": "lost final-submit response is recoverable without new reward",
+    "status": "PASS"
+  },
+  {
+    "id": "score/stars/reward run 3",
+    "status": "PASS",
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 40,
+    "coinReason": "FIRST_PERFECT",
+    "correctAnswers": {
+      "cmvc234fu006wwxp82funawqa": "TRUE",
+      "cmvc234fu006xwxp8n983xhby": "NOT_GIVEN",
+      "cmvc234fu006ywxp8sgo9c1v0": "FALSE",
+      "cmvc234fu006zwxp8pbzxh6aa": "FALSE",
+      "cmvc234fu0070wxp8jhrfike9": "FALSE",
+      "cmvc234fu0071wxp81mjo7ome": "TRUE",
+      "cmvc234fu0072wxp8dw0s77xm": "TRUE",
+      "cmvc234fu0073wxp8dk47menn": "FALSE",
+      "cmvc234fu0074wxp81soxhqo9": "FALSE",
+      "cmvc234fu0075wxp8yqxtg8ii": "NOT_GIVEN"
+    }
+  },
+  {
+    "id": "review all ten questions and reload 100",
+    "status": "PASS"
+  },
+  {
+    "id": "quota / enum mapping / active privacy cmvc23jnn007qwxp8prqe88d4",
+    "status": "PASS",
+    "counts": {
+      "EASY": 1,
+      "MEDIUM": 3,
+      "HARD": 6
+    },
+    "questionIds": [
+      "cmvc1tklk000o800bqkugtgxf",
+      "cmvc1tklk0013800bn420ynd4",
+      "cmvc1tklj0007800bj6les1jt",
+      "cmvc1tklk000v800br53x3gh3",
+      "cmvc1tklj0004800b2afloq6l",
+      "cmvc1tklj000e800btbkkpd5f",
+      "cmvc1tklk0012800bivdfl3s8",
+      "cmvc1tklk000k800bhz8l6rqt",
+      "cmvc1tklk0014800b50imch04",
+      "cmvc1tklj000c800b2k6z0xd3"
+    ]
+  },
+  {
+    "id": "score/stars/reward run 4",
+    "status": "PASS",
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED",
+    "correctAnswers": {
+      "cmvc23jnn007swxp8ql1ptcyp": "FALSE",
+      "cmvc23jnn007twxp8hwduhvo1": "FALSE",
+      "cmvc23jnn007uwxp8e98o95xm": "NOT_GIVEN",
+      "cmvc23jnn007vwxp8ejjcxsb4": "NOT_GIVEN",
+      "cmvc23jnn007wwxp8kvv34xf6": "TRUE",
+      "cmvc23jnn007xwxp8pw89wf5d": "TRUE",
+      "cmvc23jno007ywxp8milgjje5": "TRUE",
+      "cmvc23jno007zwxp8s42cur6x": "TRUE",
+      "cmvc23jno0080wxp8uvplqqoj": "NOT_GIVEN",
+      "cmvc23jno0081wxp885a7uj38": "FALSE"
+    }
+  },
+  {
+    "id": "review all ten questions and reload 100",
+    "status": "PASS"
+  },
+  {
+    "id": "Level 5 first perfect +40 exactly once; balance 75 -> 115; pass at 70 opens separate Boss",
+    "status": "PASS"
+  },
+  {
+    "id": "logout clears all shared draft namespaces",
+    "status": "PASS"
+  },
+  {
+    "id": "login resumes server attempt without logged-out local draft",
+    "status": "PASS"
+  }
+]

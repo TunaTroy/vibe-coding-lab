@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "test": "node --test src/components/quiz/answerReview.test.js src/components/coinOutcomeRender.test.js src/services/coinReason.test.js src/services/matchingDrafts.test.js src/services/clozeDrafts.test.js src/services/authDraftLifecycle.test.js",
+    "test": "node --test src/components/quiz/answerReview.test.js src/components/coinOutcomeRender.test.js src/services/coinReason.test.js src/services/matchingDrafts.test.js src/services/clozeDrafts.test.js src/services/trueFalseDrafts.test.js src/services/authDraftLifecycle.test.js",
     "test:matching": "node scripts/test-matching-interaction.cjs",
     "preview": "vite preview --host 0.0.0.0"
   },

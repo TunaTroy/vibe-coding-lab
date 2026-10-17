@@ -1,0 +1,94 @@
+{
+  "status": "PASS_FOR_IMPLEMENTATION_NOT_PUBLICATION",
+  "backend": {
+    "suites": 31,
+    "passed": 346
+  },
+  "frontend": {
+    "unitPassed": 25,
+    "componentChecks": {
+      "TFNG": 11,
+      "Cloze": 14,
+      "Matching": 14
+    },
+    "build": "PASS"
+  },
+  "browser": {
+    "checks": 43,
+    "failed": 0,
+    "frontend": "http://localhost:4295",
+    "backend": "http://localhost:4215",
+    "normalEvidence": "C:\\Users\\AD\\Documents\\vibe-coding-lab\\test-results\\level5-implementation\\20261017\\browser-20261017070651215",
+    "bossPrivacyEvidence": "C:\\Users\\AD\\Documents\\vibe-coding-lab\\test-results\\level5-implementation\\20261017\\boss-privacy-1792221100150"
+  },
+  "content": {
+    "status": "PASS",
+    "scope": "Structural validation only; no automated linguistic/editorial approval",
+    "sha256": "2cdd4ba0c711deec847d97427c44d2b00ed05dd83678e567578ec38c88947011",
+    "records": 40,
+    "tiers": [
+      {
+        "tier": "EASY",
+        "count": 4,
+        "quota": 1,
+        "wordsMin": 12,
+        "wordsMax": 17,
+        "labels": {
+          "TRUE": 2,
+          "FALSE": 1,
+          "NOT_GIVEN": 1
+        }
+      },
+      {
+        "tier": "MEDIUM",
+        "count": 12,
+        "quota": 3,
+        "wordsMin": 19,
+        "wordsMax": 26,
+        "labels": {
+          "TRUE": 4,
+          "FALSE": 4,
+          "NOT_GIVEN": 4
+        }
+      },
+      {
+        "tier": "HARD",
+        "count": 24,
+        "quota": 6,
+        "wordsMin": 27,
+        "wordsMax": 38,
+        "labels": {
+          "TRUE": 8,
+          "FALSE": 8,
+          "NOT_GIVEN": 8
+        }
+      }
+    ],
+    "allUnpublished": true,
+    "allAwaitUserApproval": true,
+    "proposedDistribution": true,
+    "sourceAnswersAreSingleEnums": true
+  },
+  "sourceDatabase": {
+    "database": "todo_app",
+    "schema": "public",
+    "address": "::1/128",
+    "port": 5432,
+    "oid": "16388"
+  },
+  "sourceAll16TablesUnchanged": true,
+  "originalCloneRowsUnchanged": true,
+  "publication": "BLOCKED_PENDING_USER_CONTENT_APPROVAL",
+  "privacyScan": {
+    "credentialHits": 0,
+    "jwtHits": 0
+  },
+  "sourceManifestCount": 172,
+  "notTested": [
+    "Independent editorial acceptance",
+    "Learner difficulty calibration",
+    "Physical touch device / screen reader",
+    "Google OAuth",
+    "Production deployment"
+  ]
+}

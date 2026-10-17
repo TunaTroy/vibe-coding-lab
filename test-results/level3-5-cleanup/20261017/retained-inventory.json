@@ -1,0 +1,52 @@
+{
+  "test-results/level3-browser-uat": {
+    "beforeAndAfterFiles": 147,
+    "beforeAndAfterBytes": 35470602,
+    "deleted": 0
+  },
+  "test-results/level3-ux-regression": {
+    "beforeAndAfterFiles": 134,
+    "beforeAndAfterBytes": 31886835,
+    "deleted": 0
+  },
+  "test-results/level4-fix-regression": {
+    "beforeAndAfterFiles": 85,
+    "beforeAndAfterBytes": 18462023,
+    "deleted": 0
+  },
+  "test-results/level4-technical-readiness": {
+    "beforeAndAfterFiles": 23,
+    "beforeAndAfterBytes": 1759868,
+    "deleted": 0
+  },
+  "test-results/level5-implementation": {
+    "beforeAndAfterFiles": 232,
+    "beforeAndAfterBytes": 19746787,
+    "deleted": 0
+  },
+  "test-results/level5-editorial-revision": {
+    "beforeAndAfterFiles": 10,
+    "beforeAndAfterBytes": 184082,
+    "deleted": 0
+  },
+  "docs/qa/level4-technical-readiness-artifacts": {
+    "beforeAndAfterFiles": 254,
+    "beforeAndAfterBytes": 14831410,
+    "deleted": 0
+  },
+  "docs/qa/level4-independent-review-artifacts": {
+    "beforeAndAfterFiles": 3,
+    "beforeAndAfterBytes": 28477,
+    "deleted": 0
+  },
+  ".local-backups/level4-publication-20261017": {
+    "beforeAndAfterFiles": 29,
+    "beforeAndAfterBytes": 5146723,
+    "deleted": 0
+  },
+  ".local-backups/level5-publication-20261017": {
+    "beforeAndAfterFiles": 22,
+    "beforeAndAfterBytes": 3553134,
+    "deleted": 0
+  }
+}

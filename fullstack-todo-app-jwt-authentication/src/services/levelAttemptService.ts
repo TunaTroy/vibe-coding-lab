@@ -78,6 +78,12 @@ const shuffledIndices = (length: number) => {
 export function snapshotQuestion(question: Pick<Question, 'type' | 'payload' | 'correctAnswer'>): {
   payload: Prisma.InputJsonValue; correctAnswer: Prisma.InputJsonValue;
 } {
+  if (question.type === 'TRUE_FALSE_NOT_GIVEN') {
+    if (!validAnswer(question.type, question.payload, question.correctAnswer)) throw new LevelAttemptError(409, 'True/False/Not Given question is invalid.');
+    const p = question.payload as { passage: string; statement: string };
+    const explanation = snapshotExplanation(question.payload);
+    return { payload: { passage: p.passage, statement: p.statement, ...(explanation ? { explanation } : {}) }, correctAnswer: question.correctAnswer as string };
+  }
   if (question.type === 'FILL_BLANK' && hasFillBlankPolicy(question.payload) &&
     !validFillBlankPolicy(question.payload, question.correctAnswer)) {
     throw new LevelAttemptError(409, 'Fill blank grading policy is invalid.');
@@ -151,7 +157,9 @@ function validAnswer(type: QuestionType, payload: Prisma.JsonValue, answer: unkn
     case 'FILL_BLANK': return typeof answer === 'string' && answer.trim().length > 0 && answer.length <= 200;
     case 'MATCHING': return Array.isArray(p.left) && Array.isArray(p.right) && Array.isArray(answer) && answer.length === p.left.length && answer.every(n => index(n, (p.right as unknown[]).length));
     case 'CLOZE': return Array.isArray(p.segments) && Array.isArray(p.bank) && Array.isArray(answer) && answer.length === p.segments.length - 1 && new Set(answer).size === answer.length && answer.every(n => index(n, (p.bank as unknown[]).length));
-    case 'TRUE_FALSE_NOT_GIVEN': return answer === 'TRUE' || answer === 'FALSE' || answer === 'NOT_GIVEN';
+    case 'TRUE_FALSE_NOT_GIVEN': return typeof p.passage === 'string' && !!p.passage.trim()
+      && typeof p.statement === 'string' && !!p.statement.trim()
+      && (answer === 'TRUE' || answer === 'FALSE' || answer === 'NOT_GIVEN');
   }
 }
 

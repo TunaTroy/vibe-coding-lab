@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checkedRelativeLinks": 70,
+  "errors": [],
+  "archiveLinksExcluded": "Original archive files retain their old relative links to preserve exact bytes."
+}

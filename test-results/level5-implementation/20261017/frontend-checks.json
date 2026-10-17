@@ -1,0 +1,27 @@
+[
+  {
+    "name": "frontend-unit",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "name": "frontend-build",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "name": "true-false-component",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "name": "cloze-component",
+    "status": "PASS",
+    "exitCode": 0
+  },
+  {
+    "name": "matching-component",
+    "status": "PASS",
+    "exitCode": 0
+  }
+]

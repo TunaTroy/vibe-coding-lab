@@ -1,0 +1,234 @@
+[
+  {
+    "code": "PS-L5-E04",
+    "fields": [
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-M10",
+    "fields": [
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H01",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H02",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H03",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H04",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H06",
+    "fields": [
+      "payload.passage",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H07",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H08",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H09",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H10",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H11",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H12",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H13",
+    "fields": [
+      "payload.passage",
+      "payload.explanation",
+      "payload.metadata.title",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H14",
+    "fields": [
+      "payload.metadata.title"
+    ]
+  },
+  {
+    "code": "PS-L5-H15",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H16",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H17",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H18",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H19",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H20",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H21",
+    "fields": [
+      "payload.passage",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H22",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  },
+  {
+    "code": "PS-L5-H23",
+    "fields": [
+      "payload.statement"
+    ]
+  },
+  {
+    "code": "PS-L5-H24",
+    "fields": [
+      "payload.passage",
+      "payload.statement",
+      "payload.explanation",
+      "payload.metadata.grammarSkill",
+      "payload.metadata.evidence"
+    ]
+  }
+]

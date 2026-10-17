@@ -148,7 +148,7 @@ Năm lượt Level 4 hoàn thành có điểm **90, 70, 80, 100, 100**. QA chín
 
 Không có React/page exception hoặc backend HTTP 5xx trong các pha cuối. Các 401/403/404/409/410 là tình huống âm được chủ động kiểm tra. Network abort là fault injection có chủ ý. Có external failure ở Google GSI button; password login vẫn hoạt động. **Google OAuth NOT TESTED**, không tính là PASS.
 
-Trace gốc, backup và password QA nằm trong `.local-backups` được Git ignore. Trace chia sẻ đã loại cookie/auth/token/password; quét password/JWT trên toàn bộ artifact và ZIP không có hit. [Sanitization](../../test-results/level4-fix-regression/20261013/trace-sanitization.json), [privacy scan](../../test-results/level4-fix-regression/20261013/artifact-privacy-scan.json). Giữ một frame thật mỗi giây/trang, vẫn giữ các action/DOM/network events. Không dựng hoặc sửa ảnh để tạo kết quả pass.
+Backup và password QA nằm trong `.local-backups` được Git ignore. Trace gốc đã được xóa ngày 17/10/2026 sau khi đối chiếu với bản sanitized giữ lại; xem [báo cáo dọn file](present-simple-level3-5-cleanup-report.md). Trace chia sẻ đã loại cookie/auth/token/password; quét password/JWT trên toàn bộ artifact và ZIP không có hit. [Sanitization](../../test-results/level4-fix-regression/20261013/trace-sanitization.json), [privacy scan](../../test-results/level4-fix-regression/20261013/artifact-privacy-scan.json). Giữ một frame thật mỗi giây/trang, vẫn giữ các action/DOM/network events. Không dựng hoặc sửa ảnh để tạo kết quả pass.
 
 ## 8. Giới hạn và kết luận
 

@@ -1,0 +1,11 @@
+{
+  "protectedFilesUnchanged": 228,
+  "deletedFilesAbsent": 17,
+  "retainedTraceHashesUnchanged": 17,
+  "documentLinksChecked": 199,
+  "missingLinks": [],
+  "databaseConnections": 0,
+  "buildAndGameplay": "NOT RUN: no application or build-input changes",
+  "deletedOriginalBytes": 1435236392,
+  "gitDiffCheck": "PASS (line-ending warnings only)"
+}

@@ -1,0 +1,36 @@
+{
+  "purpose": "Pre-edit originals, not new approval",
+  "capturedAt": "2026-10-17T07:38:33.038852+00:00",
+  "files": [
+    {
+      "source": "docs/curriculum/present-simple-level5-draft.json",
+      "archive": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-draft.json",
+      "sha256": "2cdd4ba0c711deec847d97427c44d2b00ed05dd83678e567578ec38c88947011",
+      "bytes": 44336
+    },
+    {
+      "source": "docs/curriculum/present-simple-level5-review.md",
+      "archive": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-review.md",
+      "sha256": "5ca4b6d80f9e12b2ae5cf54bb59693ff96e96cb628a3424a59f23763a6ae27b5",
+      "bytes": 39870
+    },
+    {
+      "source": "docs/curriculum/present-simple-level5-coverage.md",
+      "archive": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-coverage.md",
+      "sha256": "29398322d0d147553113a8abe0289606b25ac3e31f547ebeba7f0b8eb2d664e7",
+      "bytes": 4231
+    },
+    {
+      "source": "docs/curriculum/present-simple-level5-design.md",
+      "archive": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-design.md",
+      "sha256": "6257223900e717d23a31be0db26298f695a627c864a80f40a68b412af64d6aff",
+      "bytes": 6565
+    },
+    {
+      "source": "docs/qa/present-simple-level5-implementation-report.md",
+      "archive": "docs/curriculum/archive/level5-before-editorial-20261017/present-simple-level5-implementation-report.md",
+      "sha256": "18e4778f3d598a39d4123b45cd2661d18d92dce0ceec40614d3d4dc2318fdc71",
+      "bytes": 14595
+    }
+  ]
+}

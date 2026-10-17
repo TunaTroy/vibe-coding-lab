@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "database": "todo_app_coin_test_20261017070156565",
+    "schema": "public",
+    "address": "::1/128",
+    "port": 5432,
+    "oid": "32275"
+  },
+  "freshSchemaOnlyRestore": true,
+  "exitCode": 0
+}

@@ -1,0 +1,35 @@
+const fs = require('fs'), path = require('path'), { spawnSync } = require('child_process'), { pathToFileURL } = require('url'), { buildSync } = require('esbuild');
+const frontend = path.resolve(__dirname, '..'), out = path.resolve(frontend, '../test-results/level5-implementation/20261017');
+const source = String.raw`
+import React from 'react'; import {createRoot} from 'react-dom/client'; import {flushSync} from 'react-dom';
+import Question from './src/components/quiz/type/TrueFalseNotGivenQuestion.jsx';
+const root=createRoot(document.getElementById('root')), el=document.getElementById('root'), checks=[];
+const q={id:'q',prompt:'Read',type:'TRUE_FALSE_NOT_GIVEN',payload:{passage:'She walks.',statement:'She runs.'}};
+let saves=[],drafts=[],release;const assert=(v,m)=>{if(!v)throw Error(m);};
+const render=p=>flushSync(()=>root.render(p)),click=b=>flushSync(()=>b.click());
+const option=v=>el.querySelector('[data-true-false-option="'+v+'"]');
+const confirm=()=>[...el.querySelectorAll('button')].find(b=>['Chốt đáp án','Thử lưu lại'].includes(b.textContent));
+const mount=(props={})=>{render(null);saves=[];drafts=[];render(<Question question={q} onSelect={v=>{saves.push(v);return true;}} trueFalseInteraction={{onDraftChange:v=>drafts.push(v)}} {...props}/>);};
+const check=(name,fn)=>{fn();checks.push(name);};const tick=()=>new Promise(r=>setTimeout(r,0));
+(async()=>{try{
+check('selection and replacement stay editable without saving',()=>{mount();click(option('TRUE'));click(option('FALSE'));assert(saves.length===0,'Auto save');assert(option('FALSE').getAttribute('aria-pressed')==='true','Not changed');assert(drafts.at(-1)==='FALSE','Draft missing');});
+check('clear resets draft and disables confirmation',()=>{click([...el.querySelectorAll('button')].find(b=>b.textContent==='Bỏ lựa chọn'));assert(confirm().disabled,'Empty confirm');assert(drafts.at(-1)===null,'Not cleared');});
+check('restored scalar draft is visible and editable',()=>{mount({trueFalseInteraction:{initialDraft:'NOT_GIVEN'}});assert(option('NOT_GIVEN').getAttribute('aria-pressed')==='true'&&!option('NOT_GIVEN').disabled,'Draft missing');});
+check('server confirmed answer wins over contradictory draft',()=>{mount({selected:'TRUE',locked:true,trueFalseInteraction:{initialDraft:'FALSE'}});assert(option('TRUE').getAttribute('aria-pressed')==='true'&&option('TRUE').disabled,'Server not authoritative');assert(!confirm(),'Still confirmation');});
+check('explicit pending confirmation guards rapid double clicks',()=>{mount({onSelect:v=>{saves.push(v);return new Promise(r=>release=r);}});click(option('FALSE'));flushSync(()=>{confirm().click();const b=confirm();if(b)b.click();});assert(saves.length===1,'Double save');assert(option('FALSE').disabled&&el.textContent.includes('Đang lưu đáp án...'),'No pending');});
+release(false);await tick();await tick();
+check('failed save preserves selection and supports direct retry',()=>{assert(confirm().textContent==='Thử lưu lại','Missing retry');assert(option('FALSE').getAttribute('aria-pressed')==='true'&&!option('FALSE').disabled,'Lost selection');});
+check('Boss uses parent draft and only Boss confirmation',()=>{mount({draftMode:true,selected:'FALSE',onSelect:v=>drafts.push(v)});click(option('NOT_GIVEN'));assert(drafts.at(-1)==='NOT_GIVEN','Boss callback');assert(!confirm(),'Duplicate Boss confirm');assert(option('FALSE').getAttribute('aria-pressed')==='true','Parent lost control');});
+check('Boss server feedback still marks the correct enum',()=>{mount({draftMode:true,selected:'TRUE',locked:true,feedback:{correctAnswer:'FALSE',isCorrect:false}});assert(option('FALSE').dataset.answerResult==='correct','Missing correct feedback');assert(option('TRUE').dataset.answerResult==='incorrect','Missing incorrect feedback');});
+check('instructions distinguish contradiction from missing information and saving from grading',()=>{mount();assert(el.textContent.includes('chưa đủ thông tin')&&el.textContent.includes('Chốt để lưu; nộp đủ 10 câu'),'Missing instructions');});
+check('storage failure is visible without blocking selection',()=>{mount({trueFalseInteraction:{storageWarning:true}});assert(el.textContent.includes('Không thể lưu nháp'),'No warning');click(option('TRUE'));assert(!confirm().disabled,'Blocked interaction');});
+check('private source metadata is never rendered',()=>{mount({question:{...q,correctAnswer:'PRIVATE',payload:{...q.payload,explanation:'PRIVATE',metadata:{secret:'PRIVATE'}}}});assert(!el.textContent.includes('PRIVATE'),'Private source rendered');});
+document.body.dataset.result='PASS';document.body.dataset.count=checks.length;document.getElementById('results').textContent=JSON.stringify(checks);
+}catch(e){document.body.dataset.result='FAIL';document.getElementById('results').textContent=e.stack;}})();`;
+fs.mkdirSync(out, { recursive: true });
+const bundle = buildSync({ stdin: { contents: source, resolveDir: frontend, loader: 'jsx' }, bundle: true, write: false, format: 'iife', jsx: 'automatic' }).outputFiles[0].text;
+const file = path.join(out, 'true-false-components.html'); fs.writeFileSync(file, '<!doctype html><meta charset="utf-8"><div id="root"></div><pre id="results"></pre><script>' + bundle + '</script>');
+const r = spawnSync('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless', '--no-sandbox', '--disable-gpu', '--virtual-time-budget=3000', '--dump-dom', pathToFileURL(file).href], { encoding: 'utf8', windowsHide: true, maxBuffer: 12 * 1024 * 1024 });
+const passed = r.stdout.includes('data-result="PASS"'), checks = r.stdout.match(/<pre id="results">([\s\S]*?)<\/pre>/)?.[1];
+fs.writeFileSync(path.join(out, 'true-false-components.json'), JSON.stringify({ status: passed ? 'PASS' : 'FAIL', checks }, null, 2));
+if (!passed) throw Error(checks || r.stderr); console.log('PASS Chrome TFNG component: ' + r.stdout.match(/data-count="(\d+)"/)[1] + ' checks.');

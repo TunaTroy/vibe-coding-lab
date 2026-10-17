@@ -1,0 +1,1117 @@
+{
+  "events": [
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaderboard/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaderboard/"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmt78ayzk00038jkj21e8qsxi/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmt78ayzk00038jkj21e8qsxi/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc1zzhy0005wxp8aq7to6ml"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj2h0001wmnkkck81474/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj2h0001wmnkkck81474/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc20d42000zwxp8174o150a"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj2x000dwmnk8p2svrja/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc20k1l001twxp8wqp5hogt"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj37000pwmnk7m2wxvux/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj37000pwmnk7m2wxvux/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc210vu002nwxp8tfkucx76"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21gvj003hwxp8ku1qrlsm"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/submit"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc21x0h004fwxp8haa13ctl"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc22cgy0058wxp8fcrt7wfn"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc22qsu0061wxp8vsvi3nn3"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/submit"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc234fu006uwxp87v78tndk"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/answers"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4/submit"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/cmvc23jnn007qwxp8prqe88d4"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/logout"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaderboard/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/"
+    },
+    {
+      "method": "GET",
+      "path": "/api/leaderboard/"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "GET",
+      "path": "/api/tenses/cmt78ayze00018jkjsjm3u4j9/journey"
+    },
+    {
+      "method": "GET",
+      "path": "/api/levels/attempts/completed/cmt78ayze00018jkjsjm3u4j9"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/levels/cmtejaj3c0011wmnkk0m9e5p1/attempts"
+    }
+  ],
+  "pageErrors": []
+}

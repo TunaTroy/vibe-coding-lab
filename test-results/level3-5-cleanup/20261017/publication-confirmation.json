@@ -1,0 +1,17 @@
+{
+  "basis": "Existing publication receipt; no database connection or write in cleanup",
+  "publishedAt": "2026-10-17T08:06:11.897Z",
+  "sourceSha256": "54c39bcf705538e5df00dcf37807c1d032a973a14099fe9ff8aef6d80368c14b",
+  "receiptSha256": "869c34eb60c52a3912daaccfc3cdd692f5278c458070c4ce0bd2d5d4e22c72d7",
+  "exactContentMatches": 40,
+  "difficulty": {
+    "EASY": 4,
+    "MEDIUM": 12,
+    "HARD": 24
+  },
+  "answers": {
+    "TRUE": 14,
+    "FALSE": 13,
+    "NOT_GIVEN": 13
+  }
+}

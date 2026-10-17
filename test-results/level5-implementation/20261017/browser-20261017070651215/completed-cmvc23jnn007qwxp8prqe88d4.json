@@ -1,0 +1,204 @@
+{
+  "id": "cmvc23jnn007qwxp8prqe88d4",
+  "status": "COMPLETED",
+  "teachingFallback": false,
+  "level": {
+    "id": "cmtejaj3c0011wmnkk0m9e5p1",
+    "tenseId": "cmt78ayze00018jkjsjm3u4j9",
+    "order": 5,
+    "name": "Đúng / Sai / Không Đề Cập",
+    "passScore": 70,
+    "coinReward": 40
+  },
+  "questions": [
+    {
+      "id": "cmvc23jnn007swxp8ql1ptcyp",
+      "questionId": "cmvc1tklk000o800bqkugtgxf",
+      "position": 1,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My cousins share a house but practise in different rooms. Leo plays the violin in the front room. His sister Eva practises the flute in the back room. Eva never plays the violin.",
+        "statement": "Eva practises the violin in the front room."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Người chơi violin ở phòng trước là Leo. Thông tin Eva never plays the violin bác bỏ trực tiếp nhận định về Eva."
+      }
+    },
+    {
+      "id": "cmvc23jnn007twxp8hwduhvo1",
+      "questionId": "cmvc1tklk0013800bn420ynd4",
+      "position": 2,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Mia usually goes shopping with her father on Saturdays. On the first Saturday of each month, her father shops alone and Mia stays at home. This is their regular monthly routine.",
+        "statement": "Mia goes shopping with her father on every Saturday of the month."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Thứ Bảy đầu tháng là ngoại lệ được nêu rõ: bố đi một mình, Mia ở nhà. Vì vậy every Saturday là khẳng định quá rộng."
+      }
+    },
+    {
+      "id": "cmvc23jnn007uwxp8e98o95xm",
+      "questionId": "cmvc1tklj0007800bj6les1jt",
+      "position": 3,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My aunt is a doctor. She leaves home at seven every morning and comes home at six. She enjoys her work.",
+        "statement": "My aunt works in a hospital."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Nghề bác sĩ không tự chứng minh nơi làm việc là bệnh viện. Đoạn văn không nói nơi cô làm việc."
+      }
+    },
+    {
+      "id": "cmvc23jnn007vwxp8ejjcxsb4",
+      "questionId": "cmvc1tklk000v800br53x3gh3",
+      "position": 4,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Every Thursday, Omar plays chess with his neighbour. They take turns with the white pieces and keep their scores in a notebook. After each game, they discuss one difficult move.",
+        "statement": "Omar wins more games than his neighbour."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Có ghi kết quả không có nghĩa người đọc biết kết quả. Đoạn văn không cho số trận thắng hoặc so sánh thành tích."
+      }
+    },
+    {
+      "id": "cmvc23jnn007wwxp8kvv34xf6",
+      "questionId": "cmvc1tklj0004800b2afloq6l",
+      "position": 5,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our English class starts at eight o'clock. The teacher opens the classroom at a quarter to eight.",
+        "statement": "The teacher opens the classroom before the English class starts."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "A quarter to eight là 7 giờ 45, sớm hơn 8 giờ. Vì vậy thầy/cô mở phòng trước khi lớp bắt đầu."
+      }
+    },
+    {
+      "id": "cmvc23jnn007xwxp8pw89wf5d",
+      "questionId": "cmvc1tklj000e800btbkkpd5f",
+      "position": 6,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "The school dining room is noisy at lunchtime. Minh usually eats in the garden instead. The garden is quiet and has two long benches.",
+        "statement": "Minh usually has lunch in a quiet place."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Minh thường ăn ở khu vườn, và khu vườn được mô tả là yên tĩnh. Nhận định nối hai thông tin trực tiếp."
+      }
+    },
+    {
+      "id": "cmvc23jno007ywxp8milgjje5",
+      "questionId": "cmvc1tklk0012800bivdfl3s8",
+      "position": 7,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Who checks the lunch list each day? Mr Long does. He counts the names before the cook prepares the meals. If a pupil is absent, Mr Long tells the cook before cooking begins.",
+        "statement": "Mr Long tells the cook about absent pupils before cooking begins."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "Mr Long báo người vắng trước khi nấu, và kiểm đếm trước khi đầu bếp chuẩn bị. Nhận định giữ đúng người nhận và thứ tự thời gian."
+      }
+    },
+    {
+      "id": "cmvc23jno007zwxp8s42cur6x",
+      "questionId": "cmvc1tklk000k800bhz8l6rqt",
+      "position": 8,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "My grandparents share a small garden. Grandma grows beans, and Grandpa grows tomatoes. They both water the plants before breakfast. Their neighbour lends them a hose, but he does not work in their garden.",
+        "statement": "Both of my grandparents water the plants before breakfast."
+      },
+      "answer": "TRUE",
+      "review": {
+        "correctAnswer": "TRUE",
+        "isCorrect": true,
+        "explanation": "They both quay lại hai người là Grandma và Grandpa. Việc người hàng xóm cho mượn vòi không thay đổi chủ thể tưới cây."
+      }
+    },
+    {
+      "id": "cmvc23jno0080wxp8uvplqqoj",
+      "questionId": "cmvc1tklk0014800b50imch04",
+      "position": 9,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Three friends keep their gardening notes in one notebook. Binh writes about the tomatoes, Cam records the beans, and Diep draws the flowers. They read all the notes together at the end of each week.",
+        "statement": "Binh likes tomatoes more than beans."
+      },
+      "answer": "NOT_GIVEN",
+      "review": {
+        "correctAnswer": "NOT_GIVEN",
+        "isCorrect": true,
+        "explanation": "Nhiệm vụ ghi chép không xác định món hoặc cây ưa thích. Không có thông tin so sánh sở thích của Binh đối với cà chua và đậu."
+      }
+    },
+    {
+      "id": "cmvc23jno0081wxp885a7uj38",
+      "questionId": "cmvc1tklj000c800b2k6z0xd3",
+      "position": 10,
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "prompt": "Đọc đoạn văn và đánh giá nhận định chỉ dựa vào thông tin trong bài.",
+      "payload": {
+        "passage": "Our art club has twelve paintbrushes. Six are large and six are small. All twelve paintbrushes stay in the club cupboard.",
+        "statement": "The art club has only six paintbrushes in total."
+      },
+      "answer": "FALSE",
+      "review": {
+        "correctAnswer": "FALSE",
+        "isCorrect": true,
+        "explanation": "Sáu là số cọ lớn hoặc số cọ nhỏ; tổng được nêu rõ là mười hai. Nhận định nhầm một nhóm với toàn bộ."
+      }
+    }
+  ],
+  "result": {
+    "score": 100,
+    "stars": 3,
+    "passed": true,
+    "coinAwarded": 0,
+    "coinReason": "ALREADY_CLAIMED",
+    "correctAnswers": {
+      "cmvc23jnn007swxp8ql1ptcyp": "FALSE",
+      "cmvc23jnn007twxp8hwduhvo1": "FALSE",
+      "cmvc23jnn007uwxp8e98o95xm": "NOT_GIVEN",
+      "cmvc23jnn007vwxp8ejjcxsb4": "NOT_GIVEN",
+      "cmvc23jnn007wwxp8kvv34xf6": "TRUE",
+      "cmvc23jnn007xwxp8pw89wf5d": "TRUE",
+      "cmvc23jno007ywxp8milgjje5": "TRUE",
+      "cmvc23jno007zwxp8s42cur6x": "TRUE",
+      "cmvc23jno0080wxp8uvplqqoj": "NOT_GIVEN",
+      "cmvc23jno0081wxp885a7uj38": "FALSE"
+    }
+  }
+}
