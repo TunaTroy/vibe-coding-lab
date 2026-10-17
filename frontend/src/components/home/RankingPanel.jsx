@@ -7,7 +7,7 @@ import Card from "../ui/Card";
 export default function RankingPanel({ players }) {
   return (
     <Card className="p-4">
-      <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-gold-deep mb-4 flex items-center gap-2">
+      <h3 className="text-sm font-bold text-accent mb-4 flex items-center gap-2">
         🏆 Bảng Xếp Hạng Tổng
       </h3>
 
@@ -17,30 +17,30 @@ export default function RankingPanel({ players }) {
             key={player.rank}
             className={`flex items-center gap-3 p-3 rounded-xl border transition-all duration-200 ${
               player.isCurrentUser
-                ? "bg-gradient-to-r from-gold-deep/30 to-gold-bright/15 border-gold-deep shadow-[0_0_14px_rgba(218,165,32,0.22)]"
-                : "bg-pitch/30 border-gold/15 hover:border-gold/40 hover:-translate-y-0.5"
+                ? "bg-selected-soft border-selected "
+                : "bg-surface-muted border-line hover:border-line "
             }`}
           >
             <div
               className={`w-8 h-8 shrink-0 rounded-full flex items-center justify-center font-bold text-sm ${
                 player.rank <= 3
-                  ? "bg-gradient-to-br from-gold-deep to-gold-bright text-pitch"
-                  : "bg-cream/15 text-cream"
+                  ? "bg-gold text-pitch"
+                  : "bg-surface-muted text-ink"
               }`}
             >
               {player.rank}
             </div>
             <div className="flex-1 min-w-0">
-              <p className={`font-bold text-sm truncate ${player.isCurrentUser ? "text-gold-bright" : "text-cream"}`}>
+              <p className={`font-bold text-sm break-words ${player.isCurrentUser ? "text-accent" : "text-ink"}`}>
                 {player.name}
               </p>
-              <p className="font-mono text-[11px] text-cream/55">
+              <p className="font-sans text-sm text-muted">
                 ⭐ {player.stars} · 💰 {player.coins.toLocaleString("vi-VN")}
               </p>
             </div>
             {player.isCurrentUser && (
-              <span className="shrink-0 font-mono text-[10px] font-bold text-gold-deep border border-gold-deep/50 rounded px-1.5 py-0.5">
-                YOU
+              <span className="shrink-0 font-sans text-sm font-bold text-accent border border-line rounded px-1.5 py-0.5">
+                Bạn
               </span>
             )}
           </div>

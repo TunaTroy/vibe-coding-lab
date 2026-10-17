@@ -56,19 +56,19 @@ export default function LevelAttemptReviewPage() {
     <PageShell user={user} onLogout={handleLogout} active="levels">
       <main className="mx-auto max-w-4xl pb-12">
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-          <button type="button" onClick={() => navigate(`/play/${levelId}?completed=${attemptId}`)} className="min-h-11 min-w-11 rounded-lg px-3 font-mono text-sm text-cream/70 transition-colors hover:text-gold-bright">← Kết quả</button>
-          <button type="button" onClick={() => navigate(levelListPath)} className="min-h-11 min-w-11 rounded-lg px-3 font-mono text-sm text-cream/70 transition-colors hover:text-gold-bright">Danh sách level →</button>
+          <button type="button" onClick={() => navigate(`/play/${levelId}?completed=${attemptId}`)} className="min-h-11 min-w-11 rounded-lg px-3 font-sans text-sm text-muted transition-colors hover:text-accent">← Kết quả</button>
+          <button type="button" onClick={() => navigate(levelListPath)} className="min-h-11 min-w-11 rounded-lg px-3 font-sans text-sm text-muted transition-colors hover:text-accent">Danh sách level →</button>
         </div>
 
-        <header className="mb-6 rounded-2xl border border-gold/30 bg-gradient-to-r from-[#263424] to-[#181c18] p-5 sm:p-7">
-          <p className="font-mono text-xs font-bold uppercase tracking-[0.22em] text-gold-bright">Học từ trận đấu</p>
-          <h1 className="mt-2 font-display text-2xl font-extrabold uppercase tracking-wide text-cream sm:text-3xl">Xem lại bài làm · Level {attempt?.level.order ?? ""}</h1>
-          {attempt && <p className="mt-2 text-sm text-cream/75">{attempt.result.score} điểm · {countReviewedCorrect(attempt.questions)}/{total} câu đúng</p>}
+        <header className="mb-6 rounded-2xl border border-line bg-surface p-5 sm:p-7">
+          <p className="font-sans text-sm font-bold text-accent">Học từ trận đấu</p>
+          <h1 className="mt-2 font-display text-2xl font-extrabold text-ink sm:text-3xl">Xem lại bài làm · Level {attempt?.level.order ?? ""}</h1>
+          {attempt && <p className="mt-2 text-sm text-muted">{attempt.result.score} điểm · {countReviewedCorrect(attempt.questions)}/{total} câu đúng</p>}
         </header>
 
-        {error && <Card className="p-6 text-cream" role="alert">{error}</Card>}
-        {!error && !attempt && <p className="py-12 text-center font-mono text-sm text-cream/60" role="status">Đang tải bài làm...</p>}
-        {attempt && !question && <Card className="p-6 text-cream" role="alert">Bài làm chưa có câu hỏi để xem lại.</Card>}
+        {error && <Card className="p-6 text-ink" role="alert">{error}</Card>}
+        {!error && !attempt && <p className="py-12 text-center font-sans text-sm text-muted" role="status">Đang tải bài làm...</p>}
+        {attempt && !question && <Card className="p-6 text-ink" role="alert">Bài làm chưa có câu hỏi để xem lại.</Card>}
 
         {question && (
           <>
@@ -80,18 +80,18 @@ export default function LevelAttemptReviewPage() {
                   onClick={() => goTo(i + 1)}
                   aria-label={`Câu ${i + 1}: ${item.review?.isCorrect ? "đúng" : "chưa đúng"}`}
                   aria-current={i === index ? "step" : undefined}
-                  className={`flex h-11 w-11 items-center justify-center rounded-lg border-2 font-mono text-sm font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-bright ${i === index ? "border-gold-bright bg-gold/20 text-gold-bright" : item.review?.isCorrect ? "border-emerald-400/40 bg-emerald-400/10 text-emerald-300 hover:border-emerald-300" : "border-crimson/45 bg-crimson/10 text-[#ff9d92] hover:border-crimson"}`}
+                  className={`flex h-11 w-11 items-center justify-center rounded-lg border font-sans text-sm font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus ${i === index ? "border-selected bg-selected-soft text-selected" : item.review?.isCorrect ? "border-success bg-success-soft text-success hover:border-emerald-300" : "border-error bg-error-soft text-error hover:border-error"}`}
                 >{i + 1}</button>
               ))}
             </nav>
 
             <div ref={questionRef} tabIndex={-1} className="outline-none" aria-label={`Câu ${index + 1} trên ${total}`}>
-              <Card shine className="border-2 border-gold/25 p-5 sm:p-8"><AnswerReviewQuestion question={question} /></Card>
+              <Card shine className="border border-line p-5 sm:p-8"><AnswerReviewQuestion question={question} /></Card>
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
               <Button className="min-h-11" variant="secondary" onClick={() => goTo(index)} disabled={index === 0}>← Câu trước</Button>
-              <span className="font-mono text-xs font-bold uppercase tracking-widest text-gold-bright" aria-live="polite">Câu {index + 1} / {total}</span>
+              <span className="font-sans text-sm font-bold text-accent" aria-live="polite">Câu {index + 1} / {total}</span>
               <Button className="min-h-11" onClick={() => goTo(index + 2)} disabled={index === total - 1}>Câu tiếp →</Button>
             </div>
           </>

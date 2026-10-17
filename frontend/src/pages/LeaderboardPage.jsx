@@ -46,12 +46,12 @@ export default function LeaderboardPage() {
     <div className="relative min-w-0 py-4 sm:py-8">
       <div className="relative z-10 max-w-2xl mx-auto space-y-6">
         <div className="text-center">
-          <h1 className="font-display text-3xl font-bold text-cream mb-1">🏆 Bảng Xếp Hạng Tổng</h1>
-          <p className="text-cream/50 text-sm">Xếp theo số dư Đô la Đạt hiện tại</p>
+          <h1 className="font-display text-3xl font-bold text-ink mb-1">🏆 Bảng Xếp Hạng Tổng</h1>
+          <p className="text-muted text-sm">Xếp theo số dư Coin chinh phục hiện tại</p>
         </div>
 
         {error && (
-          <div role="alert" className="rounded-xl border border-crimson/50 bg-crimson/15 px-4 py-3 text-center text-sm text-[#ff9d92]">
+          <div role="alert" className="rounded-xl border border-error bg-error-soft px-4 py-3 text-center text-sm text-error">
             <p>{error}</p>
             <Button variant="secondary" size="sm" className="mt-3" onClick={() => setRetryKey((key) => key + 1)}>
               Thử lại
@@ -60,17 +60,17 @@ export default function LeaderboardPage() {
         )}
 
         {loading && !error && (
-          <p className="text-center font-mono text-sm text-cream/50">Đang tải bảng xếp hạng...</p>
+          <p className="text-center font-sans text-sm text-muted">Đang tải bảng xếp hạng...</p>
         )}
 
         {!loading && !error && players.length === 0 && (
-          <p className="text-center text-cream/50 text-sm">Chưa có dữ liệu xếp hạng.</p>
+          <p className="text-center text-muted text-sm">Chưa có dữ liệu xếp hạng.</p>
         )}
 
         {!loading && !error && players.length > 0 && <RankingPanel players={players} />}
 
         <div className="text-center">
-          <Link to="/home" className="text-xs text-cream/60 hover:text-gold-deep transition-colors font-semibold uppercase tracking-wider">
+          <Link to="/home" className="text-sm text-muted hover:text-accent transition-colors font-semibold">
             ← Quay lại Trang Chủ
           </Link>
         </div>

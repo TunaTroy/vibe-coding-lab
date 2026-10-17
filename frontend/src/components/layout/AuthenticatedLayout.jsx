@@ -32,7 +32,7 @@ export default function AuthenticatedLayout() {
   };
 
   return (
-    <div className="relative min-h-screen">
+    <div className="academy-shell relative min-h-screen">
       <div className="arena-bg" aria-hidden />
       <div className="arena-glow" aria-hidden />
       <div className="arena-noise" aria-hidden />
@@ -40,7 +40,7 @@ export default function AuthenticatedLayout() {
         <SidebarNav isOpen={isMenuOpen} onClose={closeMenu} onLogout={handleLogout} />
         <div className="min-w-0">
           <TopBar onMenuToggle={() => setIsMenuOpen(true)} isMenuOpen={isMenuOpen} />
-          <main className="mx-auto w-full min-w-0 max-w-[1500px] px-4 pb-10 pt-5 sm:px-6 xl:px-9 xl:pt-7">
+          <main className="academy-content mx-auto w-full min-w-0 max-w-[1440px] px-4 pb-10 pt-5 sm:px-6 xl:px-8 xl:pt-7">
             <Outlet />
           </main>
         </div>

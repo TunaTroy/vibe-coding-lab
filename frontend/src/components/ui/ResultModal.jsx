@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import Button from "./Button";
 import Card from "./Card";
 import { coinReasonText } from "../../services/coinReason";
@@ -14,10 +15,10 @@ function Star({ filled, delayMs }) {
       width="44"
       height="44"
       viewBox="0 0 24 24"
-      className={filled ? "anim-star drop-shadow-[0_0_10px_rgba(255,215,0,0.55)]" : "opacity-25"}
+      aria-hidden="true"
       style={{ animationDelay: `${delayMs}ms` }}
       fill={filled ? "var(--color-gold-bright)" : "none"}
-      stroke={filled ? "var(--color-gold-deep)" : "var(--color-cream)"}
+      stroke={filled ? "var(--color-gold-dark)" : "var(--color-muted)"}
       strokeWidth="1.4"
       strokeLinejoin="round"
     >
@@ -41,24 +42,62 @@ export default function ResultModal({
   onReview,
 }) {
   const passed = passedResult ?? stars > 0;
+  const dialogRef = useRef(null);
+
+  // This effect only manages the completed-result dialog, never quiz state.
+  useEffect(() => {
+    const previousFocus = document.activeElement;
+    const previousOverflow = document.body.style.overflow;
+    const dialog = dialogRef.current;
+    const focusable = () => [...dialog.querySelectorAll('button:not(:disabled), a[href], [tabindex="0"]')];
+    const containFocus = (event) => {
+      if (!dialog.contains(event.target)) dialog.focus({ preventScroll: true });
+    };
+    const handleTab = (event) => {
+      if (event.key !== "Tab") return;
+      const items = focusable();
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (!first) { event.preventDefault(); return; }
+      if (event.shiftKey && (document.activeElement === first || document.activeElement === dialog)) {
+        event.preventDefault(); last.focus();
+      } else if (!event.shiftKey && (document.activeElement === last || document.activeElement === dialog)) {
+        event.preventDefault(); first.focus();
+      }
+    };
+    document.body.style.overflow = "hidden";
+    dialog.focus({ preventScroll: true });
+    document.addEventListener("focusin", containFocus);
+    dialog.addEventListener("keydown", handleTab);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("focusin", containFocus);
+      dialog.removeEventListener("keydown", handleTab);
+      if (previousFocus?.isConnected && !previousFocus.disabled) previousFocus.focus({ preventScroll: true });
+    };
+  }, []);
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-pitch/85 backdrop-blur-sm p-4"
+      className="result-overlay fixed inset-0 z-50 flex items-center justify-center p-4"
+      ref={dialogRef}
+      tabIndex={-1}
       role="dialog"
       aria-modal="true"
       aria-label="Kết quả bài học"
     >
-      <Card shine className="anim-pop-in w-full max-w-md p-8 border-2 border-gold/50 text-center">
-        <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-gold/70">
-          {passed ? "Trận đấu kết thúc" : "Thua keo này, bày keo khác"}
+      <Card shine className="result-card w-full max-w-md p-5 sm:p-8 text-center">
+        <p className="font-sans text-sm text-accent">
+          {passed ? "Trận đấu kết thúc" : "Cùng ôn lại và thử tiếp nhé"}
         </p>
-        <h2 className="font-display mt-2 text-3xl font-extrabold uppercase tracking-wide text-gold-bright">
+        <h2 className="font-display mt-2 text-3xl font-extrabold text-accent">
           {passed ? "Chiến thắng!" : "Chưa đạt"}
         </h2>
 
-        {/* Sao */}
-        <div className="mt-5 flex items-end justify-center gap-2">
+        <p className="result-score mt-4">{score ?? correctCount * 10}<span className="text-lg text-muted">/100 điểm</span></p>
+        <p className="mt-1 text-base text-ink">{correctCount}/{totalQuestions} câu đúng · {passed ? "Đã vượt Level" : "Chưa vượt Level"}</p>
+
+        <div className="result-stars mt-4" aria-label={`${stars}/${maxStars} sao`}>
           {Array.from({ length: maxStars }, (_, i) => (
             <Star key={i} filled={i < stars} delayMs={250 + i * 220} />
           ))}
@@ -66,32 +105,32 @@ export default function ResultModal({
 
         {/* Thống kê */}
         <div className="mt-6 grid grid-cols-2 gap-3">
-          <div className="rounded-xl border border-gold/20 bg-pitch/60 px-4 py-3">
-            <p className="font-mono text-2xl font-bold text-cream">
+          <div className="rounded-xl border border-line bg-surface-muted px-4 py-3">
+            <p className="font-sans text-2xl font-bold text-ink">
               {correctCount}
-              <span className="text-base text-cream/50">/{totalQuestions}</span>
+              <span className="text-base text-muted">/{totalQuestions}</span>
             </p>
-            <p className="mt-0.5 text-[11px] uppercase tracking-wider text-cream/50">Câu đúng</p>
+            <p className="mt-0.5 text-sm text-muted">Câu đúng</p>
           </div>
-          <div className="rounded-xl border border-gold/40 bg-pitch/60 px-4 py-3">
-            <p className="font-mono text-2xl font-bold text-gold-bright">
+          <div className="rounded-xl border border-line bg-surface-muted px-4 py-3">
+            <p className="font-sans text-2xl font-bold text-accent">
               +{coinsEarned.toLocaleString("vi-VN")}
             </p>
-            <p className="mt-0.5 text-[11px] uppercase tracking-wider text-cream/50">
+            <p className="mt-0.5 text-sm text-muted">
               Coin chinh phục {isWeekendBoost && <span className="text-crimson font-bold">×2 🔥</span>}
             </p>
           </div>
         </div>
 
-        <p className="mt-3 text-sm font-semibold text-cream">{passed ? "Đã vượt Level" : "Chưa vượt Level"} · {score ?? correctCount * 10}/100 điểm · {stars}/{maxStars} sao</p>
-        <p className="mt-2 rounded-xl border border-gold/30 bg-pitch/60 px-4 py-3 text-sm text-cream" role="status">{coinReasonText(coinReason, coinsEarned)}</p>
+        <p className="mt-3 text-sm text-muted">{stars}/{maxStars} sao</p>
+        <p className="mt-2 rounded-xl border border-line bg-surface-muted px-4 py-3 text-sm text-ink" role="status">{coinReasonText(coinReason, coinsEarned)}</p>
         <div className="mt-7 flex flex-col gap-2.5">
-          {onReview && <Button size="lg" onClick={onReview} className="w-full">XEM LẠI BÀI LÀM</Button>}
-          <Button size="lg" onClick={onContinue}>
+          {onReview && <Button size="lg" onClick={onReview} className="w-full">Xem lại bài làm</Button>}
+          <Button variant="secondary" size="lg" onClick={onContinue}>
             Tiếp tục hành trình ⚽
           </Button>
           <Button variant="secondary" onClick={onReplay}>
-            Chơi lại level này
+            Làm lại level này
           </Button>
         </div>
       </Card>

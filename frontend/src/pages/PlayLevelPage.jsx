@@ -102,7 +102,7 @@ export default function PlayLevelPage() {
       <PageShell user={user} onLogout={handleLogout} active="levels">
         <Card className="p-10 text-center max-w-lg mx-auto">
           <p className="text-3xl" aria-hidden>🟥</p>
-          <p className="mt-3 text-sm text-cream/70">{loadError}</p>
+          <p className="mt-3 text-sm text-muted">{loadError}</p>
           <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
             <Button variant="secondary" onClick={() => setRetryKey((key) => key + 1)}>
               Thử tải lại
@@ -120,7 +120,7 @@ export default function PlayLevelPage() {
     return (
       <PageShell user={user} onLogout={handleLogout} active="levels">
         <div className="flex items-center justify-center py-24">
-          <p className="font-mono text-sm text-cream/50">Đang tải level<span className="cursor-blink">...</span></p>
+          <p className="font-sans text-sm text-muted">Đang tải level<span className="cursor-blink">...</span></p>
         </div>
       </PageShell>
     );
@@ -135,8 +135,8 @@ export default function PlayLevelPage() {
       <PageShell user={user} onLogout={handleLogout} active="levels">
         <Card className="p-10 text-center max-w-lg mx-auto">
           <p className="text-4xl" aria-hidden>📭</p>
-          <h2 className="mt-3 font-display text-xl font-bold uppercase text-cream">Level chưa có câu hỏi</h2>
-          <p className="mt-2 text-sm text-cream/65">Bài học này đang được chuẩn bị. Hãy quay lại sau nhé!</p>
+          <h2 className="mt-3 font-display text-xl font-bold text-ink">Level chưa có câu hỏi</h2>
+          <p className="mt-2 text-sm text-muted">Bài học này đang được chuẩn bị. Hãy quay lại sau nhé!</p>
           <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
             <Button variant="secondary" onClick={() => setRetryKey((key) => key + 1)}>
               Thử tải lại
@@ -228,29 +228,29 @@ export default function PlayLevelPage() {
           <button
             type="button"
             onClick={() => navigate(levelListPath)}
-            className="min-h-11 min-w-11 rounded-lg px-2 font-mono text-xs text-cream/80 hover:text-gold-bright transition-colors shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-bright"
+            className="min-h-11 min-w-11 rounded-lg px-2 font-sans text-sm text-ink hover:text-accent transition-colors shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-focus"
           >
-            ← Levels
+            ← Level
           </button>
-          <div className="flex-1">
-            <div className="flex items-baseline justify-between mb-1.5">
-              <h2 className="font-display text-lg font-bold uppercase tracking-wide text-cream">
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-1.5">
+              <h2 className="font-display text-base font-bold text-ink">
                 Level {level.order} · Đạt {level.passScore} điểm để qua
               </h2>
-              <span className="font-mono text-xs text-cream/55">
+              <span className="font-sans text-sm text-muted">
                 Câu {Math.min(index + 1, total)}/{total}
               </span>
             </div>
-            <div className="h-2 rounded-full bg-gold/15 overflow-hidden">
+            <div className="h-2 rounded-full bg-selected-soft overflow-hidden">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-gold-deep to-gold-bright transition-all duration-500 ease-out"
+                className="h-full rounded-full bg-selected transition-all duration-500 ease-out"
                 style={{ width: `${progressPct}%` }}
               />
             </div>
           </div>
         </div>
 
-        <Card shine className="p-6 sm:p-8 border-2 border-gold/25">
+        <Card shine className="p-4 sm:p-6 border border-line">
           <QuestionRenderer
             key={`${user.id}:${data.id}:${question.id}`}
             question={question}
@@ -275,16 +275,17 @@ export default function PlayLevelPage() {
           />
 
           {submitError && (
-            <div role="alert" className="anim-shake mt-5 rounded-xl border border-crimson/50 bg-crimson/15 px-4 py-2.5 text-sm text-[#ff9d92]">
+            <div role="alert" className="mt-5 rounded-xl border border-error bg-error-soft px-4 py-2.5 text-sm text-error">
               {submitError}
             </div>
           )}
 
           {phase === "selected" && (
-            <div className="anim-rise mt-7">
+            <div className="mt-7">
+              <p role="status" className="mb-3 text-sm text-selected">Đã lưu đáp án.</p>
               {/* Vấn đề 4 [14]: gợi ý lý thuyết RIÊNG của từng câu (payload.hint) */}
-              <div className="rounded-xl border border-gold/25 bg-gold/10 px-4 py-3 text-sm leading-relaxed text-cream/85">
-                <span className="font-bold text-gold-bright">💡 Mẹo lý thuyết: </span>
+              <div className="rounded-xl border border-line bg-selected-soft px-4 py-3 text-sm leading-relaxed text-ink">
+                <span className="font-bold text-accent">💡 Mẹo lý thuyết: </span>
                 {question.payload?.hint || "Đáp án của bạn sẽ được chấm khi nộp bài."}
               </div>
               <div className="mt-4 flex justify-end">
@@ -295,9 +296,11 @@ export default function PlayLevelPage() {
             </div>
           )}
 
+          {phase === "saving" && <p role="status" className="mt-4 min-h-6 text-sm text-muted">Đang lưu đáp án...</p>}
+
           {phase === "submitting" && (
-            <div className="anim-rise mt-7 flex items-center justify-center gap-3 py-2">
-              <p className="font-mono text-xs text-gold-bright">
+            <div className="mt-7 flex items-center justify-center gap-3 py-2">
+              <p className="font-sans text-sm text-accent">
                 Đang chấm điểm<span className="cursor-blink">...</span>
               </p>
             </div>

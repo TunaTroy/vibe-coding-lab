@@ -10,12 +10,13 @@ import { getErrorMessage } from "../services/api";
 import { fetchJourney } from "../services/bossService";
 import { fetchCompletedLevelAttempts } from "../services/levelService";
 import BossJourneyNode from "../components/boss/BossJourneyNode";
+import AcademyIcon from "../components/ui/AcademyIcon";
+import LessonIllustration from "../components/home/LessonIllustration";
+import LevelRewardNote from "../components/home/LevelRewardNote";
+import { lessonLabels, nextJourneyNode } from "../components/home/journeyPresentation";
 
 /* The server orders LEVEL and BOSS nodes and supplies every unlock state. */
 
-/** Icon trang trí theo thứ tự level (backend không lưu icon). */
-const LEVEL_ICONS = { 1: "⚽", 2: "🏃", 3: "🏆", 4: "🥇", 5: "🎯" };
-const iconFor = (order) => LEVEL_ICONS[order] ?? "📘";
 
 function MiniStar({ filled }) {
   return (
@@ -23,8 +24,8 @@ function MiniStar({ filled }) {
       width="15"
       height="15"
       viewBox="0 0 24 24"
-      fill={filled ? "var(--color-gold-bright)" : "none"}
-      stroke={filled ? "var(--color-gold-deep)" : "rgba(244,233,206,0.3)"}
+      fill={filled ? "var(--color-gold)" : "none"}
+      stroke={filled ? "var(--color-gold-deep)" : "var(--color-muted)"}
       strokeWidth="1.6"
       strokeLinejoin="round"
     >
@@ -69,6 +70,8 @@ export default function LevelSelectPage() {
   const totalStars = levels.reduce((sum, l) => sum + l.starsEarned, 0);
   const totalPossible = levels.length * 3;
   const tenseName = journey?.tense?.name ?? "";
+  const nextNode = nextJourneyNode(nodes);
+  const passedCount = levels.filter((level) => level.passed).length;
 
   const handleLogout = async () => {
     await logout();
@@ -77,119 +80,75 @@ export default function LevelSelectPage() {
 
   return (
     <PageShell user={user} onLogout={handleLogout} active="levels">
-      <Reveal>
-        <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-gold-deep">
-              {tenseName || "12 Thì Tiếng Anh"}
-            </p>
-            <h2 className="font-display mt-1 text-3xl font-extrabold uppercase tracking-wide text-cream">
-              Chọn <span className="text-gold-bright">Level</span>
-            </h2>
+      <div className="journey-page">
+        <Link to="/tenses" className="journey-back">← Chọn thì khác</Link>
+        <section className="journey-header" aria-labelledby="journey-title">
+          <div className="min-w-0">
+            <p className="academy-eyebrow"><AcademyIcon name="flag" /> Lộ trình học tập</p>
+            <h1 id="journey-title">{tenseName || "Chọn Level"}</h1>
+            {!loading && !error && levels.length > 0 && <>
+              <p className="journey-progress-label">{passedCount}/{levels.length} Level đã vượt <span>· {totalStars}/{totalPossible} sao</span></p>
+              <div className="journey-progress" role="img" aria-label={passedCount + " trên " + levels.length + " Level đã vượt"}><span style={{ width: (passedCount / levels.length) * 100 + "%" }} /></div>
+              <p className="journey-next-copy">{nextNode ? <><strong>Bài tiếp theo:</strong> {nextNode.type === "BOSS" ? "Boss · " : "Level " + nextNode.order + " · "}{nextNode.name}</> : "Em có thể luyện lại các bài đã mở để củng cố kiến thức."}</p>
+            </>}
           </div>
-          <div className="flex items-center gap-4">
-            {!loading && levels.length > 0 && (
-              <p className="font-mono text-sm text-cream/70">
-                ⭐ {totalStars}/{totalPossible} sao
-              </p>
-            )}
-            <Link to="/tenses" className="font-mono text-xs text-cream/60 hover:text-gold-bright transition-colors">
-              ← Chọn Thì
-            </Link>
+          <img className="journey-coach" src="/images/academy-captain-coach.png" width="1024" height="1536" alt="" aria-hidden="true" />
+        </section>
+
+        {error && <div role="alert" className="journey-message journey-message--error"><p>{error}</p><Button variant="secondary" size="sm" onClick={() => setRetryKey((key) => key + 1)}>Thử lại</Button></div>}
+        {loading && <p className="journey-message" role="status">Đang tải danh sách level...</p>}
+        {!loading && !error && nodes.length === 0 && <Card className="p-8 text-center"><p className="text-muted">Chương này chưa có level nào.</p><Button variant="secondary" className="mt-5" onClick={() => navigate("/tenses")}>← Chọn thì khác</Button></Card>}
+
+        {!loading && !error && nodes.length > 0 && <>
+          <div className="journey-section-heading"><h2>Các bài luyện tập</h2><span>Theo thứ tự từ Level đến Boss</span></div>
+          <div className="journey-grid">
+            {nodes.map((level, i) => {
+              if (level.type === "BOSS") return <BossJourneyNode key={level.id} boss={level} isNext={nextNode?.id === level.id} />;
+              const state = !level.unlocked ? "locked" : level.passed ? "completed" : nextNode?.id === level.id ? "next" : "available";
+              const perfectAttempt = completedAttempts.find((attempt) => attempt.levelId === level.id && attempt.score === 100);
+              const previous = nodes[i - 1];
+              const lockedMessage = previous?.type === "BOSS" ? "Vượt Boss " + previous.name + " để mở khóa" : level.order > 1 ? "Vượt Level " + (level.order - 1) + " để mở khóa" : "Bài học chưa mở khóa";
+              return (
+                <Reveal key={level.id} delay={Math.min(i * 90, 450)}>
+                  <Card className={"journey-level journey-level--" + state} data-level-state={state}>
+                    <div className="journey-level__top">
+                      <span className="journey-level__number">Level <strong>{level.order}</strong></span>
+                      <span className={"journey-state journey-state--" + state}><AcademyIcon name={state === "completed" ? "check" : state === "locked" ? "lock" : "flag"} />{state === "completed" ? "Đã hoàn thành" : state === "next" ? "Bài tiếp theo" : state === "locked" ? "Chưa mở" : "Đã mở"}</span>
+                    </div>
+                    <div className="journey-level__lesson">
+                      <LessonIllustration order={level.order} />
+                      {lessonLabels[level.order] && <p className="journey-level__type">{lessonLabels[level.order]}</p>}
+                    </div>
+                    <h3>{level.name}</h3>
+                    <div className="journey-level__stars" aria-label={level.starsEarned + "/3 sao"}>
+                      <span className="flex gap-1">{[0, 1, 2].map((s) => <MiniStar key={s} filled={s < level.starsEarned} />)}</span>
+                      <span>{level.starsEarned}/3 sao</span>
+                    </div>
+                    <div className="journey-level__action">
+                      {level.unlocked ? <Button variant={state === "next" ? "primary" : "secondary"} className="w-full" onClick={() => navigate(`/play/${level.id}`, { state: { tenseId } })}>{level.passed ? "Luyện lại" : "Bắt đầu"}<AcademyIcon name="arrow" /></Button>
+                        : <p className="journey-level__locked"><AcademyIcon name="lock" />{lockedMessage}</p>}
+                    </div>
+                    <LevelRewardNote attemptId={perfectAttempt?.id} />
+                    {completedAttempts.some((attempt) => attempt.levelId === level.id) && (
+                      <details className="journey-history">
+                        <summary>Xem bài đã làm</summary>
+                        <div className="mt-3 flex flex-col gap-2">
+                          {completedAttempts.filter((attempt) => attempt.levelId === level.id).slice(0, 5).map((attempt) => (
+                            <button key={attempt.id} type="button" onClick={() => navigate(`/play/${level.id}/review/${attempt.id}`, { state: { tenseId } })} className="journey-history__attempt">
+                              {new Date(attempt.completedAt).toLocaleDateString("vi-VN")} · {attempt.score} điểm
+                            </button>
+                          ))}
+                        </div>
+                      </details>
+                    )}
+                  </Card>
+                </Reveal>
+              );
+            })}
           </div>
-        </div>
-      </Reveal>
-
-      {error && (
-        <div role="alert" className="anim-rise mb-5 rounded-xl border border-crimson/50 bg-crimson/15 px-4 py-4 text-center text-sm text-[#ff9d92]">
-          <p>{error}</p>
-          <Button variant="secondary" size="sm" className="mt-3" onClick={() => setRetryKey((key) => key + 1)}>
-            Thử lại
-          </Button>
-        </div>
-      )}
-
-      {loading && (
-        <p className="py-16 text-center font-mono text-sm text-cream/50">Đang tải danh sách level...</p>
-      )}
-
-      {!loading && !error && nodes.length === 0 && (
-        <Card className="p-8 text-center">
-          <p className="text-4xl" aria-hidden>📭</p>
-          <p className="mt-3 text-sm text-cream/65">Chương này chưa có level nào.</p>
-          <Button variant="secondary" className="mt-5" onClick={() => navigate("/tenses")}>← Chọn thì khác</Button>
-        </Card>
-      )}
-
-      {!loading && !error && nodes.length > 0 && <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {nodes.map((level, i) => level.type === "BOSS" ? (
-          <BossJourneyNode key={level.id} boss={level} />
-        ) : (
-          <Reveal key={level.id} delay={Math.min(i * 90, 450)}>
-            <Card
-              shine={level.unlocked}
-              className={`relative p-6 flex flex-col h-full border-2 transition-all duration-300 ${
-                level.unlocked
-                  ? "border-gold-deep/50 hover:border-gold-bright hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(0,0,0,0.45)]"
-                  : "border-gold/10 opacity-55 grayscale"
-              }`}
-            >
-              <div className="flex items-start justify-between">
-                <span className="text-4xl" aria-hidden>{level.unlocked ? iconFor(level.order) : "🔒"}</span>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-cream/45 border border-gold/20 rounded px-2 py-0.5">
-                  LV.{level.order}
-                </span>
-              </div>
-
-              {/* Tên DẠNG BÀI riêng của từng level (Vấn đề 2) */}
-              <h3 className={`font-display mt-4 text-xl font-bold uppercase tracking-wide ${level.unlocked ? "text-cream" : "text-cream/60"}`}>
-                {level.name}
-              </h3>
-              <p className="mt-1 text-[13px] text-cream/60 leading-relaxed">
-                {level.unlocked
-                  ? `Level ${level.order} · Đã mở khóa, sẵn sàng thi đấu`
-                  : `Level ${level.order} · Hoàn thành level trước để mở khóa`}
-              </p>
-
-              <div className="mt-4 flex items-center" aria-label={`${level.starsEarned}/3 sao`}>
-                <div className="flex items-center gap-1">
-                  {[0, 1, 2].map((s) => (
-                    <MiniStar key={s} filled={s < level.starsEarned} />
-                  ))}
-                </div>
-                <span className="ml-auto font-mono text-[11px] text-cream/45">{level.starsEarned}/3</span>
-              </div>
-
-              <div className="mt-5 pt-4 border-t border-gold/15">
-                {level.unlocked ? (
-                  <Button
-                    className="w-full"
-                    onClick={() => navigate(`/play/${level.id}`, { state: { tenseId } })}
-                  >
-                    {level.starsEarned > 0 ? "Chơi lại ⚽" : "Bắt đầu ⚽"}
-                  </Button>
-                ) : (
-                  <p className="text-center text-xs text-cream/45 py-2.5">
-                    Hoàn thành level trước để mở khóa
-                  </p>
-                )}
-              </div>
-              {completedAttempts.some((attempt) => attempt.levelId === level.id) && (
-                <details className="mt-3 rounded-xl border border-gold/20 bg-pitch/40 px-4 py-3">
-                  <summary className="cursor-pointer font-mono text-xs font-bold uppercase tracking-wide text-gold-bright">Xem bài đã làm</summary>
-                  <div className="mt-3 flex flex-col gap-2">
-                    {completedAttempts.filter((attempt) => attempt.levelId === level.id).slice(0, 5).map((attempt) => (
-                      <button key={attempt.id} type="button" onClick={() => navigate(`/play/${level.id}/review/${attempt.id}`, { state: { tenseId } })} className="rounded-lg border border-gold/20 px-3 py-2 text-left text-sm text-cream transition-colors hover:border-gold-bright hover:bg-gold/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-bright">
-                        {new Date(attempt.completedAt).toLocaleDateString("vi-VN")} · {attempt.score} điểm
-                      </button>
-                    ))}
-                  </div>
-                </details>
-              )}
-            </Card>
-          </Reveal>
-        ))}
-      </div>}
+          <p className="journey-reward-rule"><AcademyIcon name="coin" /><span><strong>Coin chinh phục</strong> dành cho lần perfect đầu tiên đủ điều kiện. Luyện lại không tự cộng thêm Coin; xem kết quả đã làm để biết phần thưởng đã nhận.</span></p>
+        </>}
+      </div>
     </PageShell>
   );
 }

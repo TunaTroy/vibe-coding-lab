@@ -30,7 +30,7 @@ export default function BattleQuestion({ question, selected, onSelect, onConfirm
     <section className={`battle-question ${feedback ? `battle-question--${feedback.isCorrect ? "correct" : "incorrect"}` : ""}`} aria-label={`Câu hỏi ${question.position}`}>
       <div className="battle-question__head">
         <div className="battle-question__crest" aria-hidden><svg viewBox="0 0 32 32" fill="none"><path d="M16 2 28 7v9c0 7-5 12-12 14C9 28 4 23 4 16V7Z" stroke="currentColor" strokeWidth="2" /><path d="M10 12q3-1 6 1 3-2 6-1v9q-3-1-6 1-3-2-6-1Z" fill="currentColor" /><path d="M16 13v9" stroke="#1b1a14" strokeWidth="1.4" /></svg></div>
-        <div><p className="battle-question__eyebrow">THỬ THÁCH TRÊN SÂN</p><p className="battle-question__sub">Trả lời đúng để tung đòn vào Boss</p></div>
+        <div><p className="battle-question__eyebrow">Thử thách trên sân</p><p className="battle-question__sub">Trả lời đúng để tung đòn vào Boss</p></div>
         <span className="battle-question__number">#{String(question.position).padStart(2, "0")}</span>
       </div>
 
@@ -42,7 +42,7 @@ export default function BattleQuestion({ question, selected, onSelect, onConfirm
         <div className={`battle-learning-feedback ${feedback.isCorrect ? "battle-learning-feedback--correct" : "battle-learning-feedback--wrong"}`} role="status" aria-live="polite">
           <span className="battle-learning-feedback__symbol" aria-hidden>{feedback.isCorrect ? "✓" : "×"}</span>
           <div>
-            <strong>{feedback.isCorrect ? "TUYỆT VỜI!" : "SUÝT ĐÚNG RỒI!"}</strong>
+            <strong>{feedback.isCorrect ? "Chính xác!" : "Chưa chính xác"}</strong>
             {!feedback.isCorrect && <p>Đáp án đúng: <b>{answerText(question, feedback.correctAnswer)}</b></p>}
             <p>{feedback.explanation}</p>
           </div>
@@ -54,10 +54,10 @@ export default function BattleQuestion({ question, selected, onSelect, onConfirm
       <div className="battle-question__footer">
         <div className="battle-question__hint">{feedback ? "Hãy đọc lời giải trước khi tiếp tục nhé." : "Chọn đáp án rồi nhấn Xác nhận."}</div>
         {feedback ? (
-          !feedback.result && <button className="battle-action battle-action--continue" type="button" onClick={onContinue} disabled={!feedbackReady}>CÂU TIẾP THEO <span aria-hidden>→</span></button>
+          !feedback.result && <button className="battle-action battle-action--continue" type="button" onClick={onContinue} disabled={!feedbackReady}>Câu tiếp theo <span aria-hidden>→</span></button>
         ) : (
           <button className="battle-action" type="button" onClick={onConfirm} disabled={!canConfirmAnswer(question, selected) || submitting}>
-            {submitting ? "ĐANG CHẤM..." : "XÁC NHẬN ĐÁP ÁN"} <span aria-hidden>{submitting ? "◌" : "→"}</span>
+            {submitting ? "Đang chấm..." : "Xác nhận đáp án"} <span aria-hidden>{submitting ? "◌" : "→"}</span>
           </button>
         )}
       </div>

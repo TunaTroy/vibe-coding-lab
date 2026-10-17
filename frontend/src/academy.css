@@ -1,0 +1,118 @@
+/* Shell, lobby and journey only. Gameplay interaction/layout lives in index.css. */
+.academy-topbar { min-height: 76px; padding: 12px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--color-line); background: var(--color-surface); }
+.academy-menu-button { display: inline-flex; width: 44px; height: 44px; flex-shrink: 0; align-items: center; justify-content: center; border: 2px solid var(--color-line); border-radius: 12px; color: var(--color-ink); background: white; }
+.topbar-page-label { font-size: 16px; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.topbar-account { display: flex; min-width: 0; max-width: 62%; gap: 16px; align-items: center; }
+.topbar-wallet { min-width: 0; display: flex; align-items: center; gap: 8px; color: var(--color-coin-ink); background: var(--color-coin-soft); border: 1px solid #e8d99e; border-radius: 12px; padding: 5px 12px; }
+.topbar-wallet svg { flex-shrink: 0; }
+.topbar-wallet > span { min-width: 0; }
+.topbar-wallet__label { display: block; font-size: 12px; line-height: 1.3; }
+.topbar-wallet strong { display: block; font-size: 14px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.topbar-user { min-width: 0; display: flex; gap: 8px; align-items: center; }
+.topbar-avatar { display: flex; flex-shrink: 0; align-items: center; justify-content: center; width: 36px; height: 36px; border: 2px solid var(--color-line); border-radius: 50%; background: var(--color-training-soft); color: var(--color-accent); font-weight: 700; }
+.academy-eyebrow { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--color-accent); }
+.academy-eyebrow svg { flex-shrink: 0; }
+.training-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 32%); align-items: center; gap: 24px; padding: 32px; border: 2px solid #bed5b8; border-radius: 20px; background: #f0f8ec; box-shadow: 0 4px 0 #c9ddc1; }
+.training-hero__copy { min-width: 0; }
+.training-hero h1 { font-size: clamp(28px, 2.7vw, 36px); font-weight: 800; line-height: 1.2; letter-spacing: -.025em; margin-top: 12px; }
+.training-hero__lead { color: var(--color-muted); font-size: 16px; margin-top: 12px; max-width: 46ch; }
+.training-hero__lesson { margin-block: 24px 20px; min-height: 72px; padding-left: 16px; border-left: 3px solid #98bd8c; }
+.training-hero__lesson h2 { font-size: 22px; line-height: 1.4; font-weight: 700; margin-top: 4px; }
+.training-hero__cta { min-width: 200px; }
+.training-hero__stars { display: flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--color-coin-ink); font-size: 14px; }
+.training-hero__art { position: relative; min-width: 0; height: 300px; display: flex; align-items: center; justify-content: center; }
+.training-hero__art img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; }
+.training-hero__pitch { position: absolute; inset: 20% 0 6%; border-radius: 50%; background: #dcecd2; border: 2px solid #c9dfbd; }
+.training-hero__caption { position: absolute; bottom: 0; z-index: 2; padding: 5px 12px; border: 1px solid #bed5b8; border-radius: 10px; background: white; color: var(--color-accent); font-size: 12px; font-weight: 600; }
+.home-learning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.home-learning-grid .achievement-panel { padding: 24px; }
+.home-learning-grid .achievement-panel > div:last-child { flex-direction: column; align-items: stretch; gap: 20px; }
+.home-learning-grid .achievement-panel h2, .home-curriculum h2, .league-panel h2 { font-size: 22px; font-weight: 700; line-height: 1.35; }
+.home-curriculum { padding: 24px; }
+.home-curriculum__list { display: grid; gap: 12px; margin-top: 16px; }
+.home-course { display: flex; align-items: center; gap: 12px; padding: 12px; border: 2px solid var(--color-line); border-radius: 12px; background: white; }
+.home-course > svg { flex: 0 0 20px; color: var(--color-accent); }
+.home-course > span { flex: 1; min-width: 0; font-weight: 600; line-height: 1.5; }
+.home-course small { display: block; font-size: 13px; font-weight: 400; color: var(--color-muted); }
+.home-course:hover { border-color: var(--color-training); }
+.home-course--locked { background: var(--color-surface-muted); color: var(--color-muted); }
+.home-course--locked:hover { border-color: var(--color-line); }
+.journey-page { min-width: 0; }
+.journey-back { color: var(--color-muted); font-size: 14px; margin-bottom: 12px; }
+.journey-header { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 24px; align-items: center; padding: 24px 28px; border: 2px solid var(--color-line); border-radius: 20px; background: white; box-shadow: var(--shadow-card); }
+.journey-header h1 { font-size: clamp(26px, 2.5vw, 32px); font-weight: 800; line-height: 1.25; letter-spacing: -.02em; margin-top: 8px; }
+.journey-coach { width: 150px; height: 190px; object-fit: contain; }
+.journey-progress-label { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; font-size: 14px; font-weight: 600; }
+.journey-progress-label span { color: var(--color-coin-ink); }
+.journey-progress { max-width: 440px; height: 10px; border-radius: 6px; background: var(--color-surface-muted); overflow: hidden; margin-top: 8px; }
+.journey-progress span { display: block; height: 100%; background: var(--color-training); border-radius: inherit; }
+.journey-next-copy { margin-top: 16px; font-size: 16px; line-height: 1.5; }
+.journey-next-copy strong { color: var(--color-accent); }
+.journey-section-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 32px 0 16px; }
+.journey-section-heading h2 { font-size: 22px; font-weight: 700; }
+.journey-section-heading > span { font-size: 14px; color: var(--color-muted); }
+.journey-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.journey-grid > .reveal { min-width: 0; height: 100%; }
+.journey-level { height: 100%; padding: 20px; display: flex; flex-direction: column; }
+.journey-level--next { border-color: var(--color-training); box-shadow: 0 4px 0 var(--color-training); }
+.journey-level--locked { background: #f0f3ed; box-shadow: 0 3px 0 #e0e5db; }
+.journey-level__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.journey-level__number { font-size: 14px; color: var(--color-muted); display: flex; gap: 6px; align-items: baseline; }
+.journey-level__number strong { font-size: 24px; line-height: 1.2; color: var(--color-ink); font-weight: 800; }
+.journey-state { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; font-weight: 600; border-radius: 8px; padding: 4px 6px; background: var(--color-surface-muted); color: var(--color-muted); }
+.journey-state svg { width: 14px; height: 14px; flex-shrink: 0; }
+.journey-state--next { color: white; background: var(--color-training); }
+.journey-state--completed { color: var(--color-accent); background: var(--color-training-soft); }
+.journey-level__lesson { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
+.lesson-illustration { width: 72px; height: 54px; flex: 0 0 72px; }
+.journey-level__type { font-size: 12px; font-weight: 600; color: var(--color-muted); line-height: 1.5; }
+.journey-level h3 { font-size: 20px; font-weight: 700; line-height: 1.4; margin-top: 12px; margin-bottom: 16px; }
+.journey-level__stars { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--color-muted); margin-top: auto; }
+.journey-level__action { padding-top: 20px; }
+.journey-level__locked { min-height: 52px; display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--color-muted); }
+.journey-level__locked svg { flex-shrink: 0; margin-top: 2px; }
+.level-reward-note { font-size: 13px; color: var(--color-muted); line-height: 1.5; margin-top: 16px; }
+.journey-history { border-top: 1px solid var(--color-line); margin-top: 12px; padding-top: 4px; }
+.journey-history summary { cursor: pointer; color: var(--color-accent); font-size: 14px; font-weight: 600; }
+.journey-history__attempt { text-align: left; min-height: 44px; border: 1px solid var(--color-control-line); border-radius: 8px; padding: 8px; font-size: 14px; }
+.journey-message { margin-block: 24px; padding: 24px; border-radius: 16px; background: white; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.journey-message--error { background: var(--color-error-soft); color: var(--color-error); border: 1px solid var(--color-error); }
+.journey-reward-rule { display: flex; align-items: flex-start; gap: 12px; padding: 20px; margin-top: 28px; border: 1px solid #e8d99e; border-radius: 16px; background: var(--color-coin-soft); color: var(--color-coin-ink); font-size: 14px; line-height: 1.6; }
+.journey-reward-rule svg { flex-shrink: 0; margin-top: 2px; }
+@media (min-width: 1280px) { .academy-menu-button { display: none; } }
+@media (max-width: 1199px) { .journey-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) {
+  .academy-topbar { padding: 12px 16px; gap: 8px; }
+  .topbar-account { gap: 8px; }
+  .topbar-wallet { padding: 5px 8px; gap: 5px; }
+  .topbar-page-label { font-size: 14px; }
+  .training-hero { padding: 24px; grid-template-columns: minmax(0, 1fr) 120px; gap: 8px; }
+  .training-hero__art { height: 180px; }
+  .training-hero__caption { display: none; }
+  .training-hero__lesson h2 { font-size: 20px; }
+  .home-learning-grid { grid-template-columns: 1fr; gap: 24px; }
+  .journey-header { padding: 20px; grid-template-columns: minmax(0, 1fr) 100px; gap: 12px; }
+  .journey-coach { width: 100px; height: 150px; }
+  .journey-grid { gap: 16px; }
+}
+@media (max-width: 599px) {
+  .training-hero { display: block; padding: 24px 20px; position: relative; }
+  .training-hero__art { position: absolute; top: 16px; right: 10px; width: 84px; height: 105px; }
+  .training-hero__pitch { display: none; }
+  .training-hero .academy-eyebrow { padding-right: 76px; }
+  .training-hero h1 { padding-right: 70px; font-size: 26px; }
+  .training-hero__lead { margin-top: 20px; }
+  .training-hero__cta { width: 100%; min-width: 0; }
+  .journey-header { grid-template-columns: minmax(0, 1fr); position: relative; }
+  .journey-coach { display: none; }
+  .journey-grid { grid-template-columns: minmax(0, 1fr); }
+  .journey-level__lesson { margin-top: 16px; }
+  .home-curriculum, .home-learning-grid .achievement-panel { padding: 20px; }
+  .home-leader-row { display: grid; grid-template-columns: 36px minmax(0, 1fr); column-gap: 12px; row-gap: 4px; }
+  .home-leader-row > span:first-child { grid-row: 1 / 3; }
+  .home-leader-row > span:last-child { grid-column: 2; max-width: 100%; color: var(--color-coin-ink); }
+}
+@media (max-width: 359px) {
+  .topbar-page-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+  .topbar-account { max-width: calc(100% - 52px); }
+}

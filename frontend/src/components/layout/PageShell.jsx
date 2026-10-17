@@ -3,7 +3,7 @@
 /** Huy hiệu Quỷ Đỏ — tách từ SVG inline trong HomePage.jsx gốc. */
 export function Crest({ className = "w-12 h-14" }) {
   return (
-    <svg className={`${className} drop-shadow-[0_4px_8px_rgba(0,0,0,0.4)]`} viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+    <svg className={className} viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg" aria-hidden>
       <path d="M50 2 L92 16 L92 52 C92 82 74 100 50 110 C26 100 8 82 8 52 L8 16 Z" fill="#DA291C" stroke="#F0C040" strokeWidth="3" />
       <path d="M50 8 L86 20 L86 52 C86 78 70 94 50 103 C30 94 14 78 14 52 L14 20 Z" fill="#131313" />
       <g fill="#F0C040">

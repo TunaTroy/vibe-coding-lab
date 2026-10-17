@@ -43,8 +43,8 @@ export default function App() {
     return (
       <div className="flex min-h-screen items-center justify-center relative">
         <div className="arena-bg" aria-hidden />
-        <div className="relative z-10 rounded-2xl border border-gold/30 bg-pitch/70 px-7 py-5 shadow-[0_4px_20px_rgba(0,0,0,0.4)]">
-          <p className="font-mono text-sm text-gold-bright">
+        <div className="relative z-10 rounded-2xl border border-line bg-surface-muted px-7 py-5 ">
+          <p className="font-sans text-sm text-accent">
             Đang kiểm tra phiên<span className="cursor-blink">...</span>
           </p>
         </div>

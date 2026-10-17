@@ -1,0 +1,1822 @@
+[
+  {
+    "file": "390-level-1-save-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "level-1-save-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-1-saved.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "level-1-saved",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-1-submit-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "level-1-submit-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-1-result.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "level-1-result",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-1-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1/review/a1",
+    "state": "level-1-review",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-fill-focused.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2",
+    "state": "fill-focused",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-2-save-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2",
+    "state": "level-2-save-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-2-saved.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2",
+    "state": "level-2-saved",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-2-submit-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2",
+    "state": "level-2-submit-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-2-result.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2",
+    "state": "level-2-result",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-2-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2/review/a2",
+    "state": "level-2-review",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-3-save-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3",
+    "state": "level-3-save-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-3-saved.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3",
+    "state": "level-3-saved",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-3-submit-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3",
+    "state": "level-3-submit-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-3-result.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3",
+    "state": "level-3-result",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-3-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3/review/a3",
+    "state": "level-3-review",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-4-save-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4",
+    "state": "level-4-save-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-4-saved.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4",
+    "state": "level-4-saved",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-4-submit-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4",
+    "state": "level-4-submit-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-4-result.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4",
+    "state": "level-4-result",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-4-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4/review/a4",
+    "state": "level-4-review",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-5-save-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5",
+    "state": "level-5-save-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-5-saved.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5",
+    "state": "level-5-saved",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-5-submit-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5",
+    "state": "level-5-submit-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-5-result.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5",
+    "state": "level-5-result",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-level-5-review.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5/review/a5",
+    "state": "level-5-review",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-save-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-save-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-result.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-result",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-mc-saving.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "mc-saving",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-home.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/home",
+    "state": "home",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-tenses.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/tenses",
+    "state": "tenses",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-levels.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/tenses/t1/levels",
+    "state": "levels",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-leaderboard.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/leaderboard",
+    "state": "leaderboard",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-profile-upcoming.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/profile",
+    "state": "profile-upcoming",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-shop-upcoming.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/shop",
+    "state": "shop-upcoming",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-war-upcoming.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/war-mode",
+    "state": "war-upcoming",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-notes-empty.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/todos",
+    "state": "notes-empty",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-not-found.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/missing",
+    "state": "not-found",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-type-1.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l1",
+    "state": "type-1",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-review-type-1.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l1/review/a1",
+    "state": "review-type-1",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-type-2.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l2",
+    "state": "type-2",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-review-type-2.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l2/review/a2",
+    "state": "review-type-2",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-type-3.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l3",
+    "state": "type-3",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-review-type-3.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l3/review/a3",
+    "state": "review-type-3",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-type-4.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l4",
+    "state": "type-4",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-review-type-4.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l4/review/a4",
+    "state": "review-type-4",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-type-5.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l5",
+    "state": "type-5",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-review-type-5.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l5/review/a5",
+    "state": "review-type-5",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-result-not-passed.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l1",
+    "state": "result-not-passed",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-login.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/login",
+    "state": "login",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-login-errors.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/login",
+    "state": "login-errors",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-register.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/register",
+    "state": "register",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-register-errors.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/register",
+    "state": "register-errors",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-boss-intro.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-intro",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-boss-type-1.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-1",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-boss-type-2.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-2",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-boss-type-3.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-3",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-boss-type-4.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-4",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-boss-type-5.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-5",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-home.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/home",
+    "state": "home",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-tenses.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/tenses",
+    "state": "tenses",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-levels.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/tenses/t1/levels",
+    "state": "levels",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-leaderboard.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/leaderboard",
+    "state": "leaderboard",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-profile-upcoming.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/profile",
+    "state": "profile-upcoming",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-shop-upcoming.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/shop",
+    "state": "shop-upcoming",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-war-upcoming.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/war-mode",
+    "state": "war-upcoming",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-notes-empty.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/todos",
+    "state": "notes-empty",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-not-found.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/missing",
+    "state": "not-found",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-type-1.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l1",
+    "state": "type-1",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-review-type-1.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l1/review/a1",
+    "state": "review-type-1",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-type-2.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l2",
+    "state": "type-2",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-review-type-2.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l2/review/a2",
+    "state": "review-type-2",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-type-3.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l3",
+    "state": "type-3",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-review-type-3.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l3/review/a3",
+    "state": "review-type-3",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-type-4.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l4",
+    "state": "type-4",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-review-type-4.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l4/review/a4",
+    "state": "review-type-4",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-type-5.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l5",
+    "state": "type-5",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-review-type-5.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l5/review/a5",
+    "state": "review-type-5",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-result-not-passed.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/play/l1",
+    "state": "result-not-passed",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-login.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/login",
+    "state": "login",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-login-errors.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/login",
+    "state": "login-errors",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-register.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/register",
+    "state": "register",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-register-errors.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/register",
+    "state": "register-errors",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-boss-intro.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-intro",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-boss-type-1.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-1",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-boss-type-2.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-2",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-boss-type-3.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-3",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-boss-type-4.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-4",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "768-boss-type-5.png",
+    "viewport": {
+      "width": 768,
+      "height": 900
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-5",
+    "overflow": {
+      "width": 768,
+      "scroll": 768,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-home.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/home",
+    "state": "home",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-tenses.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/tenses",
+    "state": "tenses",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-levels.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/tenses/t1/levels",
+    "state": "levels",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-leaderboard.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/leaderboard",
+    "state": "leaderboard",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-profile-upcoming.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/profile",
+    "state": "profile-upcoming",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-shop-upcoming.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/shop",
+    "state": "shop-upcoming",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-war-upcoming.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/war-mode",
+    "state": "war-upcoming",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-notes-empty.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/todos",
+    "state": "notes-empty",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-not-found.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/missing",
+    "state": "not-found",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-type-1.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "type-1",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-review-type-1.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1/review/a1",
+    "state": "review-type-1",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-type-2.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2",
+    "state": "type-2",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-review-type-2.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l2/review/a2",
+    "state": "review-type-2",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-type-3.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3",
+    "state": "type-3",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-review-type-3.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l3/review/a3",
+    "state": "review-type-3",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-type-4.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4",
+    "state": "type-4",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-review-type-4.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l4/review/a4",
+    "state": "review-type-4",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-type-5.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5",
+    "state": "type-5",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-review-type-5.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l5/review/a5",
+    "state": "review-type-5",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-result-not-passed.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "result-not-passed",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-login.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/login",
+    "state": "login",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-login-errors.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/login",
+    "state": "login-errors",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-register.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/register",
+    "state": "register",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-register-errors.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/register",
+    "state": "register-errors",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-intro.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-intro",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-type-1.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-1",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-type-2.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-2",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-type-3.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-3",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-type-4.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-4",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-boss-type-5.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/bosses/b1",
+    "state": "boss-type-5",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-drawer-open.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/home",
+    "state": "drawer-open",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-tenses-empty.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/tenses",
+    "state": "tenses-empty",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-leaderboard-empty.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/leaderboard",
+    "state": "leaderboard-empty",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-tenses-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/tenses",
+    "state": "tenses-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-leaderboard-error.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/leaderboard",
+    "state": "leaderboard-error",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "390-loading.png",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/play/l1",
+    "state": "loading",
+    "overflow": {
+      "width": 390,
+      "scroll": 390,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-home-cta-hover.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/home",
+    "state": "home-cta-hover",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-home-cta-keyboard-focus.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/home",
+    "state": "home-cta-keyboard-focus",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-mc-hover.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l1",
+    "state": "mc-hover",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-mc-keyboard-focus.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l1",
+    "state": "mc-keyboard-focus",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  },
+  {
+    "file": "1440-tfng-selected-draft.png",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/play/l5",
+    "state": "tfng-selected-draft",
+    "overflow": {
+      "width": 1440,
+      "scroll": 1440,
+      "elements": []
+    }
+  }
+]

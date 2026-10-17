@@ -24,18 +24,18 @@ export default function FillBlankQuestion({ question, selected, locked, onSelect
   };
 
   return (
-    <div className="anim-rise">
-      <h2 className="font-display text-xl sm:text-2xl font-bold text-cream leading-snug">
+    <div className="quiz-question">
+      <h2 className="quiz-prompt">
         {question.prompt}
       </h2>
 
       {/* Câu với chỗ trống — hiển thị live chữ đang gõ */}
-      <p className="mt-5 text-lg sm:text-xl font-semibold leading-relaxed text-cream">
+      <p className="mt-5 text-lg sm:text-xl font-semibold leading-relaxed text-ink">
         {parts.map((part, i) => (
           <span key={i}>
             {part}
             {i < parts.length - 1 && (
-              <span className="inline-block min-w-[76px] border-b-2 border-gold-deep px-2 text-center text-gold-bright">
+              <span className="inline-block min-w-[76px] border-b-2 border-line px-2 text-center text-selected">
                 {text.trim() || "…"}
               </span>
             )}
@@ -46,7 +46,7 @@ export default function FillBlankQuestion({ question, selected, locked, onSelect
       <div className="mt-6 max-w-sm">
         <label
           htmlFor={`fill-${question.id}`}
-          className="block text-xs font-bold uppercase tracking-wider text-gold mb-1.5"
+          className="block text-sm font-bold text-selected mb-1.5"
         >
           Câu trả lời của bạn
         </label>
@@ -66,11 +66,9 @@ export default function FillBlankQuestion({ question, selected, locked, onSelect
           }}
           placeholder="Gõ từ hoặc cụm từ cần điền..."
           autoComplete="off"
-          className="w-full rounded-xl border-2 border-gold/25 bg-pitch/50 px-4 py-3 text-cream font-semibold
-            placeholder:text-cream/30 outline-none transition-all duration-200
-            focus:border-gold/70 focus:bg-gold/10 disabled:opacity-60"
+          className="quiz-fill w-full rounded-xl border border-line bg-surface px-4 py-3 text-ink font-semibold placeholder:text-muted outline-none transition-all duration-200 focus:border-line focus:bg-selected-soft"
         />
-        {hint && <p className="mt-2 font-mono text-xs text-gold-deep">💡 Gợi ý: {hint}</p>}
+        {hint && <p className="mt-2 font-sans text-sm text-selected">💡 Gợi ý: {hint}</p>}
       </div>
     </div>
   );

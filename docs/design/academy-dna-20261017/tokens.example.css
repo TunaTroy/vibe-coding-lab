@@ -1,0 +1,93 @@
+/* ĐỀ XUẤT — documentation specimen only; not imported by the application. */
+.dna-scope {
+  --dna-canvas: 245 242 236;
+  --dna-shell: 33 23 27;
+  --dna-shell-raised: 53 33 41;
+  --dna-surface: 255 253 248;
+  --dna-elevated: 255 255 255;
+  --dna-reading: 255 253 248;
+  --dna-subtle: 238 234 226;
+  --dna-ink: 40 37 36;
+  --dna-secondary: 81 73 66;
+  --dna-muted: 98 91 85;
+  --dna-inverse: 244 233 206;
+  --dna-inverse-muted: 207 197 189;
+  --dna-border: 214 207 196;
+  --dna-divider: 230 224 214;
+  --dna-control-border: 138 128 118;
+  --dna-brand: 200 16 46;
+  --dna-brand-hover: 156 35 55;
+  --dna-brand-active: 125 29 44;
+  --dna-accent: 240 192 64;
+  --dna-accent-ink: 107 75 0;
+  --dna-accent-soft: 255 242 199;
+  --dna-selected: 36 78 138;
+  --dna-selected-soft: 237 243 252;
+  --dna-success: 33 97 71;
+  --dna-success-soft: 237 248 241;
+  --dna-warning: 130 83 0;
+  --dna-warning-soft: 255 244 216;
+  --dna-error: 163 33 53;
+  --dna-error-soft: 255 240 240;
+  --dna-info: 40 86 106;
+  --dna-info-soft: 237 246 250;
+  --dna-disabled: 228 223 215;
+  --dna-disabled-ink: 98 91 85;
+  --dna-focus: 29 91 181;
+  --dna-focus-inverse: 255 215 102;
+  --dna-overlay: 18 12 12;
+  --dna-overlay-alpha: .72;
+  --dna-font: "Inter", system-ui, sans-serif;
+  --dna-space-1: 4px;
+  --dna-space-2: 8px;
+  --dna-space-3: 12px;
+  --dna-space-4: 16px;
+  --dna-space-6: 24px;
+  --dna-space-8: 32px;
+  --dna-space-12: 48px;
+  --dna-radius-control: 10px;
+  --dna-radius-panel: 16px;
+  --dna-radius-sheet: 12px;
+  --dna-shadow-raised: 0 8px 24px rgb(40 37 36 / .08);
+  --dna-shadow-dialog: 0 16px 48px rgb(18 12 12 / .22);
+  --dna-duration-fast: 120ms;
+  --dna-duration-feedback: 180ms;
+  --dna-ease: cubic-bezier(.2, 0, 0, 1);
+  font-family: var(--dna-font);
+  color: rgb(var(--dna-ink));
+  background: rgb(var(--dna-canvas));
+  font-size: 16px;
+  line-height: 1.6;
+}
+.dna-scope .dna-title { font-size: clamp(1.75rem, 3.05vw, 2.75rem); font-weight: 900; line-height: 1.15; letter-spacing: -.025em; }
+.dna-scope .dna-folio { font-size: 2.5rem; font-weight: 900; line-height: 1.1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.dna-scope .dna-panel { min-width: 0; border: 1px solid rgb(var(--dna-border)); border-radius: var(--dna-radius-panel); background: rgb(var(--dna-surface)); }
+.dna-scope .dna-cover { position: relative; isolation: isolate; overflow: hidden; padding: 24px; border-inline-start: 6px solid rgb(var(--dna-brand)); border-radius: 0 var(--dna-radius-panel) var(--dna-radius-panel) 0; color: rgb(var(--dna-inverse)); background: rgb(var(--dna-shell)); }
+.dna-scope .dna-cover::after { content: ""; position: absolute; pointer-events: none; z-index: -1; right: 6%; top: 18%; width: 28%; aspect-ratio: 1; border: 1px solid rgb(var(--dna-inverse) / .12); border-radius: 50%; }
+.dna-scope .dna-reading { max-width: 68ch; font-size: 18px; line-height: 1.65; text-align: left; overflow-wrap: anywhere; }
+.dna-scope .dna-button { min-height: 48px; min-width: 48px; max-width: 100%; padding: 12px 20px; border: 1px solid transparent; border-radius: var(--dna-radius-control); font: inherit; font-weight: 700; line-height: 1.4; white-space: normal; overflow-wrap: anywhere; cursor: pointer; transition: background-color var(--dna-duration-fast) var(--dna-ease), border-color var(--dna-duration-fast) var(--dna-ease); }
+.dna-scope .dna-button--primary { background: rgb(var(--dna-brand)); color: white; }
+.dna-scope .dna-button--secondary { background: rgb(var(--dna-surface)); color: rgb(var(--dna-ink)); border-color: rgb(var(--dna-control-border)); }
+.dna-scope .dna-button--primary:active:not(:disabled) { background: rgb(var(--dna-brand-active)); }
+.dna-scope .dna-button:disabled { color: rgb(var(--dna-disabled-ink)); background: rgb(var(--dna-disabled)); border-color: rgb(var(--dna-border)); cursor: not-allowed; }
+.dna-scope .dna-option { min-width: 0; min-height: 48px; padding: 12px 16px; border: 2px solid rgb(var(--dna-control-border)); border-radius: var(--dna-radius-control); background: rgb(var(--dna-reading)); color: rgb(var(--dna-ink)); font: inherit; text-align: left; overflow-wrap: anywhere; }
+.dna-scope .dna-option[aria-pressed="true"] { border-color: rgb(var(--dna-selected)); background: rgb(var(--dna-selected-soft)); color: rgb(var(--dna-selected)); }
+/* Only attach verdict attributes from existing, already-authorized feedback. */
+.dna-scope .dna-option[data-answer-result="correct"] { border-color: rgb(var(--dna-success)); background: rgb(var(--dna-success-soft)); color: rgb(var(--dna-success)); }
+.dna-scope .dna-option[data-answer-result="incorrect"] { border-color: rgb(var(--dna-error)); background: rgb(var(--dna-error-soft)); color: rgb(var(--dna-error)); }
+.dna-scope .dna-option:disabled { cursor: default; }
+.dna-scope .dna-input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 16px; border: 1px solid rgb(var(--dna-control-border)); border-radius: var(--dna-radius-control); background: rgb(var(--dna-reading)); color: rgb(var(--dna-ink)); font: inherit; font-size: 16px; }
+.dna-scope .dna-input::placeholder { color: rgb(var(--dna-muted)); opacity: 1; }
+.dna-scope :where(.dna-button,.dna-option,.dna-input):focus-visible { outline: 3px solid rgb(var(--dna-focus)); outline-offset: 3px; }
+.dna-scope .dna-cover :where(.dna-button,.dna-option,.dna-input):focus-visible { outline-color: rgb(var(--dna-focus-inverse)); }
+@media (hover: hover) and (pointer: fine) {
+  .dna-scope .dna-button--primary:hover:not(:disabled):not(:active) { background: rgb(var(--dna-brand-hover)); }
+  .dna-scope .dna-button--secondary:hover:not(:disabled) { background: rgb(var(--dna-subtle)); }
+  .dna-scope .dna-option:hover:not(:disabled):not([aria-pressed="true"]):not([data-answer-result]) { border-color: rgb(var(--dna-selected)); }
+}
+@media (max-width: 767px) { .dna-scope .dna-cover::after { display: none; } }
+@media (min-width: 768px) { .dna-scope .dna-cover { padding: 32px; } .dna-scope .dna-title { font-size: 2rem; } .dna-scope .dna-folio { font-size: 3rem; } }
+@media (min-width: 1280px) { .dna-scope .dna-title { font-size: 2.75rem; } .dna-scope .dna-folio { font-size: 4rem; } }
+@media (prefers-reduced-motion: reduce) {
+  .dna-scope *, .dna-scope *::before, .dna-scope *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

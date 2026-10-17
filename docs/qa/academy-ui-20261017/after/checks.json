@@ -1,0 +1,63 @@
+[
+  {
+    "name": "level 1: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "fill typing keeps focus and DOM value without save",
+    "status": "PASS"
+  },
+  {
+    "name": "level 2: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "draft reload level 3",
+    "status": "PASS"
+  },
+  {
+    "name": "level 3: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "draft reload level 4",
+    "status": "PASS"
+  },
+  {
+    "name": "level 4: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "draft reload level 5",
+    "status": "PASS"
+  },
+  {
+    "name": "level 5: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "Boss all five types: no save before confirm, retry, feedback timing, resume and result",
+    "status": "PASS"
+  },
+  {
+    "name": "request payload sequence",
+    "status": "PASS",
+    "writes": 76
+  },
+  {
+    "name": "rapid double save/submit causes one request; saving is not reported as saved",
+    "status": "PASS"
+  },
+  {
+    "name": "drawer focus containment, Escape and return focus",
+    "status": "PASS"
+  },
+  {
+    "name": "three viewports, long text/names/numbers, empty/error/loading states",
+    "status": "PASS"
+  },
+  {
+    "name": "complete",
+    "status": "PASS"
+  }
+]

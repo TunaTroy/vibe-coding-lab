@@ -1,0 +1,46 @@
+[
+  {
+    "name": "navigation, next/locked/completed/Boss, history, hover/pressed/focus",
+    "status": "PASS"
+  },
+  {
+    "name": "level 1: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "fill typing keeps focus and DOM value without save",
+    "status": "PASS"
+  },
+  {
+    "name": "level 2: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "draft reload level 3",
+    "status": "PASS"
+  },
+  {
+    "name": "level 3: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "draft reload level 4",
+    "status": "PASS"
+  },
+  {
+    "name": "level 4: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "draft reload level 5",
+    "status": "PASS"
+  },
+  {
+    "name": "level 5: exact save, lock, restore, ten questions, submit retry, result, review and replay",
+    "status": "PASS"
+  },
+  {
+    "name": "shared styles: five quiz types, draft/retry/submit/review and identical writes",
+    "status": "PASS"
+  }
+]

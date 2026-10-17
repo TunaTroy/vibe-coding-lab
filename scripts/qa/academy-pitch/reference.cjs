@@ -1,0 +1,6 @@
+const fs=require('fs'),path=require('path');
+const root=path.resolve(__dirname,'../../..');
+const {chromium}=require(path.join(root,'.local-backups/level3-uat-tools/node_modules/playwright-core'));
+(async()=>{const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1363,height:900}});const out=path.join(root,'docs/qa/academy-pitch-20261017');
+try{const res=await page.goto('https://parroto.app/vi/games',{waitUntil:'domcontentloaded',timeout:20000});await page.waitForTimeout(2000);await page.screenshot({path:path.join(out,'parroto-reference.png'),fullPage:true});const data=await page.evaluate(()=>({title:document.title,text:document.body.innerText.slice(0,1800),headings:[...document.querySelectorAll('h1,h2,h3')].slice(0,8).map(e=>({text:e.textContent,font:getComputedStyle(e).fontFamily,size:getComputedStyle(e).fontSize,weight:getComputedStyle(e).fontWeight}))}));fs.writeFileSync(path.join(out,'reference.json'),JSON.stringify({status:res.status(),...data},null,2));console.log(JSON.stringify(data));}catch(e){fs.writeFileSync(path.join(out,'reference.json'),JSON.stringify({error:e.message}));console.log(e.message)}finally{await browser.close()}})();

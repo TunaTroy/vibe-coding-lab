@@ -1,0 +1,21 @@
+.rounded-dna-panel {
+    border-radius: var(--dna-radius-panel)
+}
+.bg-dna-shell\/95 {
+    background-color: rgb(var(--dna-shell) / 0.95)
+}
+.text-dna-reading {
+    font-size: 1.125rem;
+    line-height: 1.65;
+    --tw-text-opacity: 1;
+    color: rgb(var(--dna-reading) / var(--tw-text-opacity, 1))
+}
+.text-dna-selected {
+    --tw-text-opacity: 1;
+    color: rgb(var(--dna-selected) / var(--tw-text-opacity, 1))
+}
+.shadow-dna-raised {
+    --tw-shadow: var(--dna-shadow-raised);
+    --tw-shadow-colored: var(--dna-shadow-raised);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}

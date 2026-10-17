@@ -1,0 +1,23 @@
+{
+  "mode": "after",
+  "capturedAt": "2026-10-17T09:58:21.886Z",
+  "browser": "155.0.8059.80",
+  "assets": [
+    {
+      "file": "index-Dm1R0rLk.css",
+      "sha256": "d04dd177d3df41e86fe833add752d2abf4a14b3029c3f2547ea27843498e6490"
+    },
+    {
+      "file": "index-g9GQXFMa.js",
+      "sha256": "6305fb344e903eaacf4045f6e2c49cbc240f9007e7e2a6f00b1f82261a8a3e59"
+    }
+  ],
+  "network": "All API fulfilled/aborted by test; third-party network blocked; no database",
+  "fixtureTypes": [
+    "MULTIPLE_CHOICE",
+    "FILL_BLANK",
+    "MATCHING",
+    "CLOZE",
+    "TRUE_FALSE_NOT_GIVEN"
+  ]
+}

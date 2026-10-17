@@ -86,22 +86,22 @@ export default function TodoPage() {
       <div className="max-w-2xl mx-auto">
         <Reveal>
           <div className="mb-6">
-            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-gold-deep">
+            <p className="font-sans text-sm text-accent">
               Demo · Fullstack Todo JWT
             </p>
-            <h2 className="font-display mt-1 text-3xl font-extrabold uppercase tracking-wide text-cream">
-              Ghi Chú <span className="text-gold-bright">HLV</span>
+            <h2 className="font-display mt-1 text-3xl font-extrabold text-ink">
+              Ghi Chú <span className="text-accent">HLV</span>
             </h2>
-            <p className="mt-1.5 text-sm text-cream/60">
+            <p className="mt-1.5 text-sm text-muted">
               Lên kế hoạch luyện tập như một huấn luyện viên thực thụ.
             </p>
           </div>
         </Reveal>
 
         <Reveal delay={80}>
-          <Card className="p-6 border-2 border-gold/25">
+          <Card className="p-6 border border-line">
             {error && (
-              <div role="alert" className="anim-shake mb-4 rounded-xl border border-crimson/50 bg-crimson/15 px-4 py-2.5 text-sm text-[#ff9d92]">
+              <div role="alert" className="mb-4 rounded-xl border border-error bg-error-soft px-4 py-2.5 text-sm text-error">
                 {error}
               </div>
             )}
@@ -122,14 +122,14 @@ export default function TodoPage() {
 
             <div className="mt-6">
               {loading ? (
-                <p className="py-10 text-center font-mono text-sm text-cream/50">Đang tải ghi chú...</p>
+                <p className="py-10 text-center font-sans text-sm text-muted">Đang tải ghi chú...</p>
               ) : (
                 <TodoList todos={todos} onToggle={handleToggle} onDelete={handleDelete} />
               )}
             </div>
 
             {!loading && todos.length > 0 && (
-              <p className="mt-4 pt-4 border-t border-gold/15 font-mono text-xs text-cream/50">
+              <p className="mt-4 pt-4 border-t border-line font-sans text-sm text-muted">
                 {remaining} việc cần làm · {todos.length - remaining} đã hoàn thành 🏆
               </p>
             )}

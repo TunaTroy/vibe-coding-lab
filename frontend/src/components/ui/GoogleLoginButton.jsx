@@ -73,16 +73,16 @@ export default function GoogleLoginButton({ onSuccess, disabled = false }) {
       <button
         type="button"
         disabled
-        className="w-full rounded-xl border border-gold/30 bg-coal/50 px-4 py-3 text-sm font-medium text-cream/60"
+        className="w-full rounded-xl border border-line bg-surface-muted px-4 py-3 text-sm font-medium text-muted"
       >
-        Google login unavailable
+        Đăng nhập Google chưa khả dụng
       </button>
     );
   }
 
   return (
     <div className="w-full flex justify-center">
-      <div ref={buttonRef} className={disabled ? "pointer-events-none opacity-60" : ""} />
+      <div ref={buttonRef} className={disabled ? "pointer-events-none " : ""} />
     </div>
   );
 }

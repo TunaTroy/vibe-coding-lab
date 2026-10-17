@@ -75,13 +75,13 @@ export default function LoginPage() {
       <div className="arena-noise" aria-hidden />
 
       <Reveal className="relative z-10 w-full max-w-md">
-        <Card shine className="p-8 border-2 border-gold/40">
+        <Card shine className="p-5 sm:p-8 border border-line">
           <div className="text-center mb-7">
-            <Crest className="w-16 h-[74px] mx-auto" />
-            <h1 className="font-display mt-4 text-2xl font-extrabold uppercase tracking-wider text-cream">
-              Old Trafford <span className="text-gold-bright">Academy</span>
+            <Crest className="w-12 h-14 mx-auto" />
+            <h1 className="font-display mt-4 text-2xl font-extrabold text-ink">
+              Old Trafford <span className="text-accent">Academy</span>
             </h1>
-            <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.28em] text-gold-deep">
+            <p className="mt-1 font-sans text-sm text-accent">
               Vibe English Lab
             </p>
           </div>
@@ -89,7 +89,7 @@ export default function LoginPage() {
           {serverError && (
             <div
               role="alert"
-              className="anim-shake mb-5 rounded-xl border border-crimson/60 bg-crimson/15 px-4 py-3 text-sm text-[#ff9d92]"
+              className="mb-5 rounded-xl border border-error bg-error-soft px-4 py-3 text-sm text-error"
             >
               {serverError}
             </div>
@@ -120,16 +120,16 @@ export default function LoginPage() {
               className="w-full"
               disabled={submitting}
             >
-              {submitting ? "Đang đăng nhập..." : "Đăng Nhập ⚽"}
+              {submitting ? "Đang đăng nhập..." : "Đăng nhập"}
             </Button>
           </form>
 
           <div className="my-5 flex items-center gap-3">
-            <span className="h-px flex-1 bg-gold/20" />
-            <span className="text-[11px] uppercase tracking-widest text-cream/40">
+            <span className="h-px flex-1 bg-selected-soft" />
+            <span className="text-sm text-muted">
               hoặc
             </span>
-            <span className="h-px flex-1 bg-gold/20" />
+            <span className="h-px flex-1 bg-selected-soft" />
           </div>
 
           <GoogleLoginButton
@@ -137,18 +137,18 @@ export default function LoginPage() {
             disabled={googleLoading}
           />
 
-          <p className="mt-6 text-center text-sm text-cream/60">
+          <p className="mt-6 text-center text-sm text-muted">
             Chưa có tài khoản?{" "}
             <Link
               to="/register"
-              className="font-bold text-gold-bright hover:underline underline-offset-4"
+              className="inline-flex min-h-11 items-center font-bold text-accent hover:underline underline-offset-4"
             >
               Đăng ký ngay
             </Link>
           </p>
         </Card>
 
-        <p className="mt-4 text-center text-xs text-cream/40">
+        <p className="mt-4 text-center text-sm text-muted">
           Học vui mỗi ngày · Tiến bộ từng trận
         </p>
       </Reveal>

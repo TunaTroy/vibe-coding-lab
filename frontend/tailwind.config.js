@@ -1,12 +1,26 @@
 /** @type {import('tailwindcss').Config} */
-// Tailwind v3 — token màu MU (đỏ Quỷ + vàng gold) từng hardcode inline
-// trong code gốc nay tập trung tại đây. Mọi class như text-cream,
-// bg-pitch, border-gold/25, from-crimson/40... giữ nguyên như bản cũ.
+// Semantic surfaces/states come from index.css; football brand colors remain.
 export default {
   content: ["./index.html", "./src/**/*.{js,jsx}"],
   theme: {
     extend: {
       colors: {
+        canvas: "var(--color-canvas)",
+        surface: "var(--color-surface)",
+        "surface-muted": "var(--color-surface-muted)",
+        ink: "var(--color-ink)",
+        muted: "var(--color-muted)",
+        line: "var(--color-line)",
+        accent: "var(--color-accent)",
+        training: "var(--color-training)",
+        "training-soft": "var(--color-training-soft)",
+        selected: "var(--color-selected)",
+        "selected-soft": "var(--color-selected-soft)",
+        success: "var(--color-success)",
+        "success-soft": "var(--color-success-soft)",
+        error: "var(--color-error)",
+        "error-soft": "var(--color-error-soft)",
+        focus: "var(--color-focus)",
         night: "#120c0c",
         coal: "#1a1a1a",
         pitch: "#131313",

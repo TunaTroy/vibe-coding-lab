@@ -1,0 +1,4 @@
+{
+  "status": "PASS",
+  "checks": "[\"selection and replacement stay editable without saving\",\"clear resets draft and disables confirmation\",\"restored scalar draft is visible and editable\",\"server confirmed answer wins over contradictory draft\",\"explicit pending confirmation guards rapid double clicks\",\"failed save preserves selection and supports direct retry\",\"Boss uses parent draft and only Boss confirmation\",\"Boss server feedback still marks the correct enum\",\"instructions distinguish contradiction from missing information and saving from grading\",\"storage failure is visible without blocking selection\",\"private source metadata is never rendered\"]"
+}

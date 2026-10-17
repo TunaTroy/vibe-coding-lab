@@ -1,0 +1,792 @@
+{
+  "screenshots": 125,
+  "textSamples": 2914,
+  "uniqueColorPairs": 46,
+  "failedTextSamples": 0,
+  "placeholderSamples": 36,
+  "pairs": [
+    {
+      "text": "Bảng xếp hạng",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        67,
+        60,
+        60
+      ],
+      "ratio": 8.87,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "🏆 Bảng Xếp Hạng Tổng",
+      "placeholder": false,
+      "foreground": [
+        40,
+        37,
+        36
+      ],
+      "background": [
+        245,
+        242,
+        236
+      ],
+      "ratio": 13.62,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "text": "← Quay lại Trang Chủ",
+      "placeholder": false,
+      "foreground": [
+        98,
+        91,
+        85
+      ],
+      "background": [
+        245,
+        242,
+        236
+      ],
+      "ratio": 5.97,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Thử lại",
+      "placeholder": false,
+      "foreground": [
+        40,
+        37,
+        36
+      ],
+      "background": [
+        255,
+        253,
+        248
+      ],
+      "ratio": 14.97,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Đang chọn · chọn đáp án",
+      "placeholder": false,
+      "foreground": [
+        36,
+        78,
+        138
+      ],
+      "background": [
+        237,
+        243,
+        252
+      ],
+      "ratio": 7.44,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Đây là lời giải fixture dùng riêng cho kiểm thử giao diện. Chủ ngữ và ",
+      "placeholder": false,
+      "foreground": [
+        40,
+        37,
+        36
+      ],
+      "background": [
+        237,
+        243,
+        252
+      ],
+      "ratio": 13.64,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "A",
+      "placeholder": false,
+      "foreground": [
+        19,
+        19,
+        19
+      ],
+      "background": [
+        237,
+        243,
+        252
+      ],
+      "ratio": 16.66,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "“Mai and her teammates read English stories on Fridays.”",
+      "placeholder": false,
+      "foreground": [
+        36,
+        78,
+        138
+      ],
+      "background": [
+        255,
+        253,
+        248
+      ],
+      "ratio": 8.16,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "3",
+      "placeholder": false,
+      "foreground": [
+        156,
+        35,
+        55
+      ],
+      "background": [
+        237,
+        243,
+        252
+      ],
+      "ratio": 6.95,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Vào học →",
+      "placeholder": false,
+      "foreground": [
+        255,
+        255,
+        255
+      ],
+      "background": [
+        200,
+        16,
+        46
+      ],
+      "ratio": 5.88,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "1.234.567.886",
+      "placeholder": false,
+      "foreground": [
+        156,
+        35,
+        55
+      ],
+      "background": [
+        255,
+        253,
+        248
+      ],
+      "ratio": 7.63,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Chưa có chương học nào. Hãy quay lại sau nhé!",
+      "placeholder": false,
+      "foreground": [
+        98,
+        91,
+        85
+      ],
+      "background": [
+        255,
+        253,
+        248
+      ],
+      "ratio": 6.56,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Học viên 3",
+      "placeholder": false,
+      "foreground": [
+        40,
+        37,
+        36
+      ],
+      "background": [
+        238,
+        234,
+        226
+      ],
+      "ratio": 12.68,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "…",
+      "placeholder": false,
+      "foreground": [
+        98,
+        91,
+        85
+      ],
+      "background": [
+        238,
+        234,
+        226
+      ],
+      "ratio": 5.56,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "...",
+      "placeholder": false,
+      "foreground": [
+        156,
+        35,
+        55
+      ],
+      "background": [
+        238,
+        234,
+        226
+      ],
+      "ratio": 6.46,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Đáp án đúng",
+      "placeholder": false,
+      "foreground": [
+        33,
+        97,
+        71
+      ],
+      "background": [
+        237,
+        248,
+        241
+      ],
+      "ratio": 6.73,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "A",
+      "placeholder": false,
+      "foreground": [
+        255,
+        255,
+        255
+      ],
+      "background": [
+        33,
+        97,
+        71
+      ],
+      "ratio": 7.33,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Đúng (TRUE)",
+      "placeholder": false,
+      "foreground": [
+        40,
+        37,
+        36
+      ],
+      "background": [
+        237,
+        248,
+        241
+      ],
+      "ratio": 13.98,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Câu trả lời của em",
+      "placeholder": false,
+      "foreground": [
+        98,
+        91,
+        85
+      ],
+      "background": [
+        237,
+        248,
+        241
+      ],
+      "ratio": 6.13,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Xác nhận đáp án →",
+      "placeholder": false,
+      "foreground": [
+        98,
+        91,
+        85
+      ],
+      "background": [
+        228,
+        223,
+        215
+      ],
+      "ratio": 5.03,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Thì",
+      "placeholder": false,
+      "foreground": [
+        156,
+        35,
+        55
+      ],
+      "background": [
+        245,
+        242,
+        236
+      ],
+      "ratio": 6.94,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "text": "Chưa ghép",
+      "placeholder": false,
+      "foreground": [
+        36,
+        78,
+        138
+      ],
+      "background": [
+        238,
+        234,
+        226
+      ],
+      "ratio": 6.91,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Chốt đáp án",
+      "placeholder": false,
+      "foreground": [
+        255,
+        255,
+        255
+      ],
+      "background": [
+        156,
+        35,
+        55
+      ],
+      "ratio": 7.75,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Mật khẩu phải có ít nhất 8 ký tự.",
+      "placeholder": false,
+      "foreground": [
+        163,
+        33,
+        53
+      ],
+      "background": [
+        255,
+        253,
+        248
+      ],
+      "ratio": 7.31,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "TẠM DỪNG",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        33,
+        21,
+        26
+      ],
+      "ratio": 14.66,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "BOSS BATTLE",
+      "placeholder": false,
+      "foreground": [
+        240,
+        192,
+        64
+      ],
+      "background": [
+        33,
+        21,
+        26
+      ],
+      "ratio": 10.38,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Học tiếng Anh.Chinh phục từng thì.",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        50,
+        27,
+        34
+      ],
+      "ratio": 13.22,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "text": "60 / 100 HP",
+      "placeholder": false,
+      "foreground": [
+        240,
+        192,
+        64
+      ],
+      "background": [
+        50,
+        27,
+        34
+      ],
+      "ratio": 9.36,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Vibe English Lab",
+      "placeholder": false,
+      "foreground": [
+        218,
+        165,
+        32
+      ],
+      "background": [
+        31,
+        26,
+        27
+      ],
+      "ratio": 7.66,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "NguyenMinhAnhTenHocVienRatDaiDeKiemTraGiaoDien",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        31,
+        26,
+        27
+      ],
+      "ratio": 14.19,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Đăng xuất",
+      "placeholder": false,
+      "foreground": [
+        207,
+        197,
+        189
+      ],
+      "background": [
+        31,
+        26,
+        27
+      ],
+      "ratio": 10.1,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Trang chủ",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        71,
+        33,
+        42
+      ],
+      "ratio": 11.45,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Mỗi bài học là một bước tiến",
+      "placeholder": false,
+      "foreground": [
+        207,
+        197,
+        189
+      ],
+      "background": [
+        67,
+        60,
+        60
+      ],
+      "ratio": 6.31,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "NguyenMinhAnhTenHocVienRatDaiDeKiemTraGiaoDien",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        76,
+        67,
+        60
+      ],
+      "ratio": 7.99,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Sân học tập",
+      "placeholder": false,
+      "foreground": [
+        255,
+        215,
+        0
+      ],
+      "background": [
+        36,
+        20,
+        24
+      ],
+      "ratio": 12.6,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "★6 sao",
+      "placeholder": false,
+      "foreground": [
+        255,
+        215,
+        0
+      ],
+      "background": [
+        32,
+        19,
+        22
+      ],
+      "ratio": 12.84,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Chinh phục từng thì.",
+      "placeholder": false,
+      "foreground": [
+        255,
+        215,
+        0
+      ],
+      "background": [
+        50,
+        27,
+        34
+      ],
+      "ratio": 11.38,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "text": "2 thì đang có trong học viện",
+      "placeholder": false,
+      "foreground": [
+        205,
+        192,
+        172
+      ],
+      "background": [
+        50,
+        27,
+        34
+      ],
+      "ratio": 8.91,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "1",
+      "placeholder": false,
+      "foreground": [
+        18,
+        12,
+        12
+      ],
+      "background": [
+        237,
+        243,
+        252
+      ],
+      "ratio": 17.37,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Người gác ngữ pháp",
+      "placeholder": false,
+      "foreground": [
+        255,
+        243,
+        217
+      ],
+      "background": [
+        50,
+        27,
+        34
+      ],
+      "ratio": 14.5,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "text": "Sân đấu đã mở. Bạn sẵn sàng chưa?",
+      "placeholder": false,
+      "foreground": [
+        229,
+        214,
+        205
+      ],
+      "background": [
+        50,
+        27,
+        34
+      ],
+      "ratio": 11.27,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "⭐ 300 · 💰 1.234.567.886",
+      "placeholder": false,
+      "foreground": [
+        98,
+        91,
+        85
+      ],
+      "background": [
+        237,
+        243,
+        252
+      ],
+      "ratio": 5.98,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Máy chủ đang bận. Hãy thử lại sau nhé.",
+      "placeholder": false,
+      "foreground": [
+        163,
+        33,
+        53
+      ],
+      "background": [
+        255,
+        240,
+        240
+      ],
+      "ratio": 6.71,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Vibe English Lab",
+      "placeholder": false,
+      "foreground": [
+        218,
+        165,
+        32
+      ],
+      "background": [
+        24,
+        17,
+        18
+      ],
+      "ratio": 8.32,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "NguyenMinhAnhTenHocVienRatDaiDeKiemTraGiaoDien",
+      "placeholder": false,
+      "foreground": [
+        244,
+        233,
+        206
+      ],
+      "background": [
+        24,
+        17,
+        18
+      ],
+      "ratio": 15.42,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "text": "Đăng xuất",
+      "placeholder": false,
+      "foreground": [
+        207,
+        197,
+        189
+      ],
+      "background": [
+        24,
+        17,
+        18
+      ],
+      "ratio": 10.97,
+      "required": 4.5,
+      "pass": true
+    }
+  ],
+  "scope": "Computed text and solid ancestor background colors; excludes background images/gradients and ancestor opacity. Not a full WCAG audit."
+}

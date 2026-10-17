@@ -1,0 +1,34 @@
+{
+  "comparedFiles": 197,
+  "protectedFiles": 142,
+  "changed": [
+    "frontend/src/components/boss/BossJourneyNode.jsx",
+    "frontend/src/components/boss/boss.css",
+    "frontend/src/components/home/LeaderboardWidget.jsx",
+    "frontend/src/components/home/LearningProgress.jsx",
+    "frontend/src/components/home/StudyModeCard.jsx",
+    "frontend/src/components/layout/AuthenticatedLayout.jsx",
+    "frontend/src/components/layout/PageShell.jsx",
+    "frontend/src/components/layout/SidebarNav.jsx",
+    "frontend/src/components/layout/TopBar.jsx",
+    "frontend/src/components/ui/Button.jsx",
+    "frontend/src/index.css",
+    "frontend/src/main.jsx",
+    "frontend/src/pages/HomePage.jsx",
+    "frontend/src/pages/LevelSelectPage.jsx",
+    "frontend/tailwind.config.js"
+  ],
+  "callbackFiles": [
+    "components/layout/AuthenticatedLayout.jsx",
+    "components/layout/SidebarNav.jsx",
+    "components/layout/PageShell.jsx",
+    "components/home/LearningProgress.jsx",
+    "components/home/LeaderboardWidget.jsx",
+    "components/ui/Button.jsx",
+    "pages/LevelSelectPage.jsx"
+  ],
+  "identicalAnswerSubmitRequests": 65,
+  "contrastSamples": 2380,
+  "contrastFailures": [],
+  "overflow": []
+}

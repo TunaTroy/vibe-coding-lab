@@ -1,0 +1,18 @@
+const fs = require('fs');
+const path = require('path');
+const dir = __dirname;
+const read = file => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shots = read('observed/screenshots.json');
+const groups = Object.groupBy ? Object.groupBy(shots, s => s.state) : shots.reduce((a,s) => ((a[s.state] ||= []).push(s),a),{});
+fs.writeFileSync(path.join(dir,'gallery.html'), '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>HIỆN TẠI · DNA audit</title><style>body{font:16px/1.6 system-ui;margin:24px;background:#f5f2ec;color:#282524}.grid{display:flex;gap:16px;align-items:start}figure{margin:0;flex:1;min-width:0}img{width:100%;height:auto;border:1px solid #d6cfc4}summary{padding:16px;cursor:pointer}a{color:#244e8a}@media(max-width:700px){.grid{display:block}}</style><h1>HIỆN TẠI · Working tree master</h1><p>130 ảnh chụp mới từ bundle đã rebuild. Fixture độc lập, Google Fonts và mọi network ngoài app bị chặn. Không phải thiết kế đề xuất.</p><p><a href="specimen.html">Xem styleboard ĐỀ XUẤT</a> · <a href="dna-design.md">DNA Design</a></p>' + Object.entries(groups).map(([name,rows])=>`<details ${name==='home'?'open':''}><summary>${esc(name)}</summary><div class="grid">${rows.map(s=>`<figure><a href="observed/${esc(s.file)}"><img loading="lazy" src="observed/${esc(s.file)}" alt="${esc(name)} ${s.viewport.width}px"></a><figcaption>${s.viewport.width}×${s.viewport.height} · ${esc(s.route)} · ${esc(s.state)}</figcaption></figure>`).join('')}</div></details>`).join('')+'</html>');
+const css=fs.readFileSync(path.join(dir,'tokens.example.css'),'utf8');
+const colors=Object.fromEntries([...css.matchAll(/--dna-([a-z-]+): (\d+) (\d+) (\d+);/g)].map(m=>[m[1],m.slice(2).map(Number)]));
+const lum = rgb => rgb.map(c=>{c/=255;return c<=.04045?c/12.92:((c+.055)/1.055)**2.4}).reduce((s,c,i)=>s+c*[.2126,.7152,.0722][i],0);
+const ratio = (a,b) => {const l=[lum(a),lum(b)].sort((x,y)=>y-x);return (l[0]+.05)/(l[1]+.05)};
+const pairs=[['ink','reading'],['secondary','surface'],['muted','surface'],['muted','subtle'],['inverse','shell'],['inverse-muted','shell'],['inverse','shell-raised'],['accent','shell'],['accent-ink','accent-soft'],['selected','selected-soft'],['success','success-soft'],['warning','warning-soft'],['error','error-soft'],['info','info-soft'],['disabled-ink','disabled'],['white','brand'],['white','brand-hover'],['white','brand-active'],['control-border','reading',3],['focus','surface',3],['focus-inverse','shell',3],['focus-inverse','shell-raised',3]];
+colors.white=[255,255,255];
+const hex=rgb=>'#'+rgb.map(n=>n.toString(16).padStart(2,'0')).join('');
+const calculated=pairs.map(([fg,bg,minimum=4.5])=>({fg,bg,foreground:hex(colors[fg]),background:hex(colors[bg]),ratio:+ratio(colors[fg],colors[bg]).toFixed(2),minimum,pass:ratio(colors[fg],colors[bg])>=minimum}));
+fs.writeFileSync(path.join(dir,'contrast-proposed.json'),JSON.stringify({method:'sRGB relative luminance; opaque proposed token pairs; not whole-app WCAG certification',pairs:calculated,currentFocusOnHero:{foreground:'#1d5bb5',background:'#321b22',ratio:+ratio([29,91,181],[50,27,34]).toFixed(2)}},null,2));
+console.log(JSON.stringify(calculated));

@@ -5,6 +5,7 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./app/App";
 import { AuthProvider } from "./hooks/useAuth";
 import "./index.css";
+import "./academy.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>

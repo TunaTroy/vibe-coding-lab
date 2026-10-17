@@ -13,19 +13,19 @@ export default function Input({ label, error, type = "text", className = "", ...
 
   return (
     <div className={className}>
-      <label htmlFor={id} className="block text-xs font-bold uppercase tracking-wider text-gold mb-1.5">
+      <label htmlFor={id} className="block text-sm font-bold text-accent mb-1.5">
         {label}
       </label>
       <div className="relative">
         <input
           id={id}
           type={resolvedType}
-          className={`w-full rounded-xl border bg-pitch/70 px-4 py-3 text-sm text-cream placeholder:text-cream/30
+          className={`academy-input ${isPassword ? "academy-input--password" : ""} w-full rounded-xl border bg-surface px-4 py-3 text-ink placeholder:text-muted
             outline-none transition-all duration-200
             ${
               error
-                ? "border-crimson/70 focus:border-crimson focus:shadow-[0_0_0_3px_rgba(200,16,46,0.15)]"
-                : "border-gold/25 focus:border-gold focus:shadow-[0_0_0_3px_rgba(240,192,64,0.12)]"
+                ? "border-error"
+                : "border-line"
             }`}
           aria-invalid={Boolean(error)}
           aria-describedby={error ? `${id}-error` : undefined}
@@ -35,7 +35,7 @@ export default function Input({ label, error, type = "text", className = "", ...
           <button
             type="button"
             onClick={() => setShowPassword((v) => !v)}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-cream/40 hover:text-gold transition-colors"
+            className="absolute right-1 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-lg text-muted hover:text-accent transition-colors"
             aria-label={showPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"}
           >
             {showPassword ? (
@@ -53,7 +53,7 @@ export default function Input({ label, error, type = "text", className = "", ...
         )}
       </div>
       {error && (
-        <p id={`${id}-error`} role="alert" className="anim-rise mt-1.5 text-xs font-medium text-[#ff8a7a]">
+        <p id={`${id}-error`} role="alert" className="mt-1.5 text-sm font-medium text-error">
           {error}
         </p>
       )}

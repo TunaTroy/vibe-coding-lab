@@ -1,0 +1,196 @@
+{
+  "base": "6a05cbe5f4dff0b4cdc150c175825998f64978f6",
+  "protectedFileCount": 132,
+  "evidence": [
+    {
+      "file": "frontend/src/app/App.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/boss/BattleQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/boss/BossIntro.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/boss/BossJourneyNode.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/boss/BossResult.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/home/LeaderboardWidget.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/home/LearningProgress.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/home/RankingPanel.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/home/StudyModeCard.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/home/UpcomingFeatures.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/layout/AuthenticatedLayout.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/layout/SidebarNav.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/layout/TopBar.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/quiz/AnswerReviewQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/quiz/type/ClozeQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/quiz/type/FillBlankQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/quiz/type/MatchingQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/quiz/type/MultipleChoiceQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/quiz/type/TrueFalseNotGivenQuestion.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/todos/TodoList.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/ui/Button.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "presentation variants only"
+    },
+    {
+      "file": "frontend/src/components/ui/Card.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/ui/GoogleLoginButton.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/ui/Input.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/components/ui/ResultModal.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UI focus effect only; reviewed separately"
+    },
+    {
+      "file": "frontend/src/pages/HomePage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/LeaderboardPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/LevelAttemptReviewPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/LevelSelectPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/LoginPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/NotFoundPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/PlayLevelPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/ProfilePage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/RegisterPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/ShopPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/TenseSelectPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/TodoPage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    },
+    {
+      "file": "frontend/src/pages/WarModePage.jsx",
+      "callbacksKeysAndInteractionProps": "UNCHANGED",
+      "logic": "UNCHANGED"
+    }
+  ]
+}

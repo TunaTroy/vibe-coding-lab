@@ -1,0 +1,208 @@
+{
+  "method": "sRGB relative luminance; opaque proposed token pairs; not whole-app WCAG certification",
+  "pairs": [
+    {
+      "fg": "ink",
+      "bg": "reading",
+      "foreground": "#282524",
+      "background": "#fffdf8",
+      "ratio": 14.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "secondary",
+      "bg": "surface",
+      "foreground": "#514942",
+      "background": "#fffdf8",
+      "ratio": 8.67,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "surface",
+      "foreground": "#625b55",
+      "background": "#fffdf8",
+      "ratio": 6.56,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "muted",
+      "bg": "subtle",
+      "foreground": "#625b55",
+      "background": "#eeeae2",
+      "ratio": 5.56,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "inverse",
+      "bg": "shell",
+      "foreground": "#f4e9ce",
+      "background": "#21171b",
+      "ratio": 14.46,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "inverse-muted",
+      "bg": "shell",
+      "foreground": "#cfc5bd",
+      "background": "#21171b",
+      "ratio": 10.29,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "inverse",
+      "bg": "shell-raised",
+      "foreground": "#f4e9ce",
+      "background": "#352129",
+      "ratio": 12.42,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "accent",
+      "bg": "shell",
+      "foreground": "#f0c040",
+      "background": "#21171b",
+      "ratio": 10.24,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "accent-ink",
+      "bg": "accent-soft",
+      "foreground": "#6b4b00",
+      "background": "#fff2c7",
+      "ratio": 7.14,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "selected",
+      "bg": "selected-soft",
+      "foreground": "#244e8a",
+      "background": "#edf3fc",
+      "ratio": 7.44,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "success",
+      "bg": "success-soft",
+      "foreground": "#216147",
+      "background": "#edf8f1",
+      "ratio": 6.73,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "warning",
+      "bg": "warning-soft",
+      "foreground": "#825300",
+      "background": "#fff4d8",
+      "ratio": 6.02,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "error",
+      "bg": "error-soft",
+      "foreground": "#a32135",
+      "background": "#fff0f0",
+      "ratio": 6.71,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "info",
+      "bg": "info-soft",
+      "foreground": "#28566a",
+      "background": "#edf6fa",
+      "ratio": 7.29,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "disabled-ink",
+      "bg": "disabled",
+      "foreground": "#625b55",
+      "background": "#e4dfd7",
+      "ratio": 5.03,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "white",
+      "bg": "brand",
+      "foreground": "#ffffff",
+      "background": "#c8102e",
+      "ratio": 5.88,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "white",
+      "bg": "brand-hover",
+      "foreground": "#ffffff",
+      "background": "#9c2337",
+      "ratio": 7.75,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "white",
+      "bg": "brand-active",
+      "foreground": "#ffffff",
+      "background": "#7d1d2c",
+      "ratio": 10.08,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "control-border",
+      "bg": "reading",
+      "foreground": "#8a8076",
+      "background": "#fffdf8",
+      "ratio": 3.8,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "fg": "focus",
+      "bg": "surface",
+      "foreground": "#1d5bb5",
+      "background": "#fffdf8",
+      "ratio": 6.42,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "fg": "focus-inverse",
+      "bg": "shell",
+      "foreground": "#ffd766",
+      "background": "#21171b",
+      "ratio": 12.6,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "fg": "focus-inverse",
+      "bg": "shell-raised",
+      "foreground": "#ffd766",
+      "background": "#352129",
+      "ratio": 10.82,
+      "minimum": 3,
+      "pass": true
+    }
+  ],
+  "currentFocusOnHero": {
+    "foreground": "#1d5bb5",
+    "background": "#321b22",
+    "ratio": 2.44
+  }
+}
