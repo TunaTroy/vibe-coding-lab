@@ -1,4 +1,4 @@
-# 📦 Frontend refactor — Troy (Old Trafford Academy · Vibe English Lab)
+# 📦 Frontend refactor — Troy (Sun Academy · English Game)
 
 > **Môi trường GIỮ NGUYÊN 100%** như dự án gốc: JavaScript (.jsx/.js),
 > Vite 5.4.10, Tailwind CSS 3.4.16 + PostCSS 8.4.49 + Autoprefixer 10.4.20,

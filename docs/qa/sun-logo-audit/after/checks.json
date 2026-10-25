@@ -1,0 +1,531 @@
+{
+  "phase": "after",
+  "checks": [
+    {
+      "name": "login",
+      "file": "1440-login.png",
+      "route": "/login",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "register",
+      "file": "1440-register.png",
+      "route": "/register",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "home",
+      "file": "1440-home.png",
+      "route": "/home",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "tenses",
+      "file": "1440-tenses.png",
+      "route": "/tenses",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "journey",
+      "file": "1440-journey.png",
+      "route": "/tenses/t1/levels",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "play",
+      "file": "1440-play.png",
+      "route": "/play/l1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "level-result",
+      "file": "1440-level-result.png",
+      "route": "/play/l1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "review",
+      "file": "1440-review.png",
+      "route": "/play/l1/review/a1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-normal",
+      "file": "1440-boss-normal.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-dark-preference",
+      "file": "1440-boss-dark-preference.png",
+      "route": "/bosses/b1",
+      "colorScheme": "dark",
+      "fixture": true
+    },
+    {
+      "name": "boss-result",
+      "file": "1440-boss-result.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-locked",
+      "file": "1440-boss-locked.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-error",
+      "file": "1440-boss-error.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-loading",
+      "file": "1440-boss-loading.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "404",
+      "file": "1440-404.png",
+      "route": "/brand-audit-not-found",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "login",
+      "file": "390-login.png",
+      "route": "/login",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "register",
+      "file": "390-register.png",
+      "route": "/register",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "home",
+      "file": "390-home.png",
+      "route": "/home",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "drawer",
+      "file": "390-drawer.png",
+      "route": "/home",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "tenses",
+      "file": "390-tenses.png",
+      "route": "/tenses",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "journey",
+      "file": "390-journey.png",
+      "route": "/tenses/t1/levels",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "play",
+      "file": "390-play.png",
+      "route": "/play/l1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "level-result",
+      "file": "390-level-result.png",
+      "route": "/play/l1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "review",
+      "file": "390-review.png",
+      "route": "/play/l1/review/a1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-normal",
+      "file": "390-boss-normal.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-dark-preference",
+      "file": "390-boss-dark-preference.png",
+      "route": "/bosses/b1",
+      "colorScheme": "dark",
+      "fixture": true
+    },
+    {
+      "name": "boss-result",
+      "file": "390-boss-result.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-locked",
+      "file": "390-boss-locked.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-error",
+      "file": "390-boss-error.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "boss-loading",
+      "file": "390-boss-loading.png",
+      "route": "/bosses/b1",
+      "colorScheme": "light",
+      "fixture": true
+    },
+    {
+      "name": "404",
+      "file": "390-404.png",
+      "route": "/brand-audit-not-found",
+      "colorScheme": "light",
+      "fixture": true
+    }
+  ],
+  "favicon": "/favicon.svg?v=sun-20261024",
+  "cache": {
+    "workers": 0,
+    "cacheStorage": []
+  },
+  "pageErrors": [],
+  "apiRequests": [
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses/t1/journey",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses/t1/journey",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/attempts/completed/t1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/l1/attempts",
+      "method": "POST"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/attempts/a1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/attempts/a1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/api/boss-attempts/ba1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/api/boss-attempts/ba1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses/t1/journey",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/tenses/t1/journey",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/attempts/completed/t1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/l1/attempts",
+      "method": "POST"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/attempts/a1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/leaderboard",
+      "method": "GET"
+    },
+    {
+      "path": "/api/levels/attempts/a1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/api/boss-attempts/ba1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/api/boss-attempts/ba1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/bosses/b1",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    }
+  ],
+  "limitations": [
+    "HTTP fixtures only; real authenticated accounts and database were not used.",
+    "Headless Chrome has no tab strip to inspect visually.",
+    "No separate dark theme or collapsed sidebar rail exists in source."
+  ]
+}

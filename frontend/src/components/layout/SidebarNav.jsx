@@ -2,7 +2,8 @@ import { useEffect, useRef } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 
 import { useAuth } from "../../hooks/useAuth";
-import { Crest, displayName } from "./PageShell";
+import { displayName } from "./PageShell";
+import BrandLogo from "../ui/BrandLogo";
 
 const PRIMARY = [
   { to: "/home", label: "Trang chủ", icon: "home" },
@@ -35,10 +36,10 @@ function SidebarContents({ onClose, onLogout }) {
   return (
     <>
       <div className="flex items-center gap-3 px-5 pb-7 pt-6">
-        <Crest className="h-12 w-11 shrink-0" />
+        <BrandLogo className="h-12 w-12" />
         <div className="min-w-0">
-          <p className="text-[11px] font-semibold  text-accent">Vibe English Lab</p>
-          <p className="mt-0.5 font-display text-base font-bold leading-tight text-ink">Football Academy</p>
+          <p className="text-[11px] font-semibold  text-accent">English Game</p>
+          <p className="mt-0.5 font-display text-base font-bold leading-tight text-ink">Sun Academy</p>
         </div>
         <button type="button" onClick={onClose} className="ml-auto flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-line text-ink xl:hidden" aria-label="Đóng menu">✕</button>
       </div>

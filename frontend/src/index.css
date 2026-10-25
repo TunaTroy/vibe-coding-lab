@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Football academy: bright surfaces, green actions, blue selection.
+/* Sun Academy: bright surfaces, green actions, blue selection.
    Tailwind semantic colors reference these tokens. */
 :root {
   --color-night: #120c0c;

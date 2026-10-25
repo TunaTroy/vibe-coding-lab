@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "route": "/login",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/register",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/home",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/login",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/register",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/home",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/login",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/register",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/home",
+      "overflow": false
+    }
+  ],
+  "favicon": "/favicon.svg",
+  "pageErrors": [],
+  "api": "isolated read-only fixtures"
+}

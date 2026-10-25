@@ -1,0 +1,33 @@
+{
+  "origin": "https://sun-academy.vercel.app",
+  "userId": "cmvm8aslo0000ssaf2miz6f42",
+  "testAccount": "qa-deploy-1792836051138@example.test",
+  "checks": [
+    "HTTPS registration through UI and secure HttpOnly session",
+    "logout and password login through UI",
+    "student admin denial and cross-origin write denial",
+    "real curriculum loaded; next Level and Boss locked for new account",
+    "browser answer click saves to server and survives reload",
+    "Level 1: real questions, grading, review, award 10, duplicate submit safe",
+    "Level 2: real questions, grading, review, award 15, duplicate submit safe",
+    "Matching draft survives reload without premature server save",
+    "Level 3: real questions, grading, review, award 20, duplicate submit safe",
+    "Level 4: real questions, grading, review, award 30, duplicate submit safe",
+    "Level 5: real questions, grading, review, award 40, duplicate submit safe",
+    "Level 1 replay: real questions, grading, review, award 0, duplicate submit safe",
+    "Boss: unlock, ten answers, result, Coin and duplicate answer safety",
+    "Boss replay: unlock, ten answers, result, Coin and duplicate answer safety",
+    "direct route refresh: home, journey, Level result/review, Boss",
+    "mobile layout, drawer, approved sun logo and versioned SVG favicon",
+    "reload preserves session, five completed Levels, Boss, six claims and 175 Coin",
+    "next production deployment preserves login, completed attempts, progression and 175 Coin"
+  ],
+  "coinBalance": 175,
+  "status": "PASS",
+  "pageErrors": [],
+  "limitations": [
+    "Google OAuth not enabled: requires owner Cloud Console origin setup.",
+    "Favicon file verified in clean context; no headless tab strip screenshot.",
+    "Desktop/mobile viewports in Chrome; no physical-device or load test."
+  ]
+}

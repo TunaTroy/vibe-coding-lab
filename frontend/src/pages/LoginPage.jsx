@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-import { Crest } from "../components/layout/PageShell";
+import BrandLogo from "../components/ui/BrandLogo";
 import Button from "../components/ui/Button";
 import Card from "../components/ui/Card";
 import GoogleLoginButton from "../components/ui/GoogleLoginButton";
@@ -77,12 +77,12 @@ export default function LoginPage() {
       <Reveal className="relative z-10 w-full max-w-md">
         <Card shine className="p-5 sm:p-8 border border-line">
           <div className="text-center mb-7">
-            <Crest className="w-12 h-14 mx-auto" />
+            <BrandLogo className="h-12 w-12 mx-auto" />
             <h1 className="font-display mt-4 text-2xl font-extrabold text-ink">
-              Old Trafford <span className="text-accent">Academy</span>
+              Sun <span className="text-accent">Academy</span>
             </h1>
             <p className="mt-1 font-sans text-sm text-accent">
-              Vibe English Lab
+              English Game
             </p>
           </div>
 

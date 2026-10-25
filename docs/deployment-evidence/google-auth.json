@@ -1,0 +1,24 @@
+{
+  "origin": "https://sun-academy.vercel.app",
+  "deploymentId": "dpl_4uUpgWwph29FrGjDuF75FvBgJ6EH",
+  "checkedAt": "2026-10-25T07:24:16.827Z",
+  "checks": [
+    "Public production health",
+    "Production frontend bundle contains requested Google Client ID",
+    "Google backend configured and rejects invalid token",
+    "Email/password login through production UI",
+    "Email session persists after reload",
+    "Production session cookie Secure HttpOnly SameSite=Lax",
+    "Logout clears production session"
+  ],
+  "limitations": [
+    "Real Google account sign-in and Google session persistence require the account owner; no Google credential was supplied."
+  ],
+  "status": "GOOGLE_ORIGIN_CONFIGURATION_REQUIRED",
+  "googleError": {
+    "httpStatus": 403,
+    "message": "[GSI_LOGGER]: The given origin is not allowed for the given client ID.",
+    "endpoint": "https://accounts.google.com/gsi/button"
+  },
+  "testAccount": "qa-google-deploy-1792913053585@example.test"
+}

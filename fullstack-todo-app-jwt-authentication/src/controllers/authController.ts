@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { AuthService } from '../services/authService';
 import { googleLoginSchema, loginSchema, registerSchema } from '../validators/authValidators';
 import { Role } from '@prisma/client';
+import { env } from '../config/env';
 
 export class AuthController {
   constructor(private readonly authService: AuthService) {}
@@ -64,6 +65,7 @@ export class AuthController {
   };
 
   googleLogin = async (req: Request, res: Response, next: NextFunction) => {
+    if (!env.GOOGLE_CLIENT_ID) return res.status(503).json({ message: 'Google login is not configured.' });
     try {
       const payload = googleLoginSchema.parse(req.body);
       const result = await this.authService.loginWithGoogle(payload.idToken);

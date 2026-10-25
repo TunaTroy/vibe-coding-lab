@@ -1,6 +1,7 @@
 ```
 # Dependencies
 node_modules/
+.vercel/
 
 # Build artifacts
 dist/
@@ -67,3 +68,5 @@ coverage/
 *.a
 *.out
 ```
+.vercel
+.env*

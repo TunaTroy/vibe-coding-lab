@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "regions": ["sin1"],
+  "installCommand": "npm ci --prefix frontend --include=dev && npm ci --prefix fullstack-todo-app-jwt-authentication --include=dev",
+  "buildCommand": "node scripts/deploy/build.cjs",
+  "outputDirectory": "frontend/dist",
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 60,
+      "includeFiles": "fullstack-todo-app-jwt-authentication/node_modules/.prisma/client/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/auth/(.*)", "destination": "/api/index" },
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/health", "destination": "/api/index" },
+    { "source": "/todos", "has": [{ "type": "header", "key": "accept", "value": ".*application/json.*" }], "destination": "/api/index" },
+    { "source": "/todos/:id", "destination": "/api/index" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -8,7 +8,8 @@
 
 const databaseUrl = getRequiredEnv('DATABASE_URL');
 const jwtSecret = getRequiredEnv('JWT_SECRET');
-const googleClientId = getRequiredEnv('GOOGLE_CLIENT_ID');
+// Email/password auth remains available before a Google Web client is configured.
+const googleClientId = process.env.GOOGLE_CLIENT_ID?.trim() ?? '';
 
 export const env = {
   PORT: Number(process.env.PORT ?? 4000),

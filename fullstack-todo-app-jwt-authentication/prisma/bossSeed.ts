@@ -26,6 +26,8 @@ const questions: SeedQuestion[] = [
   { code: 'l5-4', order: 5, type: 'TRUE_FALSE_NOT_GIVEN', prompt: 'Đọc và chọn Đúng, Sai hoặc Không đề cập.', payload: { passage: 'Mai drinks water before every match.', statement: 'Mai drinks water after every match.' }, correctAnswer: 'FALSE', explanation: 'Đoạn văn nói trước trận, không phải sau trận.' },
 ];
 
+export { questions as bossSeedQuestions };
+
 export async function seedBoss(prisma: PrismaClient, tenseId: string) {
   const levels = await prisma.level.findMany({ where: { tenseId, order: { gte: 1, lte: 5 } } });
   if (levels.length !== 5) throw new Error('Boss seed requires Present Simple levels 1–5.');

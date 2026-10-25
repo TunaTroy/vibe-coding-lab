@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { useAuth } from "../../hooks/useAuth";
-import { Crest, displayName } from "./PageShell";
+import { displayName } from "./PageShell";
+import BrandLogo from "../ui/BrandLogo";
 import AcademyIcon from "../ui/AcademyIcon";
 import { fetchLeaderboard } from "../../services/leaderboardService";
 
@@ -38,7 +39,7 @@ export default function TopBar({ onMenuToggle, isMenuOpen }) {
         <button type="button" onClick={onMenuToggle} className="academy-menu-button xl:hidden" aria-label="Mở menu" aria-haspopup="dialog" aria-expanded={isMenuOpen}>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><path d="M4 6h16M4 12h16M4 18h16" /></svg>
         </button>
-        <Crest className="hidden h-9 w-8 shrink-0 sm:block xl:hidden" />
+        <BrandLogo className="hidden h-9 w-9 sm:block xl:hidden" />
         <p className="topbar-page-label">{pageLabel(location.pathname)}</p>
       </div>
       <div className="topbar-account">

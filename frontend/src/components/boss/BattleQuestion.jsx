@@ -1,4 +1,5 @@
 import QuestionRenderer from "../quiz/QuestionRenderer";
+import BrandLogo from "../ui/BrandLogo";
 
 function answerText(question, answer) {
   if (answer === null || answer === undefined) return "";
@@ -29,7 +30,7 @@ export default function BattleQuestion({ question, selected, onSelect, onConfirm
   return (
     <section className={`battle-question ${feedback ? `battle-question--${feedback.isCorrect ? "correct" : "incorrect"}` : ""}`} aria-label={`Câu hỏi ${question.position}`}>
       <div className="battle-question__head">
-        <div className="battle-question__crest" aria-hidden><svg viewBox="0 0 32 32" fill="none"><path d="M16 2 28 7v9c0 7-5 12-12 14C9 28 4 23 4 16V7Z" stroke="currentColor" strokeWidth="2" /><path d="M10 12q3-1 6 1 3-2 6-1v9q-3-1-6 1-3-2-6-1Z" fill="currentColor" /><path d="M16 13v9" stroke="#1b1a14" strokeWidth="1.4" /></svg></div>
+        <BrandLogo className="h-8 w-8" />
         <div><p className="battle-question__eyebrow">Thử thách trên sân</p><p className="battle-question__sub">Trả lời đúng để tung đòn vào Boss</p></div>
         <span className="battle-question__number">#{String(question.position).padStart(2, "0")}</span>
       </div>

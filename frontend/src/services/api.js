@@ -8,7 +8,8 @@
    ============================================================ */
 
 /** Mặc định trỏ đúng PORT backend (không để rỗng chạy mock nữa). */
-export const API_BASE = import.meta.env.VITE_API_URL ?? "http://localhost:4000";
+// Production always uses the deployed origin; never bake a local .env URL in.
+export const API_BASE = import.meta.env.PROD ? "" : (import.meta.env.VITE_API_URL ?? "http://localhost:4000");
 
 export function toApiError(status, message, errors) {
   return { status, message, errors };
@@ -61,7 +62,7 @@ export async function apiFetch(path, options = {}) {
     res = await fetch(`${API_BASE}${path}`, {
       method,
       credentials: "include",
-      headers: body !== undefined ? { "Content-Type": "application/json" } : undefined,
+      headers: { Accept: "application/json", ...(body !== undefined ? { "Content-Type": "application/json" } : {}) },
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
   } catch {

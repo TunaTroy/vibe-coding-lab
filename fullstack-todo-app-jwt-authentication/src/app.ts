@@ -12,6 +12,8 @@ import tenseRoutes from './routes/tenseRoutes';
 import { bossRoutes } from './routes/bossRoutes';
 
 export const app = express();
+// Vercel terminates HTTPS in front of the Node function.
+if (process.env.NODE_ENV === 'production') app.set('trust proxy', 1);
 
 // Configure helmet with COOP allowing popups for Google Sign-In
 app.use(
@@ -19,7 +21,18 @@ app.use(
     crossOriginOpenerPolicy: { policy: 'same-origin-allow-popups' },
   })
 );
-app.use(cors({ origin: true, credentials: true }));
+app.use((req, res, next) => {
+  if (process.env.NODE_ENV === 'production') {
+    const origin = req.get('origin');
+    const sameOrigin = `https://${req.get('host')}`;
+    if ((origin && origin !== sameOrigin) ||
+      (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && req.get('sec-fetch-site') === 'cross-site')) {
+      return res.status(403).json({ message: 'Cross-origin request denied.' });
+    }
+  }
+  next();
+});
+app.use(cors({ origin: process.env.NODE_ENV === 'production' ? false : true, credentials: true }));
 app.use(cookieParser());
 app.use(express.json());
 

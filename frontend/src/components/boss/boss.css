@@ -70,7 +70,7 @@
 /* Progress remains before the question. The decorative stage is compact. */
 .battle-arena { width: min(100%, 960px); margin: 0 auto; padding: 16px 24px 32px; }
 .battle-stage { position: relative; min-height: 108px; }
-.battle-stage__stands, .battle-stage__lamp, .battle-stage__beam, .battle-stage__pitch, .battle-stage__platform, .battle-stage__guardian, .battle-stage__shield, .battle-effects { display: none; }
+.battle-stage__stands, .battle-stage__lamp, .battle-stage__beam, .battle-stage__pitch, .battle-stage__platform, .battle-stage__guardian, .battle-stage__brand, .battle-effects { display: none; }
 .battle-hud { display: flex; align-items: center; gap: 16px; padding: 12px 16px; border-radius: 12px; background: #321b22; color: #f4e9ce; }
 .battle-hud__boss { flex: 1; min-width: 0; }
 .battle-hud__label { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; font-size: 14px; font-weight: 600; }
@@ -84,8 +84,6 @@
 .battle-hud__combo { font-size: 12px; color: #f0c040; }
 .battle-question { padding: 24px; border: 1px solid var(--color-line); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
 .battle-question__head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--color-line); }
-.battle-question__crest { flex: 0 0 32px; color: var(--color-accent); }
-.battle-question__crest svg { width: 32px; }
 .battle-question__eyebrow { font-size: 14px; font-weight: 700; color: var(--color-accent); }
 .battle-question__sub, .battle-question__hint { font-size: 14px; color: var(--color-muted); line-height: 1.6; }
 .battle-question__number { margin-left: auto; font-weight: 700; color: var(--color-muted); }

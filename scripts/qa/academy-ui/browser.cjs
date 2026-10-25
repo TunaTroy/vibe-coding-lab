@@ -17,7 +17,7 @@ const payloads = [
   { sentence: 'Mai ___ football with her friends after school.', hint: 'Chú ý chủ ngữ của câu.' },
   { left: ['Mai plays football after school.', 'We read books in the school library.', 'He walks to the stadium with his brother.', 'They practise English together every Friday.'], right: ['Chúng tôi đọc sách ở thư viện trường.', 'Các bạn luyện tiếng Anh cùng nhau mỗi thứ Sáu.', 'Mai chơi bóng đá sau giờ học.', 'Bạn ấy đi bộ đến sân vận động cùng anh trai.'] },
   { segments: ['Every afternoon, Mai ', ' football with her classmates. Her brother ', ' books in the library. They ', ' English together after dinner.'], bank: ['read', 'plays', 'reads', 'practise', 'playing'] },
-  { passage: 'Mai is a student at the football academy. She walks to school with her brother every morning. After school, she practises football with her friends. On Fridays, the team reads English stories in the library. Their teacher helps them understand new words. Mai enjoys learning with her team because everyone can ask questions and share ideas.', statement: 'Mai and her teammates read English stories on Fridays.' },
+  { passage: 'Mai is a student at the Sun Academy. She walks to school with her brother every morning. After school, she practises football with her friends. On Fridays, the team reads English stories in the library. Their teacher helps them understand new words. Mai enjoys learning with her team because everyone can ask questions and share ideas.', statement: 'Mai and her teammates read English stories on Fridays.' },
 ];
 const answers = [0, 'plays', [2, 0, 3, 1], [1, 2, 3], 'TRUE'];
 const user = { id: 'ui-learner', email: 'NguyenMinhAnhTenHocVienRatDaiDeKiemTraGiaoDien@example.test', role: 'STUDENT', coinBalance: 1234567890 };
