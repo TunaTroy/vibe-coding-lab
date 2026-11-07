@@ -1,0 +1,64 @@
+name: CI and deploy
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  frontend-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - run: node scripts/check-syntax.mjs
+        working-directory: frontend
+      - run: npm test
+        working-directory: frontend
+
+  backend-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: fullstack-todo-app-jwt-authentication/package-lock.json
+      - run: npm ci
+        working-directory: fullstack-todo-app-jwt-authentication
+      - run: npx tsc --noEmit -p tsconfig.json
+        working-directory: fullstack-todo-app-jwt-authentication
+      - run: npm test
+        working-directory: fullstack-todo-app-jwt-authentication
+
+  deploy:
+    needs: [frontend-checks, backend-checks]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull latest code and deploy on VPS
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PASSWORD: ${{ secrets.DEPLOY_PASSWORD }}
+          DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes sshpass
+          remote_command=$(printf 'cd %q && git pull --ff-only origin master && docker compose up -d --build' "$DEPLOY_PATH")
+          SSHPASS="$DEPLOY_PASSWORD" sshpass -e ssh -o StrictHostKeyChecking=accept-new -o PreferredAuthentications=password -o PubkeyAuthentication=no "$DEPLOY_USER@$DEPLOY_HOST" "$remote_command"
