@@ -135,3 +135,10 @@
 - Gom tài liệu về 1 mối: xoá bản sao `.github/`, `validators/`, `PROMPTS.md`,
   `CREATE_FEATURE_GUIDE.md`, `logfile` nằm trong `fullstack-todo-app-jwt-authentication/`
   (trùng với gốc); `memory-bank/` duy nhất ở gốc repo
+
+### [2] 2026-11-25 — Phase 4 Outcomes Dashboard
+- Đưa dashboard vào `/home`, dùng phiên đăng nhập và lộ trình Level/Boss hiện có. Dashboard lấy dữ liệu từ `GET /api/dashboard`. Bảng xếp hạng theo XP và thời gian mở rộng `/api/leaderboard` với `period` và `metric`.
+- Migration `20261125000000_outcomes_dashboard` tổng hợp lịch sử Level/Boss đã nộp theo ngày Việt Nam. Thời gian học là thời gian ước tính từ lúc mở tới lúc nộp, tối đa 30 phút mỗi lượt.
+- Điểm danh, mua Streak Freeze và nhận mốc thưởng cập nhật số dư và append CoinTransaction trong cùng transaction. Nộp lại cùng attempt hoặc gửi lại cùng mã mua Freeze chỉ ghi nhận một lần.
+- Kiểm thử PostgreSQL local gồm migration từ schema cũ, chia ngày lúc 0 giờ Việt Nam, kiểm tra schema không drift và không cộng Coin hồi tố. Backend 361 test qua, frontend 25 test qua. Đã kiểm tra các thao tác dashboard trên desktop và mobile.
+- Khi triển khai, chạy migration trên môi trường thử trước. Tạm dừng ghi lượt học từ bản cũ trong khoảng áp dụng migration đến khi backend mới nhận lượt nộp để backfill bao phủ toàn bộ lịch sử.

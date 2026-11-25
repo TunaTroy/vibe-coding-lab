@@ -44,6 +44,7 @@ model User {
   googleId     String?  @unique @map("google_id")
   role         Role     @default(STUDENT)
   coinBalance  Int      @default(0) @map("coin_balance")
+  streakFreezeCount Int  @default(0) @map("streak_freeze_count")
   createdAt    DateTime @default(now()) @map("created_at")
   updatedAt    DateTime @updatedAt @map("updated_at")
   todos        Todo[]
@@ -53,8 +54,24 @@ model User {
   bossProgress BossProgress[]
   bossAttempts BossAttempt[]
   levelAttempts LevelAttempt[]
+  dailyActivities DailyActivity[]
 
   @@map("users")
+}
+
+model DailyActivity {
+  userId     String   @map("user_id")
+  date       DateTime @db.Date
+  xp         Int      @default(0)
+  seconds    Int      @default(0)
+  attempts   Int      @default(0)
+  checkedIn  Boolean  @default(false) @map("checked_in")
+  freezeUsed Boolean  @default(false) @map("freeze_used")
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, date])
+  @@index([date, userId])
+  @@map("daily_activities")
 }
 
 model Todo {

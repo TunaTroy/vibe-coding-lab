@@ -69,6 +69,8 @@ describe('normal attempt lifecycle (migrated PostgreSQL)', () => {
     expect(earned.result).toMatchObject({ score: 100, coinAwarded: 10, coinReason: 'FIRST_PERFECT' });
     expect((await service.submit(userId, earned.id)).result).toEqual(earned.result);
     expect((await complete(10)).result).toMatchObject({ score: 100, coinAwarded: 0, coinReason: 'ALREADY_CLAIMED' });
+    const outcome = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { attempts: true, xp: true } });
+    expect(outcome._sum).toEqual({ attempts: 3, xp: 270 });
     expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(10);
     expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(1);
   });

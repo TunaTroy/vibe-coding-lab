@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { getPeriodLeaderboard } from '../controllers/dashboardController';
 import { LeaderboardController } from '../controllers/leaderboardController';
 import { requireAuth } from '../middleware/requireAuth';
 import { LeaderboardRepository } from '../repositories/leaderboardRepository';
@@ -9,6 +10,6 @@ const leaderboardController = new LeaderboardController(
   new LeaderboardService(new LeaderboardRepository())
 );
 
-router.get('/', requireAuth, leaderboardController.getLeaderboard);
+router.get('/', requireAuth, getPeriodLeaderboard, leaderboardController.getLeaderboard);
 
 export default router;

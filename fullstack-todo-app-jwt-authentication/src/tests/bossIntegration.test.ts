@@ -253,6 +253,8 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
     expect(await prisma.bossProgress.count({ where: { userId, bossId } })).toBe(1);
     expect((await prisma.bossAttempt.findUniqueOrThrow({ where: { id: attempt.id } })).correctCount).toBe(10);
     expect(a.result).toMatchObject({ coinAwarded: 60, coinReason: 'FIRST_PERFECT' });
+    const outcome = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { attempts: true, xp: true } });
+    expect(outcome._sum).toEqual({ attempts: 1, xp: 100 });
     expect((await service.getAttempt(userId, attempt.id)).result).toEqual(a.result);
     expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(60);
     expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(1);

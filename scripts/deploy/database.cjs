@@ -110,8 +110,10 @@ async function publish(db, approved) {
 async function main() {
   const approved = banks();
   const migrations = fs.readdirSync(path.join(back, 'prisma/migrations')).filter(name => /^\d/.test(name));
-  assert.equal(migrations.length, 9);
-  console.log('Approved source preflight: 200 Level questions, 20 existing Boss checkpoint questions, 9 migrations');
+  const outcomesMigration = '20261125000000_outcomes_dashboard';
+  assert.equal(migrations.length, 10);
+  assert(migrations.includes(outcomesMigration), 'Outcomes Dashboard migration missing');
+  console.log('Approved source preflight: 200 Level questions, 20 existing Boss checkpoint questions, 10 migrations');
   const mode = process.argv[2] || 'preflight';
   if (mode === 'preflight') return;
   assert(['inspect', 'migrate', 'publish'].includes(mode));

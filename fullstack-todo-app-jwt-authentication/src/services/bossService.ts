@@ -2,6 +2,7 @@ import { BossAttemptQuestion, BossQuestion, Prisma, QuestionType } from '@prisma
 import { prisma } from '../config/prisma';
 import { ProgressionService } from './progressionService';
 import { CoinRewardService } from './coinRewardService';
+import { attemptSeconds, learningDate, recordLearningActivity } from './learningActivity';
 
 export class BossError extends Error {
   constructor(public readonly status: number, message: string) { super(message); }
@@ -171,10 +172,11 @@ export class BossService {
       const correct = same(answer, question.correctAnswer);
       const count = attempt.correctCount + Number(correct);
       const completed = question.position === TOTAL;
-      await tx.bossAttemptQuestion.update({ where: { id: question.id }, data: { submittedAnswer: answer as Prisma.InputJsonValue, isCorrect: correct, answeredAt: new Date() } });
+      const answeredAt = new Date();
+      await tx.bossAttemptQuestion.update({ where: { id: question.id }, data: { submittedAnswer: answer as Prisma.InputJsonValue, isCorrect: correct, answeredAt } });
       const advance = await tx.bossAttempt.updateMany({
         where: { id: attempt.id, status: 'ACTIVE', currentPosition: question.position, version: attempt.version },
-        data: { currentPosition: question.position + 1, correctCount: count, version: { increment: 1 }, status: completed ? 'COMPLETED' : 'ACTIVE', completedAt: completed ? new Date() : null },
+        data: { currentPosition: question.position + 1, correctCount: count, version: { increment: 1 }, status: completed ? 'COMPLETED' : 'ACTIVE', completedAt: completed ? answeredAt : null },
       });
       if (advance.count !== 1) throw new BossError(409, 'Lượt chơi đã thay đổi. Hãy tải lại.');
       if (completed) {
@@ -192,6 +194,9 @@ export class BossService {
           update: { bestScore: Math.max(prior?.bestScore ?? 0, count), bestStars: Math.max(prior?.bestStars ?? 0, stars), passedAt: prior?.passedAt ?? (passed ? new Date() : null) },
         });
         await tx.bossAttempt.update({ where: { id: attemptId }, data: { coinAwarded: reward.amount, coinReason: reward.reason } });
+        await recordLearningActivity(tx, userId, learningDate(answeredAt), {
+          type: 'attempt', xp: count * 10, seconds: attemptSeconds(attempt.startedAt, answeredAt),
+        });
       }
       const updated = await tx.bossAttempt.findUniqueOrThrow({ where: { id: attempt.id }, include: { questions: { orderBy: { position: 'asc' } }, boss: true } });
       return this.feedback(updated, updated.questions[question.position - 1], false);
