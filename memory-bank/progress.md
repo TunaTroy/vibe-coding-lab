@@ -142,3 +142,9 @@
 - Điểm danh, mua Streak Freeze và nhận mốc thưởng cập nhật số dư và append CoinTransaction trong cùng transaction. Nộp lại cùng attempt hoặc gửi lại cùng mã mua Freeze chỉ ghi nhận một lần.
 - Kiểm thử PostgreSQL local gồm migration từ schema cũ, chia ngày lúc 0 giờ Việt Nam, kiểm tra schema không drift và không cộng Coin hồi tố. Backend 361 test qua, frontend 25 test qua. Đã kiểm tra các thao tác dashboard trên desktop và mobile.
 - Khi triển khai, chạy migration trên môi trường thử trước. Tạm dừng ghi lượt học từ bản cũ trong khoảng áp dụng migration đến khi backend mới nhận lượt nộp để backfill bao phủ toàn bộ lịch sử.
+
+### [3] 2026-11-26 — Phase 4 Dashboard & Streak
+- `DashboardPage` dùng route `/home` và giao diện Sun Academy hiện có. Backend cung cấp XP và cấp, lịch học 90 ngày, điểm danh, Streak Freeze, mốc thưởng và bảng xếp hạng theo tuần/tháng.
+- Migration `20261126000000_dashboard_streak_state` giữ nguyên các migration trước, chuyển trạng thái chuỗi và tồn Freeze, đồng thời khôi phục biên nhận mốc từ ledger. Test nâng cấp xác nhận số dư và giao dịch cũ giữ nguyên.
+- Level và Boss ghi hoạt động theo ngày Việt Nam trong transaction hoàn tất lượt. Điểm danh, mua Freeze và nhận mốc dùng khóa giao dịch duy nhất để xử lý retry. Freeze đã mua có thể giữ chuỗi khi quay lại sau đúng một ngày bỏ lỡ.
+- PostgreSQL 16 local áp dụng 11 migration và schema khớp Prisma. Backend 383/383 test và frontend 34/34 test đạt. Hai build thành công. Branch coverage của `streakService.ts` và `dashboardValidators.ts` đạt 100%. Browser preview local bị timeout.
