@@ -155,12 +155,12 @@ const metrics = [['xp', 'XP'], ['time', 'Thời gian học']]
 const milestoneKinds = [['streak', 'Theo chuỗi'], ['level', 'Theo cấp độ']]
 const avatarTones = ['violet', 'blue', 'warm', 'green']
 
-export function Ranking({ revision }) {
+export function Ranking() {
   const [period, setPeriod] = useState('week')
   const [metric, setMetric] = useState('xp')
   const [result, setResult] = useState(null)
   const [attempt, setAttempt] = useState(0)
-  const key = [period, metric, revision, attempt].join(':')
+  const key = [period, metric, attempt].join(':')
   useEffect(() => {
     let current = true
     fetchOutcomesLeaderboard(period, metric).then(

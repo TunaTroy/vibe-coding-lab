@@ -1,17 +1,16 @@
 import { useEffect, useRef, useState } from "react";
 
 import { getErrorMessage } from "../../services/api";
-import { buyStreakFreeze, fetchDashboard } from "../../services/dashboardService";
+import { buyStreakFreeze, clearFreezePurchaseId, fetchDashboard, getFreezePurchaseId } from "../../services/dashboardService";
 import { Activity, formatNumber, Milestones, Ranking, SectionTitle, Stats } from "./OutcomesSections";
 import "./outcomes.css";
 
-export default function OutcomesDashboard({ onBalance }) {
+export default function OutcomesDashboard({ userId, onBalance }) {
   const [data, setData] = useState(null);
   const [retry, setRetry] = useState(0);
   const [loadError, setLoadError] = useState("");
   const [notice, setNotice] = useState(null);
   const [pending, setPending] = useState("");
-  const [revision, setRevision] = useState(0);
   const action = useRef(false);
   const mounted = useRef(false);
   const errorRef = useRef(null);
@@ -54,7 +53,6 @@ export default function OutcomesDashboard({ onBalance }) {
       if (!mounted.current) return false;
       setData(dashboard);
       onBalance(dashboard.coins);
-      setRevision(current => current + 1);
       setNotice({ message: changed ? message : "Thao tác này đã được ghi nhận." });
       return true;
     } catch (error) {
@@ -67,7 +65,7 @@ export default function OutcomesDashboard({ onBalance }) {
   }
 
   function showFreeze() {
-    if (!purchaseId.current) purchaseId.current = crypto.randomUUID();
+    if (!purchaseId.current) purchaseId.current = getFreezePurchaseId(userId);
     setNotice(null);
     dialog.current.showModal();
   }
@@ -76,6 +74,7 @@ export default function OutcomesDashboard({ onBalance }) {
     event.preventDefault();
     const succeeded = await act("freeze", () => buyStreakFreeze(purchaseId.current), "Đã mua 1 lượt Streak Freeze.");
     if (!succeeded) return;
+    clearFreezePurchaseId(userId, purchaseId.current);
     purchaseId.current = null;
     dialog.current.close();
   }
@@ -95,7 +94,7 @@ export default function OutcomesDashboard({ onBalance }) {
     <Stats data={data} pending={pending} act={act} openFreeze={showFreeze} />
     <div className="dashboard-grid">
       <Activity data={data} />
-      <Ranking revision={revision} />
+      <Ranking />
     </div>
     <Milestones milestones={data.milestones} pending={pending} act={act} />
     <dialog className="card freeze-dialog" ref={dialog} aria-labelledby="freeze-title"

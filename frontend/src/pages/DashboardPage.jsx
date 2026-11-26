@@ -10,7 +10,7 @@ import AcademyIcon from "../components/ui/AcademyIcon";
 import { useAuth } from "../hooks/useAuth";
 import { fetchAllLevels, fetchAllTenses } from "../services/levelService";
 
-export default function HomePage() {
+export default function DashboardPage() {
   const { user } = useAuth();
   const navigate = useNavigate();
   const { onDashboardBalance } = useOutletContext();
@@ -65,7 +65,7 @@ export default function HomePage() {
         earnedStars={levelLoading || levelError ? null : levels.reduce((total, level) => total + (Number(level.starsEarned) || 0), 0)}
       />
 
-      <OutcomesDashboard key={user.id} onBalance={onDashboardBalance} />
+      <OutcomesDashboard key={user.id} userId={user.id} onBalance={onDashboardBalance} />
 
       <div className="home-learning-grid">
         <LearningProgress levels={levels} tenseCount={tenseLoading || tenseError ? null : tenses.length} loading={levelLoading} error={levelError} onRetry={() => setRetryKey((key) => key + 1)} />

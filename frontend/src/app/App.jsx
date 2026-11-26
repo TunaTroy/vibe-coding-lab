@@ -2,7 +2,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 
 import { useAuth } from "../hooks/useAuth";
 import AuthenticatedLayout from "../components/layout/AuthenticatedLayout";
-import HomePage from "../pages/HomePage";
+import DashboardPage from "../pages/DashboardPage";
 import LeaderboardPage from "../pages/LeaderboardPage";
 import LevelSelectPage from "../pages/LevelSelectPage";
 import LoginPage from "../pages/LoginPage";
@@ -77,7 +77,7 @@ export default function App() {
 
       {/* One navigation shell for every authenticated screen. */}
       <Route element={<ProtectedRoute><AuthenticatedLayout /></ProtectedRoute>}>
-        <Route path="/home" element={<HomePage />} />
+        <Route path="/home" element={<DashboardPage />} />
         <Route path="/tenses" element={<TenseSelectPage />} />
         <Route path="/tenses/:tenseId/levels" element={<LevelSelectPage />} />
         <Route path="/levels" element={<Navigate to="/tenses" replace />} />
