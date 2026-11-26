@@ -1,10 +1,9 @@
 import { NextFunction, Request, Response } from 'express';
-import { z, ZodError } from 'zod';
+import { ZodError } from 'zod';
 import { DashboardError, DashboardService } from '../services/dashboardService';
 import { emptyDashboardInput, freezePurchaseInput, milestoneClaimParams } from '../validators/dashboardValidators';
 
 const service = new DashboardService();
-const leaderboard = z.object({ period: z.enum(['week', 'month']), metric: z.enum(['xp', 'time']) });
 
 function handle(operation: (userId: string, request: Request) => Promise<unknown>) {
   return async (req: Request, res: Response, next: NextFunction) => {
@@ -38,13 +37,3 @@ export const claimMilestone = handle((userId, req) => {
   emptyDashboardInput.parse(req.body ?? {});
   return service.claimMilestone(userId, milestoneClaimParams.parse(req.params).id);
 });
-const getLeaderboard = handle(async (userId, req) => {
-  const query = leaderboard.parse(req.query);
-  return { players: await service.getLeaderboard(userId, query.period, query.metric) };
-});
-
-export function getPeriodLeaderboard(req: Request, res: Response, next: NextFunction) {
-  const { period, metric } = req.query;
-  if (metric === 'coin' || (period === undefined && metric === undefined)) return next();
-  return getLeaderboard(req, res, next);
-}

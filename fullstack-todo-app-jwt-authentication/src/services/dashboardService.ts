@@ -6,8 +6,6 @@ import { StreakService } from './streakService';
 const CHECK_IN_REWARD = 10;
 const FREEZE_PRICE = 100;
 type Tx = Prisma.TransactionClient;
-type Period = 'week' | 'month';
-type Metric = 'xp' | 'time';
 type Source = 'CHECK_IN' | 'STREAK_FREEZE' | 'MILESTONE';
 
 export class DashboardError extends Error {
@@ -130,30 +128,5 @@ export class DashboardService {
       await tx.user.update({ where: { id: userId }, data: { coinBalance: { increment: item.coinReward } } });
       return true;
     });
-  }
-
-  async getLeaderboard(currentUserId: string, period: Period, metric: Metric) {
-    const today = learningDate(this.now());
-    const first = period === 'month' ? moveDate(today, 1 - today.getUTCDate())
-      : moveDate(today, -((today.getUTCDay() + 6) % 7));
-    const sums = await prisma.dailyActivity.groupBy({
-      by: ['userId'],
-      where: { date: { gte: first, lte: today }, user: { role: 'STUDENT' } },
-      _sum: { xp: true, seconds: true },
-    });
-    const field = metric === 'xp' ? 'xp' : 'seconds';
-    const points = new Map(sums.map(row => [row.userId, Number(row._sum[field])]));
-    const students = await prisma.user.findMany({
-      where: { id: { in: [...points.keys()] }, role: 'STUDENT' },
-      select: { id: true, email: true },
-      orderBy: { email: 'asc' },
-    });
-    return students
-      .flatMap(student => {
-        const value = points.get(student.id);
-        return value ? [{ name: student.email.split('@')[0], value, isCurrentUser: student.id === currentUserId }] : [];
-      })
-      .sort((a, b) => b.value - a.value || a.name.localeCompare(b.name, 'vi'))
-      .map((student, index) => ({ ...student, rank: index + 1 }));
   }
 }

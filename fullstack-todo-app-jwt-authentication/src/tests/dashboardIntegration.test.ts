@@ -5,8 +5,11 @@ import request from 'supertest';
 import { app } from '../app';
 import { env } from '../config/env';
 import { prisma } from '../config/prisma';
-import { getDashboard } from '../controllers/dashboardController';
+import { checkIn, claimMilestone, getDashboard } from '../controllers/dashboardController';
+import { LeaderboardController } from '../controllers/leaderboardController';
+import { LeaderboardRepository } from '../repositories/leaderboardRepository';
 import { DashboardService } from '../services/dashboardService';
+import { LeaderboardService } from '../services/leaderboardService';
 import { learningDate, moveDate } from '../services/learningActivity';
 
 describe('Outcomes Dashboard with migrated PostgreSQL', () => {
@@ -69,6 +72,18 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
     expect(entries).toHaveLength(1);
     expect(entries[0]).toMatchObject({ amount: 10, source: 'CHECK_IN' });
     expect(await prisma.dailyActivity.count({ where: { userId: peer } })).toBe(0);
+  });
+
+  it('accepts an absent body for check-in and claim handlers', async () => {
+    const direct = express();
+    direct.use((req, _res, next) => {
+      req.user = { id: learner, email: 'dashboard@test.local', role: 'STUDENT' };
+      next();
+    });
+    direct.post('/check-in', checkIn);
+    direct.post('/milestones/:id/claim', claimMilestone);
+    await request(direct).post('/check-in').expect(200);
+    await request(direct).post('/milestones/streak-7/claim').expect(409);
   });
 
   it('rolls back daily activity if the ledger write fails', async () => {
@@ -192,7 +207,7 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
   });
 
   it('selects week and month totals by XP or seconds and keeps the Coin leaderboard compatible', async () => {
-    const service = new DashboardService(() => new Date('2026-11-25T01:00:00Z'));
+    const service = new LeaderboardService(new LeaderboardRepository(), () => new Date('2026-11-25T01:00:00Z'));
     const today = learningDate(new Date('2026-11-25T01:00:00Z'));
     await prisma.dailyActivity.createMany({
       data: [
@@ -202,15 +217,15 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
         { userId: admin, date: today, attempts: 1, xp: 100, seconds: 300 },
       ],
     });
-    expect(await service.getLeaderboard(learner, 'week', 'xp')).toMatchObject([
+    expect(await service.getPeriodLeaderboard(learner, 'week', 'xp')).toMatchObject([
       { value: 90, rank: 1, isCurrentUser: true }, { value: 10, rank: 2, isCurrentUser: false },
     ]);
-    expect(await service.getLeaderboard(learner, 'week', 'time')).toMatchObject([{ value: 70 }, { value: 30 }]);
-    expect(await service.getLeaderboard(learner, 'month', 'time')).toMatchObject([{ value: 130 }, { value: 70 }]);
+    expect(await service.getPeriodLeaderboard(learner, 'week', 'time')).toMatchObject([{ value: 70 }, { value: 30 }]);
+    expect(await service.getPeriodLeaderboard(learner, 'month', 'time')).toMatchObject([{ value: 130 }, { value: 70 }]);
     await prisma.dailyActivity.update({ where: { userId_date: { userId: peer, date: today } }, data: { xp: 90 } });
-    expect((await service.getLeaderboard(learner, 'week', 'xp')).map(row => row.isCurrentUser)).toEqual([true, false]);
+    expect((await service.getPeriodLeaderboard(learner, 'week', 'xp')).map(row => row.isCurrentUser)).toEqual([true, false]);
     await prisma.dailyActivity.update({ where: { userId_date: { userId: peer, date: today } }, data: { xp: 0, attempts: 0, checkedIn: true } });
-    expect(await service.getLeaderboard(learner, 'week', 'xp')).toHaveLength(1);
+    expect(await service.getPeriodLeaderboard(learner, 'week', 'xp')).toHaveLength(1);
     const auth = session();
     await request(app).get('/api/leaderboard?period=bad&metric=xp').set('Cookie', auth).expect(400);
     const period = await request(app).get('/api/leaderboard?period=month&metric=xp').set('Cookie', auth).expect(200);
@@ -219,5 +234,70 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
     const legacyExplicit = await request(app).get('/api/leaderboard?metric=coin').set('Cookie', auth).expect(200);
     expect(legacyExplicit.body).toEqual(legacy.body);
     expect(legacy.body.players).toEqual(expect.arrayContaining([expect.objectContaining({ coins: 0, stars: 0, isCurrentUser: true })]));
+  });
+
+  it('changes calendar months at Vietnam midnight and keeps a week crossing a year boundary', async () => {
+    let now = new Date('2026-12-31T16:59:00Z');
+    const service = new LeaderboardService(new LeaderboardRepository(), () => now);
+    await prisma.dailyActivity.createMany({ data: [
+      { userId: learner, date: new Date('2026-12-22'), attempts: 1, xp: 5 },
+      { userId: learner, date: new Date('2026-12-31'), attempts: 1, xp: 70 },
+      { userId: learner, date: new Date('2027-01-01'), attempts: 1, xp: 60 },
+    ] });
+    expect(await service.getPeriodLeaderboard(learner, 'month', 'xp')).toMatchObject([{ value: 75 }]);
+    expect(await service.getPeriodLeaderboard(learner, 'week', 'xp')).toMatchObject([{ value: 70 }]);
+    now = new Date('2026-12-31T17:01:00Z');
+    expect(await service.getPeriodLeaderboard(learner, 'month', 'xp')).toMatchObject([{ value: 60 }]);
+    expect(await service.getPeriodLeaderboard(learner, 'week', 'xp')).toMatchObject([{ value: 130 }]);
+    expect(await service.getPeriodLeaderboard(learner, 'month', 'time')).toEqual([]);
+  });
+
+  it('breaks a complete leaderboard tie by account ID without returning the ID or email', async () => {
+    await prisma.user.update({ where: { id: learner }, data: { email: 'same-name@one.test' } });
+    await prisma.user.update({ where: { id: peer }, data: { email: 'same-name@two.test' } });
+    const now = new Date('2026-11-25T01:00:00Z');
+    const service = new LeaderboardService(new LeaderboardRepository(), () => now);
+    await prisma.dailyActivity.createMany({ data: [learner, peer].map(userId => ({
+      userId, date: learningDate(now), attempts: 1, xp: 40,
+    })) });
+    const ordered = [learner, peer].sort((a, b) => a.localeCompare(b));
+    expect(await service.getPeriodLeaderboard(learner, 'week', 'xp')).toEqual(ordered.map((id, index) => ({
+      rank: index + 1, name: 'same-name', value: 40, isCurrentUser: id === learner,
+    })));
+  });
+
+  it('rejects incomplete, duplicated and incompatible filters and propagates repository errors', async () => {
+    for (const query of ['period=month', 'metric=xp', 'period=week&metric=coin', 'period=week&period=month&metric=xp', 'metric=coin&other=1']) {
+      await request(app).get(`/api/leaderboard?${query}`).set('Cookie', session()).expect(400);
+    }
+    const failure = jest.spyOn(LeaderboardRepository.prototype, 'findPeriodTotals').mockRejectedValueOnce(new Error('Query failed'));
+    try {
+      await request(app).get('/api/leaderboard?period=week&metric=xp').set('Cookie', session()).expect(500);
+    } finally {
+      failure.mockRestore();
+    }
+  });
+
+  it('protects the standalone leaderboard controller and preserves summed legacy stars', async () => {
+    const repo = new LeaderboardRepository();
+    const direct = express();
+    const controller = new LeaderboardController(new LeaderboardService(repo));
+    direct.get('/leaderboard', controller.getLeaderboard);
+    await request(direct).get('/leaderboard').expect(401);
+    const tense = await prisma.tense.create({
+      data: {
+        code: `DASHBOARD_${randomUUID()}`, name: 'Fixture', order: 999,
+        levels: { create: [1, 2].map(order => ({ order, name: 'Fixture', passScore: 70, coinReward: 0 })) },
+      },
+      include: { levels: { orderBy: { order: 'asc' } } },
+    });
+    try {
+      await prisma.levelProgress.createMany({
+        data: tense.levels.map((level, index) => ({ userId: learner, levelId: level.id, stars: index + 2 })),
+      });
+      expect((await repo.findAllRanked()).find(row => row.id === learner)).toMatchObject({ coinBalance: 0, totalStars: 5 });
+    } finally {
+      await prisma.tense.delete({ where: { id: tense.id } });
+    }
   });
 });
