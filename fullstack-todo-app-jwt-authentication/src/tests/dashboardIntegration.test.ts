@@ -17,12 +17,16 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
     return `token=${jwt.sign({ sub: id, email: 'dashboard@test.local', role: 'STUDENT' }, env.JWT_SECRET)}`;
   }
 
-  beforeAll(() => {
+  beforeAll(async () => {
     const database = new URL(env.DATABASE_URL);
     if (database.hostname !== 'localhost' || database.port !== '5432' ||
         !/^\/todo_app_coin_test_\d+$/.test(database.pathname) || (database.searchParams.get('schema') ?? 'public') !== 'public') {
       throw new Error('Use an isolated local PostgreSQL test database.');
     }
+    const [actual] = await prisma.$queryRaw<Array<{ database: string; address: string; schema: string; port: number }>>
+      `SELECT current_database() AS database, inet_server_addr()::text AS address, current_schema() AS schema, inet_server_port() AS port`;
+    expect(actual).toMatchObject({ database: database.pathname.slice(1), schema: 'public', port: 5432 });
+    expect(['::1/128', '127.0.0.1/32']).toContain(actual.address);
   });
 
   beforeEach(async () => {
@@ -46,7 +50,8 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
     await request(app).post('/api/milestones/streak-7/claim').expect(401);
     await request(app).get('/api/leaderboard?period=week&metric=xp').expect(401);
     await prisma.user.update({ where: { id: peer }, data: { coinBalance: 900 } });
-    const result = await request(app).get(`/api/dashboard?userId=${peer}`).set('Cookie', session()).expect(200);
+    await request(app).get(`/api/dashboard?userId=${peer}`).set('Cookie', session()).expect(400);
+    const result = await request(app).get('/api/dashboard').set('Cookie', session()).expect(200);
     expect(result.headers['cache-control']).toBe('private, no-store');
     expect(result.body).toMatchObject({ coins: 0, checkIn: { done: false, reward: 10 }, summary: { activeDays: 0 } });
     expect(result.body.calendar).toHaveLength(90);
@@ -55,6 +60,7 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
   });
 
   it('credits daily check-in once even across concurrent requests and leaves attempts and XP unchanged', async () => {
+    await request(app).post('/api/streak/check-in').set('Cookie', session()).send({ xp: 100, coins: 999 }).expect(400);
     const results = await Promise.all([0, 1].map(() => request(app).post('/api/streak/check-in').set('Cookie', session()).expect(200)));
     expect(results.map(result => result.body.changed).sort()).toEqual([false, true]);
     expect(results[0].body.dashboard).toMatchObject({ coins: 10, checkIn: { done: true }, streak: { current: 1 } });
@@ -97,7 +103,7 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
   it('automatically uses a Freeze on one missed Vietnam day and resets after missing two', async () => {
     let now = new Date('2026-11-25T16:59:00Z');
     const service = new DashboardService(() => now);
-    await prisma.user.update({ where: { id: learner }, data: { streakFreezeCount: 2 } });
+    await prisma.streakState.create({ data: { userId: learner, freezeBalance: 2 } });
     expect((await service.checkIn(learner)).dashboard.today).toBe('2026-11-25');
     await service.checkIn(peer);
     now = new Date('2026-11-25T17:01:00Z');
@@ -117,9 +123,13 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
     await claim('invalid').expect(400);
     await claim('streak-9').expect(404);
     await claim('streak-7').expect(409);
+    await claim('streak-7').send({ reward: 1000 }).expect(400);
     const today = learningDate(new Date());
     await prisma.dailyActivity.createMany({
       data: Array.from({ length: 7 }, (_, index) => ({ userId: learner, date: moveDate(today, -index), attempts: 1, xp: 75 })),
+    });
+    await prisma.streakState.create({
+      data: { userId: learner, lastActiveDate: today, currentCount: 7, longestCount: 7, totalXp: 7 * 75 },
     });
     const snapshot = await request(app).get('/api/dashboard').set('Cookie', session()).expect(200);
     expect(snapshot.body.milestones).toEqual(expect.arrayContaining([
@@ -127,11 +137,58 @@ describe('Outcomes Dashboard with migrated PostgreSQL', () => {
       expect.objectContaining({ id: 'level-3', status: 'ready' }),
       expect.objectContaining({ id: 'streak-14', status: 'locked' }),
     ]));
-    const first = await claim('streak-7').expect(200);
-    expect(first.body).toMatchObject({ changed: true, dashboard: { coins: 25 } });
-    const retry = await claim('streak-7').expect(200);
-    expect(retry.body).toMatchObject({ changed: false, dashboard: { coins: 25 } });
+    const [first, second] = await Promise.all([claim('streak-7').expect(200), claim('streak-7').expect(200)]);
+    expect([first.body.changed, second.body.changed].sort()).toEqual([false, true]);
+    expect(first.body.dashboard.coins).toBe(25);
+    expect(second.body.dashboard.coins).toBe(25);
+    expect(await prisma.userMilestone.findMany({ where: { userId: learner } })).toMatchObject([
+      { milestoneId: 'streak-7', rewardKey: `MILESTONE:${learner}:streak-7` },
+    ]);
     expect(await prisma.coinTransaction.count({ where: { userId: learner, source: 'MILESTONE' } })).toBe(1);
+  });
+
+  it('retains a committed claim if that milestone is retired', async () => {
+    const id = 'streak-999';
+    await prisma.milestone.create({ data: { id, kind: 'STREAK', title: 'Fixture', threshold: 1, coinReward: 5, sortOrder: 999 } });
+    const service = new DashboardService(() => new Date('2026-11-25T01:00:00Z'));
+    try {
+      await service.checkIn(learner);
+      expect((await service.claimMilestone(learner, id)).changed).toBe(true);
+      await prisma.milestone.update({ where: { id }, data: { active: false } });
+      const replay = await service.claimMilestone(learner, id);
+      expect(replay.changed).toBe(false);
+      expect(replay.dashboard.milestones).toContainEqual(expect.objectContaining({ id, status: 'claimed' }));
+      await expect(service.claimMilestone(peer, id)).rejects.toMatchObject({ status: 404 });
+      expect((await service.getDashboard(peer)).milestones).not.toContainEqual(expect.objectContaining({ id }));
+    } finally {
+      await prisma.userMilestone.deleteMany({ where: { milestoneId: id } });
+      await prisma.milestone.delete({ where: { id } });
+    }
+  });
+
+  it('keeps all-time totals for a stale streak outside the heatmap', async () => {
+    const service = new DashboardService(() => new Date('2026-11-25T01:00:00Z'));
+    await prisma.streakState.create({ data: {
+      userId: learner, lastActiveDate: new Date('2026-07-25'), currentCount: 7, longestCount: 14, totalXp: 500,
+    } });
+    expect(await service.getDashboard(learner)).toMatchObject({
+      streak: { current: 0, longest: 14, lastActiveDate: '2026-07-25' },
+      level: { number: 3, xp: 500 }, summary: { activeDays: 0, seconds: 0 },
+    });
+  });
+
+  it('serializes independent Freeze purchases and rolls back a failed inventory write', async () => {
+    await prisma.user.update({ where: { id: learner }, data: { coinBalance: 100 } });
+    await prisma.streakState.create({ data: { userId: learner, freezeBalance: 1 } });
+    const service = new DashboardService();
+    const results = await Promise.allSettled([service.buyFreeze(learner, randomUUID()), service.buyFreeze(learner, randomUUID())]);
+    expect(results.map(result => result.status).sort()).toEqual(['fulfilled', 'rejected']);
+    expect(await service.getDashboard(learner)).toMatchObject({ coins: 0, freeze: { balance: 2 } });
+    await prisma.user.update({ where: { id: learner }, data: { coinBalance: 100 } });
+    await prisma.streakState.update({ where: { userId: learner }, data: { freezeBalance: 2_147_483_647 } });
+    await expect(service.buyFreeze(learner, randomUUID())).rejects.toThrow();
+    expect(await service.getDashboard(learner)).toMatchObject({ coins: 100, freeze: { balance: 2_147_483_647 } });
+    expect(await prisma.coinTransaction.count({ where: { userId: learner, source: 'STREAK_FREEZE' } })).toBe(1);
   });
 
   it('selects week and month totals by XP or seconds and keeps the Coin leaderboard compatible', async () => {

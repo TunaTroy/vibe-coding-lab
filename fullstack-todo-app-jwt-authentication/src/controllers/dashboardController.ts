@@ -1,10 +1,9 @@
 import { NextFunction, Request, Response } from 'express';
 import { z, ZodError } from 'zod';
 import { DashboardError, DashboardService } from '../services/dashboardService';
+import { emptyDashboardInput, freezePurchaseInput, milestoneClaimParams } from '../validators/dashboardValidators';
 
 const service = new DashboardService();
-const purchase = z.object({ requestId: z.string().uuid() }).strict();
-const milestone = z.object({ milestoneId: z.string().regex(/^(streak|level)-\d{1,3}$/) });
 const leaderboard = z.object({ period: z.enum(['week', 'month']), metric: z.enum(['xp', 'time']) });
 
 function handle(operation: (userId: string, request: Request) => Promise<unknown>) {
@@ -21,10 +20,24 @@ function handle(operation: (userId: string, request: Request) => Promise<unknown
   };
 }
 
-export const getDashboard = handle(userId => service.getDashboard(userId));
-export const checkIn = handle(userId => service.checkIn(userId));
-export const buyFreeze = handle((userId, req) => service.buyFreeze(userId, purchase.parse(req.body).requestId));
-export const claimMilestone = handle((userId, req) => service.claimMilestone(userId, milestone.parse(req.params).milestoneId));
+export const getDashboard = handle((userId, req) => {
+  emptyDashboardInput.parse(req.query);
+  return service.getDashboard(userId);
+});
+export const checkIn = handle((userId, req) => {
+  emptyDashboardInput.parse(req.query);
+  emptyDashboardInput.parse(req.body ?? {});
+  return service.checkIn(userId);
+});
+export const buyFreeze = handle((userId, req) => {
+  emptyDashboardInput.parse(req.query);
+  return service.buyFreeze(userId, freezePurchaseInput.parse(req.body).requestId);
+});
+export const claimMilestone = handle((userId, req) => {
+  emptyDashboardInput.parse(req.query);
+  emptyDashboardInput.parse(req.body ?? {});
+  return service.claimMilestone(userId, milestoneClaimParams.parse(req.params).id);
+});
 const getLeaderboard = handle(async (userId, req) => {
   const query = leaderboard.parse(req.query);
   return { players: await service.getLeaderboard(userId, query.period, query.metric) };

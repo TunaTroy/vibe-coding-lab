@@ -6,4 +6,4 @@ export const dashboardRoutes = Router();
 dashboardRoutes.get('/dashboard', requireAuth, getDashboard);
 dashboardRoutes.post('/streak/check-in', requireAuth, checkIn);
 dashboardRoutes.post('/streak/freeze/buy', requireAuth, buyFreeze);
-dashboardRoutes.post('/milestones/:milestoneId/claim', requireAuth, claimMilestone);
+dashboardRoutes.post('/milestones/:id/claim', requireAuth, claimMilestone);
