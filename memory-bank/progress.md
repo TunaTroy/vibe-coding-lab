@@ -148,3 +148,9 @@
 - Migration `20261126000000_dashboard_streak_state` giữ nguyên các migration trước, chuyển trạng thái chuỗi và tồn Freeze, đồng thời khôi phục biên nhận mốc từ ledger. Test nâng cấp xác nhận số dư và giao dịch cũ giữ nguyên.
 - Level và Boss ghi hoạt động theo ngày Việt Nam trong transaction hoàn tất lượt. Điểm danh, mua Freeze và nhận mốc dùng khóa giao dịch duy nhất để xử lý retry. Freeze đã mua có thể giữ chuỗi khi quay lại sau đúng một ngày bỏ lỡ.
 - PostgreSQL 16 local áp dụng 11 migration và schema khớp Prisma. Backend 383/383 test và frontend 34/34 test đạt. Hai build thành công. Branch coverage của `streakService.ts` và `dashboardValidators.ts` đạt 100%. Browser preview local bị timeout.
+
+### [4] 2026-11-26 — Kiểm chứng trước khi merge Phase 4
+- Worktree `origin/master` tại `5d6bd469` chạy 350/350 test trên PostgreSQL tạm đã áp 11 migration. Fixture nâng cấp có 2 dòng hoạt động và 1 dòng streak. Tổng Coin giữ ở 37.
+- Nhánh Phase 4 đạt 383/383 test backend và 34/34 test frontend. Hai build thành công. `dashboardService.js` đạt 100% branch coverage. Test rollback ghi streak của Level và Boss qua.
+- Chụp `/home` tại 1440, 768 và 390 px trong `docs/qa/phase4-dashboard/`. Ba viewport trả HTTP 200 và không có tràn ngang cấp trang.
+- Trước merge cần chủ repo quyết định về deploy VPS tự động trên `master`, PostgreSQL cho CI và preflight deploy đang pin 10 migration trong khi nhánh có 11.
