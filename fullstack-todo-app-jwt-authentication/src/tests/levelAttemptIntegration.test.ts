@@ -114,7 +114,11 @@ describe('normal attempt lifecycle (migrated PostgreSQL)', () => {
     for (const q of started.questions) {
       await service.saveAnswer(userId, started.id, q.id, (q.payload as { options: string[] }).options.indexOf('right'));
     }
-    const failure = jest.spyOn(StreakService, 'recordActivity').mockRejectedValueOnce(new Error('Activity write failed'));
+    const recordActivity = StreakService.recordActivity;
+    const failure = jest.spyOn(StreakService, 'recordActivity').mockImplementationOnce(async (...args) => {
+      await recordActivity(...args);
+      throw new Error('Activity write failed');
+    });
     try {
       await expect(service.submit(userId, started.id)).rejects.toThrow('Activity write failed');
     } finally {
@@ -122,6 +126,8 @@ describe('normal attempt lifecycle (migrated PostgreSQL)', () => {
     }
     expect((await service.get(userId, started.id)).status).toBe('ACTIVE');
     expect(await prisma.levelProgress.count({ where: { userId } })).toBe(0);
+    expect(await prisma.dailyActivity.count({ where: { userId } })).toBe(0);
+    expect(await prisma.streakState.findUnique({ where: { userId } })).toBeNull();
     expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(0);
     expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(0);
     expect((await service.submit(userId, started.id)).result).toMatchObject({ score: 100, coinAwarded: 10 });

@@ -271,7 +271,11 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
     }
     const last = questions[9];
     const answer = specs[levelIds.indexOf(last.sourceLevelId)].correct;
-    const failure = jest.spyOn(StreakService, 'recordActivity').mockRejectedValueOnce(new Error('Activity write failed'));
+    const recordActivity = StreakService.recordActivity;
+    const failure = jest.spyOn(StreakService, 'recordActivity').mockImplementationOnce(async (...args) => {
+      await recordActivity(...args);
+      throw new Error('Activity write failed');
+    });
     try {
       await expect(service.answer(userId, attempt.id, last.id, answer)).rejects.toThrow('Activity write failed');
     } finally {
@@ -279,6 +283,8 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
     }
     expect(await prisma.bossAttempt.findUnique({ where: { id: attempt.id } })).toMatchObject({ status: 'ACTIVE', currentPosition: 10 });
     expect(await prisma.bossProgress.count({ where: { userId } })).toBe(0);
+    expect(await prisma.dailyActivity.count({ where: { userId } })).toBe(0);
+    expect(await prisma.streakState.findUnique({ where: { userId } })).toBeNull();
     expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(0);
     expect((await service.answer(userId, attempt.id, last.id, answer)).result).toMatchObject({ score: 10, coinAwarded: 60 });
   });

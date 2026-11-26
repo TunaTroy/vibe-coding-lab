@@ -1,32 +1,37 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { buildSync } from 'esbuild';
+import { buildSync, transformSync } from 'esbuild';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 
 const require = createRequire(import.meta.url);
 const Module = require('node:module');
 
-function loadModule(relativePath) {
+function loadModule(relativePath, imports = {}, bundle = true) {
   const filename = fileURLToPath(new URL(relativePath, import.meta.url));
-  const output = buildSync({
+  const code = bundle ? buildSync({
     entryPoints: [filename], bundle: true, write: false, platform: 'node', format: 'cjs', jsx: 'automatic',
     outfile: join(dirname(filename), 'outcomes-test-bundle.cjs'),
-    external: ['react', 'react/jsx-runtime'], sourcemap: 'inline',
+    external: ['react', 'react/jsx-runtime', ...Object.keys(imports)], sourcemap: 'inline',
     define: { 'import.meta.env.PROD': 'true', 'import.meta.env.VITE_API_URL': '""' },
-  });
+  }).outputFiles[0].text : transformSync(readFileSync(filename, 'utf8'), {
+    sourcefile: filename, format: 'cjs', sourcemap: 'inline',
+  }).code;
   const compiled = new Module(filename);
   compiled.filename = filename;
   compiled.paths = Module._nodeModulePaths(dirname(filename));
-  compiled._compile(output.outputFiles[0].text, filename);
+  const load = compiled.require.bind(compiled);
+  compiled.require = id => Object.hasOwn(imports, id) ? imports[id] : load(id);
+  compiled._compile(code, filename);
   return compiled.exports;
 }
 
-const api = loadModule('../../services/dashboardService.js');
-const { Activity, Milestones, Stats } = loadModule('./OutcomesSections.jsx');
+const api = loadModule('../../services/dashboardService.js', { './api': loadModule('../../services/api.js') }, false);
+const { Activity, Milestones, Stats } = loadModule('./OutcomesSections.jsx', { '../../services/dashboardService': api });
 
 function useStorage(t, storage) {
   const original = Object.getOwnPropertyDescriptor(globalThis, 'sessionStorage');
