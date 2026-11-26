@@ -2,7 +2,7 @@ import { BossAttemptQuestion, BossQuestion, Prisma, QuestionType } from '@prisma
 import { prisma } from '../config/prisma';
 import { ProgressionService } from './progressionService';
 import { CoinRewardService } from './coinRewardService';
-import { attemptSeconds, learningDate, recordLearningActivity } from './learningActivity';
+import { StreakService } from './streakService';
 
 export class BossError extends Error {
   constructor(public readonly status: number, message: string) { super(message); }
@@ -194,8 +194,8 @@ export class BossService {
           update: { bestScore: Math.max(prior?.bestScore ?? 0, count), bestStars: Math.max(prior?.bestStars ?? 0, stars), passedAt: prior?.passedAt ?? (passed ? new Date() : null) },
         });
         await tx.bossAttempt.update({ where: { id: attemptId }, data: { coinAwarded: reward.amount, coinReason: reward.reason } });
-        await recordLearningActivity(tx, userId, learningDate(answeredAt), {
-          type: 'attempt', xp: count * 10, seconds: attemptSeconds(attempt.startedAt, answeredAt),
+        await StreakService.recordActivity(tx, userId, {
+          type: 'attempt', score: count * 10, at: answeredAt, startedAt: attempt.startedAt,
         });
       }
       const updated = await tx.bossAttempt.findUniqueOrThrow({ where: { id: attempt.id }, include: { questions: { orderBy: { position: 'asc' } }, boss: true } });

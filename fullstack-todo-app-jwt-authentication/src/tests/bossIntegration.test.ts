@@ -1,6 +1,7 @@
 import { QuestionType } from '@prisma/client';
 import { prisma } from '../config/prisma';
 import { BossService } from '../services/bossService';
+import { StreakService } from '../services/streakService';
 import { ProgressionService } from '../services/progressionService';
 import { LevelService } from '../services/levelService';
 import { LevelRepository } from '../repositories/levelRepository';
@@ -255,9 +256,31 @@ describe('Boss progression and attempts (PostgreSQL)', () => {
     expect(a.result).toMatchObject({ coinAwarded: 60, coinReason: 'FIRST_PERFECT' });
     const outcome = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { attempts: true, xp: true } });
     expect(outcome._sum).toEqual({ attempts: 1, xp: 100 });
+    expect(await prisma.streakState.findUnique({ where: { userId } })).toMatchObject({ currentCount: 1, totalXp: 100 });
     expect((await service.getAttempt(userId, attempt.id)).result).toEqual(a.result);
     expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(60);
     expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(1);
+  });
+
+  it('rolls back the final Boss answer if recording streak activity fails', async () => {
+    await passSources();
+    const attempt = await service.start(userId, bossId);
+    const questions = await prisma.bossAttemptQuestion.findMany({ where: { attemptId: attempt.id }, orderBy: { position: 'asc' } });
+    for (const q of questions.slice(0, 9)) {
+      await service.answer(userId, attempt.id, q.id, specs[levelIds.indexOf(q.sourceLevelId)].correct);
+    }
+    const last = questions[9];
+    const answer = specs[levelIds.indexOf(last.sourceLevelId)].correct;
+    const failure = jest.spyOn(StreakService, 'recordActivity').mockRejectedValueOnce(new Error('Activity write failed'));
+    try {
+      await expect(service.answer(userId, attempt.id, last.id, answer)).rejects.toThrow('Activity write failed');
+    } finally {
+      failure.mockRestore();
+    }
+    expect(await prisma.bossAttempt.findUnique({ where: { id: attempt.id } })).toMatchObject({ status: 'ACTIVE', currentPosition: 10 });
+    expect(await prisma.bossProgress.count({ where: { userId } })).toBe(0);
+    expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(0);
+    expect((await service.answer(userId, attempt.id, last.id, answer)).result).toMatchObject({ score: 10, coinAwarded: 60 });
   });
 
   it('awards Boss Coin after a prior 7/10 and never pays a replay', async () => {

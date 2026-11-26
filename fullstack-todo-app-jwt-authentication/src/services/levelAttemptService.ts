@@ -3,7 +3,7 @@ import { randomInt } from 'crypto';
 import { prisma } from '../config/prisma';
 import { ProgressionService } from './progressionService';
 import { CoinRewardService, conquestAmount } from './coinRewardService';
-import { attemptSeconds, learningDate, recordLearningActivity } from './learningActivity';
+import { StreakService } from './streakService';
 import { fillBlankAcceptedAnswers, hasFillBlankPolicy, isLevelAnswerCorrect, validFillBlankPolicy } from './fillBlankGrading';
 
 export class LevelAttemptError extends Error {
@@ -289,8 +289,8 @@ export class LevelAttemptService {
       const completedAt = new Date();
       await tx.levelAttempt.update({ where: { id: attemptId }, data: { status: 'COMPLETED', score, stars, coinAwarded: reward.amount, coinReason: reward.reason, completedAt } });
       if (!attempt.teachingFallback) {
-        await recordLearningActivity(tx, userId, learningDate(completedAt), {
-          type: 'attempt', xp: score, seconds: attemptSeconds(attempt.startedAt, completedAt),
+        await StreakService.recordActivity(tx, userId, {
+          type: 'attempt', score, at: completedAt, startedAt: attempt.startedAt,
         });
       }
       const completed = await tx.levelAttempt.findUniqueOrThrow({ where: { id: attemptId }, include: includeAttempt });
