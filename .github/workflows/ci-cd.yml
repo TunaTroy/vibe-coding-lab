@@ -30,6 +30,8 @@ jobs:
         working-directory: frontend
       - run: npm test
         working-directory: frontend
+      - run: npm run build
+        working-directory: frontend
 
   backend-checks:
     runs-on: ubuntu-latest
@@ -41,8 +43,6 @@ jobs:
           cache: npm
           cache-dependency-path: fullstack-todo-app-jwt-authentication/package-lock.json
       - run: npm ci
-        working-directory: fullstack-todo-app-jwt-authentication
-      - run: npx tsc --noEmit -p tsconfig.json
         working-directory: fullstack-todo-app-jwt-authentication
       - name: Run backend tests with temporary PostgreSQL
         working-directory: fullstack-todo-app-jwt-authentication
@@ -77,6 +77,7 @@ jobs:
 
           npx prisma migrate deploy
           npm test
+          npm run build
 
   deploy:
     needs: [frontend-checks, backend-checks]
