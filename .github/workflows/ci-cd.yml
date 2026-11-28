@@ -5,6 +5,7 @@ on:
     branches: [master]
   push:
     branches: [master]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -79,7 +80,8 @@ jobs:
 
   deploy:
     needs: [frontend-checks, backend-checks]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master'
+    environment: production
     runs-on: ubuntu-latest
     steps:
       - name: Pull latest code and deploy on VPS
