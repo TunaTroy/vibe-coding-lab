@@ -43,8 +43,39 @@ jobs:
         working-directory: fullstack-todo-app-jwt-authentication
       - run: npx tsc --noEmit -p tsconfig.json
         working-directory: fullstack-todo-app-jwt-authentication
-      - run: npm test
+      - name: Run backend tests with temporary PostgreSQL
         working-directory: fullstack-todo-app-jwt-authentication
+        shell: bash
+        run: |
+          database_name="todo_app_coin_test_${GITHUB_RUN_ID}"
+          database_password=$(openssl rand -hex 32)
+          JWT_SECRET=$(openssl rand -hex 32)
+          export JWT_SECRET
+          echo "::add-mask::$database_password"
+          echo "::add-mask::$JWT_SECRET"
+          export DATABASE_URL="postgresql://postgres:${database_password}@localhost:5432/${database_name}?schema=public"
+
+          # The test guards verify that PostgreSQL itself sees a loopback connection.
+          container_id=$(docker run --detach --network host \
+            --env "POSTGRES_DB=$database_name" --env "POSTGRES_PASSWORD=$database_password" \
+            postgres:16-alpine -c listen_addresses=127.0.0.1)
+          trap 'docker rm --force --volumes "$container_id" >/dev/null' EXIT
+
+          for attempt in {1..30}; do
+            if docker exec --env "PGPASSWORD=$database_password" "$container_id" \
+              psql --host 127.0.0.1 --username postgres --dbname "$database_name" \
+              --no-password --command 'SELECT 1' >/dev/null 2>&1; then
+              break
+            fi
+            if [[ "$attempt" == 30 ]]; then
+              docker logs "$container_id"
+              exit 1
+            fi
+            sleep 2
+          done
+
+          npx prisma migrate deploy
+          npm test
 
   deploy:
     needs: [frontend-checks, backend-checks]
