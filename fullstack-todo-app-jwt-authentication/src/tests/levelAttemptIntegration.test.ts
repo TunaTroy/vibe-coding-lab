@@ -1,5 +1,6 @@
 import { prisma } from '../config/prisma';
 import { LevelAttemptService } from '../services/levelAttemptService';
+import { StreakService } from '../services/streakService';
 
 jest.setTimeout(60000);
 
@@ -69,6 +70,9 @@ describe('normal attempt lifecycle (migrated PostgreSQL)', () => {
     expect(earned.result).toMatchObject({ score: 100, coinAwarded: 10, coinReason: 'FIRST_PERFECT' });
     expect((await service.submit(userId, earned.id)).result).toEqual(earned.result);
     expect((await complete(10)).result).toMatchObject({ score: 100, coinAwarded: 0, coinReason: 'ALREADY_CLAIMED' });
+    const outcome = await prisma.dailyActivity.aggregate({ where: { userId }, _sum: { attempts: true, xp: true } });
+    expect(outcome._sum).toEqual({ attempts: 3, xp: 270 });
+    expect(await prisma.streakState.findUnique({ where: { userId } })).toMatchObject({ totalXp: 270 });
     expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(10);
     expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(1);
   });
@@ -101,6 +105,32 @@ describe('normal attempt lifecycle (migrated PostgreSQL)', () => {
     for (const q of started.questions) await service.saveAnswer(userId, started.id, q.id, (q.payload as { options: string[] }).options.indexOf('right'));
     const completed = await service.submit(userId, started.id);
     expect(completed.questions.every(q => q.review?.explanation === null)).toBe(true);
+    expect(await prisma.streakState.findUnique({ where: { userId } })).toBeNull();
+  });
+
+  it('rolls back a perfect Level submission if recording streak activity fails', async () => {
+    await makeBank();
+    const started = await service.start(userId, levelId);
+    for (const q of started.questions) {
+      await service.saveAnswer(userId, started.id, q.id, (q.payload as { options: string[] }).options.indexOf('right'));
+    }
+    const recordActivity = StreakService.recordActivity;
+    const failure = jest.spyOn(StreakService, 'recordActivity').mockImplementationOnce(async (...args) => {
+      await recordActivity(...args);
+      throw new Error('Activity write failed');
+    });
+    try {
+      await expect(service.submit(userId, started.id)).rejects.toThrow('Activity write failed');
+    } finally {
+      failure.mockRestore();
+    }
+    expect((await service.get(userId, started.id)).status).toBe('ACTIVE');
+    expect(await prisma.levelProgress.count({ where: { userId } })).toBe(0);
+    expect(await prisma.dailyActivity.count({ where: { userId } })).toBe(0);
+    expect(await prisma.streakState.findUnique({ where: { userId } })).toBeNull();
+    expect(await prisma.coinTransaction.count({ where: { userId } })).toBe(0);
+    expect((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).coinBalance).toBe(0);
+    expect((await service.submit(userId, started.id)).result).toMatchObject({ score: 100, coinAwarded: 10 });
   });
 
   it('samples, resumes, grades snapshots, rewards once and replays with fresh questions', async () => {

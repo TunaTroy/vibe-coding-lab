@@ -10,6 +10,7 @@ import levelRoutes from './routes/levelRoutes';
 import todoRoutes from './routes/todoRoutes';
 import tenseRoutes from './routes/tenseRoutes'; 
 import { bossRoutes } from './routes/bossRoutes';
+import { dashboardRoutes } from './routes/dashboardRoutes';
 
 export const app = express();
 // Vercel terminates HTTPS in front of the Node function.
@@ -46,6 +47,7 @@ app.use('/api/admin', adminRoutes);
 app.use('/api/levels', levelRoutes);
 app.use('/api/leaderboard', leaderboardRoutes);
 app.use('/api/tenses', tenseRoutes);
+app.use('/api', dashboardRoutes);
 app.use('/api', bossRoutes);
 
 app.use(errorHandler);

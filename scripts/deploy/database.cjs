@@ -10,6 +10,19 @@ require(path.join(back, 'node_modules/ts-node')).register({ project: path.join(b
 const { PrismaClient } = require(path.join(back, 'node_modules/@prisma/client'));
 const { reviewedBankReady } = require(path.join(back, 'src/services/levelAttemptService'));
 const { bossSeedQuestions } = require(path.join(back, 'prisma/bossSeed'));
+const approvedMigrations = [
+  '20260805000000_init',
+  '20260809000000_google_oauth_addition',
+  '20260811034700_add_role_field',
+  '20260824044436_add_quiz_models',
+  '20260829172819_add_level_name',
+  '20260830081702_add_is_boss_to_level',
+  '20260930000000_boss_foundation',
+  '20261010000000_level_attempt_engine',
+  '20261011000000_coin_economy_v1',
+  '20261125000000_outcomes_dashboard',
+  '20261126000000_dashboard_streak_state',
+];
 const hashes = [
   '6f9c8ee242156ec2627fbfc5d76e0ba92a4a6f748c732406a8d5741e413f350d',
   'a8fa6abbd776f56bba478fe21815370ea8b3349b62511500e6a6ec1cc4bdb75c',
@@ -107,11 +120,18 @@ async function publish(db, approved) {
     assert.equal(await tx.bossQuestion.count({ where: { bossId: boss.id, published: true } }), 20);
   }, { timeout: 60000, isolationLevel: 'Serializable' });
 }
+function verifySourceMigrations(directory) {
+  const entries = [...fs.readdirSync(directory)].filter(name => name !== 'migration_lock.toml').sort();
+  assert.deepEqual(entries, approvedMigrations, 'Unexpected or missing source migration');
+  for (const name of entries) {
+    const file = path.join(directory, name, 'migration.sql');
+    assert(fs.statSync(file, { throwIfNoEntry: false })?.isFile(), `Missing migration.sql for ${name}`);
+  }
+}
 async function main() {
   const approved = banks();
-  const migrations = fs.readdirSync(path.join(back, 'prisma/migrations')).filter(name => /^\d/.test(name));
-  assert.equal(migrations.length, 9);
-  console.log('Approved source preflight: 200 Level questions, 20 existing Boss checkpoint questions, 9 migrations');
+  verifySourceMigrations(path.join(back, 'prisma/migrations'));
+  console.log(`Approved source preflight: 200 Level questions, 20 existing Boss checkpoint questions, ${approvedMigrations.length} migrations`);
   const mode = process.argv[2] || 'preflight';
   if (mode === 'preflight') return;
   assert(['inspect', 'migrate', 'publish'].includes(mode));
@@ -133,4 +153,7 @@ async function main() {
     console.log(`Neon ${mode} complete`);
   } finally { await db.$disconnect(); }
 }
-main().catch(error => { console.error(error instanceof assert.AssertionError ? 'Safety check failed: ' + error.message.split('\n')[0] : error.message.replace(/postgres(?:ql)?:\/\/\S+/g, '[REDACTED]')); process.exitCode = 1; });
+module.exports = { verifySourceMigrations };
+if (require.main === module) {
+  main().catch(error => { console.error(error instanceof assert.AssertionError ? 'Safety check failed: ' + error.message.split('\n')[0] : error.message.replace(/postgres(?:ql)?:\/\/\S+/g, '[REDACTED]')); process.exitCode = 1; });
+}

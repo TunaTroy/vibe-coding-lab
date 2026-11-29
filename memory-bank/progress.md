@@ -135,3 +135,22 @@
 - Gom tài liệu về 1 mối: xoá bản sao `.github/`, `validators/`, `PROMPTS.md`,
   `CREATE_FEATURE_GUIDE.md`, `logfile` nằm trong `fullstack-todo-app-jwt-authentication/`
   (trùng với gốc); `memory-bank/` duy nhất ở gốc repo
+
+### [2] 2026-11-25 — Phase 4 Outcomes Dashboard
+- Đưa dashboard vào `/home`, dùng phiên đăng nhập và lộ trình Level/Boss hiện có. Dashboard lấy dữ liệu từ `GET /api/dashboard`. Bảng xếp hạng theo XP và thời gian mở rộng `/api/leaderboard` với `period` và `metric`.
+- Migration `20261125000000_outcomes_dashboard` tổng hợp lịch sử Level/Boss đã nộp theo ngày Việt Nam. Thời gian học là thời gian ước tính từ lúc mở tới lúc nộp, tối đa 30 phút mỗi lượt.
+- Điểm danh, mua Streak Freeze và nhận mốc thưởng cập nhật số dư và append CoinTransaction trong cùng transaction. Nộp lại cùng attempt hoặc gửi lại cùng mã mua Freeze chỉ ghi nhận một lần.
+- Kiểm thử PostgreSQL local gồm migration từ schema cũ, chia ngày lúc 0 giờ Việt Nam, kiểm tra schema không drift và không cộng Coin hồi tố. Backend 361 test qua, frontend 25 test qua. Đã kiểm tra các thao tác dashboard trên desktop và mobile.
+- Khi triển khai, chạy migration trên môi trường thử trước. Tạm dừng ghi lượt học từ bản cũ trong khoảng áp dụng migration đến khi backend mới nhận lượt nộp để backfill bao phủ toàn bộ lịch sử.
+
+### [3] 2026-11-26 — Phase 4 Dashboard & Streak
+- `DashboardPage` dùng route `/home` và giao diện Sun Academy hiện có. Backend cung cấp XP và cấp, lịch học 90 ngày, điểm danh, Streak Freeze, mốc thưởng và bảng xếp hạng theo tuần/tháng.
+- Migration `20261126000000_dashboard_streak_state` giữ nguyên các migration trước, chuyển trạng thái chuỗi và tồn Freeze, đồng thời khôi phục biên nhận mốc từ ledger. Test nâng cấp xác nhận số dư và giao dịch cũ giữ nguyên.
+- Level và Boss ghi hoạt động theo ngày Việt Nam trong transaction hoàn tất lượt. Điểm danh, mua Freeze và nhận mốc dùng khóa giao dịch duy nhất để xử lý retry. Freeze đã mua có thể giữ chuỗi khi quay lại sau đúng một ngày bỏ lỡ.
+- PostgreSQL 16 local áp dụng 11 migration và schema khớp Prisma. Backend 383/383 test và frontend 34/34 test đạt. Hai build thành công. Branch coverage của `streakService.ts` và `dashboardValidators.ts` đạt 100%. Browser preview local bị timeout.
+
+### [4] 2026-11-26 — Kiểm chứng trước khi merge Phase 4
+- Worktree `origin/master` tại `5d6bd469` chạy 350/350 test trên PostgreSQL tạm đã áp 11 migration. Fixture nâng cấp có 2 dòng hoạt động và 1 dòng streak. Tổng Coin giữ ở 37.
+- Nhánh Phase 4 đạt 383/383 test backend và 34/34 test frontend. Hai build thành công. `dashboardService.js` đạt 100% branch coverage. Test rollback ghi streak của Level và Boss qua.
+- Chụp `/home` tại 1440, 768 và 390 px trong `docs/qa/phase4-dashboard/`. Ba viewport trả HTTP 200 và không có tràn ngang cấp trang.
+- Trước merge cần chủ repo quyết định về deploy VPS tự động trên `master`, PostgreSQL cho CI và preflight deploy đang pin 10 migration trong khi nhánh có 11.

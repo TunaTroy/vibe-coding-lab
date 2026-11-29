@@ -3,6 +3,7 @@ import { randomInt } from 'crypto';
 import { prisma } from '../config/prisma';
 import { ProgressionService } from './progressionService';
 import { CoinRewardService, conquestAmount } from './coinRewardService';
+import { StreakService } from './streakService';
 import { fillBlankAcceptedAnswers, hasFillBlankPolicy, isLevelAnswerCorrect, validFillBlankPolicy } from './fillBlankGrading';
 
 export class LevelAttemptError extends Error {
@@ -285,7 +286,13 @@ export class LevelAttemptService {
       await tx.levelProgress.upsert({ where: { userId_levelId: { userId, levelId: attempt.levelId } },
         create: { userId, levelId: attempt.levelId, bestScore: score, stars, passedAt: passed ? new Date() : null },
         update: { bestScore: Math.max(score, progress?.bestScore ?? 0), stars: Math.max(stars, progress?.stars ?? 0), passedAt: progress?.passedAt ?? (passed ? new Date() : null), lastPlayedAt: new Date() } });
-      await tx.levelAttempt.update({ where: { id: attemptId }, data: { status: 'COMPLETED', score, stars, coinAwarded: reward.amount, coinReason: reward.reason, completedAt: new Date() } });
+      const completedAt = new Date();
+      await tx.levelAttempt.update({ where: { id: attemptId }, data: { status: 'COMPLETED', score, stars, coinAwarded: reward.amount, coinReason: reward.reason, completedAt } });
+      if (!attempt.teachingFallback) {
+        await StreakService.recordActivity(tx, userId, {
+          type: 'attempt', score, at: completedAt, startedAt: attempt.startedAt,
+        });
+      }
       const completed = await tx.levelAttempt.findUniqueOrThrow({ where: { id: attemptId }, include: includeAttempt });
       return this.serialize(completed);
     });

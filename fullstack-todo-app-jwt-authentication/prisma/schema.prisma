@@ -37,6 +37,11 @@ enum BossAttemptStatus {
   COMPLETED
 }
 
+enum MilestoneKind {
+  STREAK
+  LEVEL
+}
+
 model User {
   id           String   @id @default(cuid())
   email        String   @unique
@@ -44,6 +49,7 @@ model User {
   googleId     String?  @unique @map("google_id")
   role         Role     @default(STUDENT)
   coinBalance  Int      @default(0) @map("coin_balance")
+  streakFreezeCount Int  @default(0) @map("streak_freeze_count")
   createdAt    DateTime @default(now()) @map("created_at")
   updatedAt    DateTime @updatedAt @map("updated_at")
   todos        Todo[]
@@ -53,8 +59,64 @@ model User {
   bossProgress BossProgress[]
   bossAttempts BossAttempt[]
   levelAttempts LevelAttempt[]
+  dailyActivities DailyActivity[]
+  streakState StreakState?
+  milestones UserMilestone[]
 
   @@map("users")
+}
+
+model DailyActivity {
+  userId     String   @map("user_id")
+  date       DateTime @db.Date
+  xp         Int      @default(0)
+  seconds    Int      @default(0)
+  attempts   Int      @default(0)
+  checkedIn  Boolean  @default(false) @map("checked_in")
+  freezeUsed Boolean  @default(false) @map("freeze_used")
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, date])
+  @@index([date, userId])
+  @@map("daily_activities")
+}
+
+model StreakState {
+  userId         String    @id @map("user_id")
+  lastActiveDate DateTime? @db.Date @map("last_active_date")
+  currentCount   Int       @default(0) @map("current_count")
+  longestCount   Int       @default(0) @map("longest_count")
+  freezeBalance  Int       @default(0) @map("freeze_balance")
+  totalXp        Int       @default(0) @map("total_xp")
+  updatedAt      DateTime  @updatedAt @map("updated_at")
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("streak_states")
+}
+
+model Milestone {
+  id         String         @id
+  kind       MilestoneKind
+  title      String
+  threshold  Int
+  coinReward Int            @map("coin_reward")
+  sortOrder  Int            @map("sort_order")
+  active     Boolean        @default(true)
+  claims     UserMilestone[]
+
+  @@map("milestones")
+}
+
+model UserMilestone {
+  userId      String    @map("user_id")
+  milestoneId String    @map("milestone_id")
+  claimedAt   DateTime  @default(now()) @map("claimed_at")
+  rewardKey   String    @unique @map("reward_key")
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  milestone   Milestone @relation(fields: [milestoneId], references: [id], onDelete: Restrict)
+
+  @@id([userId, milestoneId])
+  @@map("user_milestones")
 }
 
 model Todo {

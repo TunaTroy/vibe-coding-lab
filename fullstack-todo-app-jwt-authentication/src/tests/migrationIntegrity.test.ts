@@ -1,3 +1,6 @@
+import { cpSync, mkdirSync, mkdtempSync, renameSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
 import { migrationSha256, verifyMigrationBytes } from '../curriculum/migrationIntegrity';
 
 describe('migration byte integrity', () => {
@@ -40,5 +43,44 @@ describe('migration byte integrity', () => {
 
   it('rejects invalid stored hashes', () => {
     expect(() => verifyMigrationBytes(head, 'not-a-checksum', () => head)).toThrow('Invalid stored');
+  });
+});
+
+describe('deploy source migration preflight', () => {
+  const { verifySourceMigrations } = require('../../../scripts/deploy/database.cjs') as {
+    verifySourceMigrations: (directory: string) => void;
+  };
+  const source = resolve(__dirname, '../../prisma/migrations');
+  const lastMigration = '20261126000000_dashboard_streak_state';
+  let directory: string;
+
+  beforeEach(() => {
+    directory = mkdtempSync(join(tmpdir(), 'deploy-migrations-'));
+    cpSync(source, directory, { recursive: true });
+  });
+
+  afterEach(() => {
+    rmSync(directory, { recursive: true, force: true });
+  });
+
+  it('accepts the 11 approved migrations and Prisma lock file', () => {
+    expect(() => verifySourceMigrations(directory)).not.toThrow();
+  });
+
+  it('rejects an unknown migration with the same total count', () => {
+    renameSync(join(directory, lastMigration), join(directory, '20261126000000_unknown'));
+    expect(() => verifySourceMigrations(directory)).toThrow('Unexpected or missing source migration');
+  });
+
+  it('rejects a missing migration directory', () => {
+    rmSync(join(directory, lastMigration), { recursive: true });
+    expect(() => verifySourceMigrations(directory)).toThrow('Unexpected or missing source migration');
+  });
+
+  it.each(['missing', 'directory'])('rejects a migration.sql that is %s', (kind) => {
+    const file = join(directory, lastMigration, 'migration.sql');
+    rmSync(file);
+    if (kind === 'directory') mkdirSync(file);
+    expect(() => verifySourceMigrations(directory)).toThrow(`Missing migration.sql for ${lastMigration}`);
   });
 });

@@ -16,23 +16,25 @@ function pageLabel(path) {
   return "Học viện";
 }
 
-export default function TopBar({ onMenuToggle, isMenuOpen }) {
+export default function TopBar({ onMenuToggle, isMenuOpen, dashboardCoins }) {
   const { user } = useAuth();
   const location = useLocation();
+  const onDashboard = location.pathname === "/home";
   const [wallet, setWallet] = useState({ owner: null, value: null, loading: true });
   useEffect(() => {
     let active = true;
     setWallet({ owner: user?.id, value: null, loading: true });
-    if (user) fetchLeaderboard()
+    if (user && !onDashboard) fetchLeaderboard()
       .then(({ players }) => {
         const coins = players.find((player) => player.isCurrentUser)?.coins;
         if (active) setWallet({ owner: user.id, value: Number.isFinite(coins) ? coins : null, loading: false });
       })
       .catch(() => { if (active) setWallet({ owner: user.id, value: null, loading: false }); });
     return () => { active = false; };
-  }, [user?.id, user?.coinBalance, location.pathname]);
+  }, [user?.id, user?.coinBalance, location.pathname, onDashboard]);
   if (!user) return null;
-  const balance = wallet.owner === user.id ? wallet.value : null;
+  const balance = onDashboard ? dashboardCoins : wallet.owner === user.id ? wallet.value : null;
+  const walletLoading = !onDashboard && wallet.loading;
   return (
     <header className="academy-topbar">
       <div className="flex min-w-0 items-center gap-3">
@@ -43,9 +45,9 @@ export default function TopBar({ onMenuToggle, isMenuOpen }) {
         <p className="topbar-page-label">{pageLabel(location.pathname)}</p>
       </div>
       <div className="topbar-account">
-        <div className="topbar-wallet" aria-busy={wallet.loading} title={wallet.loading ? "Đang tải Coin" : balance === null ? "Chưa tải được số dư Coin" : "Coin chinh phục"}>
+        <div className="topbar-wallet" aria-busy={walletLoading} title={walletLoading ? "Đang tải Coin" : balance == null ? "Chưa tải được số dư Coin" : "Coin chinh phục"}>
           <AcademyIcon name="coin" />
-          <span><span className="topbar-wallet__label">Coin</span><strong>{balance === null ? "—" : balance.toLocaleString("vi-VN")}</strong></span>
+          <span><span className="topbar-wallet__label">{onDashboard ? "Đô la Đạt" : "Coin"}</span><strong>{balance == null ? "—" : balance.toLocaleString("vi-VN")}</strong></span>
         </div>
         <div className="topbar-user" title={displayName(user)}>
           <span className="topbar-avatar">{displayName(user).charAt(0).toUpperCase()}</span>

@@ -34,24 +34,22 @@ export default function StudyModeCard({ onStart, tenses, loading, error, earnedS
   return (
     <section className="training-hero" aria-labelledby="home-hero-title" aria-busy={busy}>
       <div className="training-hero__copy">
-        <p className="academy-eyebrow"><AcademyIcon name="flag" /> Sảnh học viện</p>
-        <h1 id="home-hero-title">Tiếp tục luyện tập</h1>
-        <p className="training-hero__lead">Từng bài học nhỏ. Tự tin hơn mỗi lần vào sân.</p>
+        <p className="academy-eyebrow"><AcademyIcon name="flag" /> Bài học tiếp theo</p>
+        <h2 id="home-hero-title">{suggestion?.tense.name ?? "Tiếp tục luyện tập"}</h2>
         <div className="training-hero__lesson" role="status">
           {busy ? <p>Đang tìm bài học tiếp theo...</p> : error || failed ? <p>Chưa tải được lộ trình. Em có thể mở danh sách thì để thử lại.</p> : suggestion ? <>
-            <p className="text-sm text-muted">{suggestion.tense.name} · {next ? next.type === "BOSS" ? "Thử thách tiếp theo" : "Level " + next.order + " tiếp theo" : "Ôn lại hành trình"}</p>
-            <h2>{next?.name || "Em đã vượt các bài đang mở trong hành trình này."}</h2>
+            <p className="text-sm text-muted">{next ? next.type === "BOSS" ? "Thử thách tiếp theo" : "Level " + next.order + " tiếp theo" : "Ôn lại hành trình"}</p>
+            <strong>{next?.name || "Em đã vượt các bài đang mở trong hành trình này."}</strong>
           </> : <p>Khám phá các thì tiếng Anh đang có trong học viện.</p>}
         </div>
-        <Button size="lg" onClick={() => onStart(suggestion?.tense.id)} className="training-hero__cta">
-          {suggestion ? "Vào lộ trình" : "Chọn bài học"}<AcademyIcon name="arrow" />
+        <Button size="lg" onClick={() => onStart(suggestion?.tense.id, next)} className="training-hero__cta">
+          {next ? "Học tiếp" : suggestion ? "Vào lộ trình" : "Chọn bài học"}
         </Button>
         {earnedStars !== null && <p className="training-hero__stars"><AcademyIcon name="star" /> {earnedStars} sao đã tích lũy</p>}
       </div>
       <div className="training-hero__art" aria-hidden="true">
         <div className="training-hero__pitch" />
         <img src="/images/academy-captain-welcome.png" width="1254" height="1254" alt="" fetchpriority="high" />
-        <span className="training-hero__caption">Cùng nhau tiến bộ</span>
       </div>
     </section>
   );
