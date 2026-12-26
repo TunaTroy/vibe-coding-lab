@@ -1,6 +1,7 @@
 import { LevelRepository } from "../repositories/levelRepository";
 import { prisma } from "../config/prisma";
 import { ProgressionService } from "./progressionService";
+import { publicPayload } from "./levelAttemptService";
 
 // Cloze must have a single, snapshot-owned submission/review boundary. Legacy
 // grading would otherwise reveal source keys while a normal attempt is active.
@@ -79,8 +80,7 @@ export class LevelService {
       levelId: q.levelId,
       type: q.type,
       prompt: q.prompt,
-      // Even the opt-in teaching endpoint must not expose Matching explanations or keys.
-      payload: q.type === 'MATCHING' ? { left: q.payload?.left, right: q.payload?.right } : q.payload,
+      payload: publicPayload(q.type, q.payload),
       order: q.order,
     }));
 

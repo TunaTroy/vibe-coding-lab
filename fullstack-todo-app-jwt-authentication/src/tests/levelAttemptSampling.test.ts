@@ -7,6 +7,8 @@ const make = (tier: 'EASY' | 'MEDIUM' | 'HARD', count: number, type: Question['t
     reviewedAt: new Date(), published: true, type, prompt: `Question ${tier}-${i}`,
     payload: { options: ['a', 'b', 'c', 'd'] }, correctAnswer: 1, order: i + 1,
     createdAt: new Date(), updatedAt: new Date(),
+    status: null, createdById: null, reviewedById: null, archivedAt: null,
+    reviewNote: null, version: 0, supersedesId: null,
   }));
 
 describe('reviewed bank and attempt sampling', () => {

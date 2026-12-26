@@ -5,6 +5,7 @@ import { ProgressionService } from './progressionService';
 import { CoinRewardService, conquestAmount } from './coinRewardService';
 import { StreakService } from './streakService';
 import { fillBlankAcceptedAnswers, hasFillBlankPolicy, isLevelAnswerCorrect, validFillBlankPolicy } from './fillBlankGrading';
+import { isPublishedQuestion, LEVEL_TYPES, publishedQuestionWhere } from './questionBankPolicy';
 
 export class LevelAttemptError extends Error {
   constructor(public readonly status: number, message: string) { super(message); }
@@ -17,10 +18,6 @@ export const LEVEL_QUOTAS: Record<number, Record<QuestionDifficulty, number>> = 
   4: { EASY: 2, MEDIUM: 4, HARD: 4 },
   5: { EASY: 1, MEDIUM: 3, HARD: 6 },
 };
-const LEVEL_TYPES: Record<number, QuestionType> = {
-  1: 'MULTIPLE_CHOICE', 2: 'FILL_BLANK', 3: 'MATCHING',
-  4: 'CLOZE', 5: 'TRUE_FALSE_NOT_GIVEN',
-};
 
 const shuffle = <T>(items: T[]): T[] => {
   const copy = [...items];
@@ -32,10 +29,10 @@ const shuffle = <T>(items: T[]): T[] => {
 };
 
 // Older exclusions are relaxed first, while the difficulty quota is never relaxed.
-export function sampleLevelQuestions(
-  pool: Question[], quota: Record<QuestionDifficulty, number>, recent: string[][],
-): Question[] {
-  const selected: Question[] = [];
+export function sampleLevelQuestions<T extends Pick<Question, 'id' | 'difficulty'>>(
+  pool: T[], quota: Record<QuestionDifficulty, number>, recent: string[][],
+): T[] {
+  const selected: T[] = [];
   for (const tier of ['EASY', 'MEDIUM', 'HARD'] as QuestionDifficulty[]) {
     const count = quota[tier];
     const candidates = pool.filter(q => q.difficulty === tier);
@@ -51,7 +48,7 @@ export function sampleLevelQuestions(
 }
 
 const fallbackEnabled = () => process.env.NODE_ENV !== 'production' && process.env.ENABLE_PRESENT_SIMPLE_TEACHING_FALLBACK === 'true';
-const publicPayload = (type: QuestionType, value: Prisma.JsonValue) => {
+export const publicPayload = (type: QuestionType, value: Prisma.JsonValue) => {
   const p = value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
   switch (type) {
     case 'MULTIPLE_CHOICE': return { options: p.options };
@@ -164,10 +161,13 @@ function validAnswer(type: QuestionType, payload: Prisma.JsonValue, answer: unkn
   }
 }
 
-export function reviewedBankReady(pool: Question[], levelOrder: number): boolean {
+export function reviewedBankReady(
+  pool: (Pick<Question, 'code' | 'published' | 'reviewedAt' | 'type' | 'prompt' | 'payload' | 'correctAnswer' | 'difficulty'> &
+    Partial<Pick<Question, 'status' | 'archivedAt'>>)[], levelOrder: number,
+): boolean {
   const quota = LEVEL_QUOTAS[levelOrder];
   if (!quota || pool.length < 40) return false;
-  if (pool.some(q => !q.code || !q.published || !q.reviewedAt || q.type !== LEVEL_TYPES[levelOrder] ||
+  if (pool.some(q => !isPublishedQuestion(q) || q.type !== LEVEL_TYPES[levelOrder] ||
     !q.prompt.trim() || !validAnswer(q.type, q.payload, q.correctAnswer))) return false;
   if (pool.some(q => q.type === 'FILL_BLANK' && hasFillBlankPolicy(q.payload) &&
     !validFillBlankPolicy(q.payload, q.correctAnswer))) return false;
@@ -211,7 +211,7 @@ export class LevelAttemptService {
       if (!await new ProgressionService(tx).levelUnlocked(userId, level)) throw new LevelAttemptError(403, 'Level not unlocked.');
       const active = await tx.levelAttempt.findFirst({ where: { userId, levelId, status: 'ACTIVE' }, include: includeAttempt });
       if (active) return this.serialize(active);
-      const pool = await tx.question.findMany({ where: { levelId, published: true, reviewedAt: { not: null }, code: { not: null } } });
+      const pool = await tx.question.findMany({ where: { levelId, ...publishedQuestionWhere } });
       const quota = LEVEL_QUOTAS[level.order];
       const ready = reviewedBankReady(pool, level.order);
       let chosen: Question[];
@@ -220,7 +220,7 @@ export class LevelAttemptService {
         const recentAttempts = await tx.levelAttempt.findMany({ where: { userId, levelId, status: 'COMPLETED' }, orderBy: { completedAt: 'desc' }, take: 2, include: { questions: { select: { questionId: true } } } });
         chosen = sampleLevelQuestions(pool, quota, recentAttempts.map(a => a.questions.map(q => q.questionId)));
       } else if (fallbackEnabled()) {
-        const teaching = await tx.question.findMany({ where: { levelId, order: { lte: 10 } }, orderBy: { order: 'asc' } });
+        const teaching = await tx.question.findMany({ where: { levelId, status: null, order: { lte: 10 } }, orderBy: { order: 'asc' } });
         if (teaching.length !== 10) throw new LevelAttemptError(409, 'Teaching fallback requires exactly ten questions.');
         chosen = teaching;
         teachingFallback = true;

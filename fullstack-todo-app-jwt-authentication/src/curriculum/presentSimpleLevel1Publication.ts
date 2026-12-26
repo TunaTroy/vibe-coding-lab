@@ -1,3 +1,4 @@
+import { publishedQuestionWhere } from '../services/questionBankPolicy';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import { Prisma, PrismaClient, Question } from '@prisma/client';
@@ -52,7 +53,7 @@ const bankPayload = (q: Level1Bank['questions'][number]) => ({
 type Db = PrismaClient | Prisma.TransactionClient;
 
 export async function inspectLevel1Publication(db: Db, levelId: string, bank: Level1Bank) {
-  const existing = await db.question.findMany({ where: { levelId } });
+  const existing = await db.question.findMany({ where: { levelId, status: null } });
   const codes = new Set(bank.questions.map(q => q.code));
   const foreignPublished = existing.filter(q => q.published && !codes.has(q.code ?? ''));
   if (foreignPublished.length) throw new Error('Level 1 has published questions outside the approved bank. Resolve them before publication.');
@@ -91,7 +92,7 @@ export async function publishLevel1Bank(prisma: PrismaClient, levelId: string, b
         } });
       }
     }
-    const pool: Question[] = await tx.question.findMany({ where: { levelId, published: true, reviewedAt: { not: null }, code: { not: null } } });
+    const pool: Question[] = await tx.question.findMany({ where: { levelId, ...publishedQuestionWhere, status: null } });
     if (pool.length !== 40 || !reviewedBankReady(pool, 1)) throw new Error('Published Level 1 bank failed readiness checks.');
     return { levelId, published: pool.length };
   });

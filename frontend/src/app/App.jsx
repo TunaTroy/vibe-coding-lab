@@ -12,10 +12,17 @@ import LevelAttemptReviewPage from "../pages/LevelAttemptReviewPage";
 import ProfilePage from "../pages/ProfilePage";
 import RegisterPage from "../pages/RegisterPage";
 import ShopPage from "../pages/ShopPage";
+import ShopAccess from "../components/shop/ShopAccess";
+import AdminShopCatalogPage from "../pages/admin/AdminShopCatalogPage";
+import AdminShopRedemptionsPage from "../pages/admin/AdminShopRedemptionsPage";
 import TenseSelectPage from "../pages/TenseSelectPage";
 import TodoPage from "../pages/TodoPage";
 import WarModePage from "../pages/WarModePage";
 import BossBattlePage from "../pages/BossBattlePage";
+import QuestionAccess from "../components/teacher/QuestionAccess";
+import TeacherQuestionListPage from "../pages/teacher/TeacherQuestionListPage";
+import TeacherQuestionEditPage from "../pages/teacher/TeacherQuestionEditPage";
+import TeacherQuestionReviewPage from "../pages/teacher/TeacherQuestionReviewPage";
 
 /* ============================================================
    App — composition root: guards + route table.
@@ -86,8 +93,20 @@ export default function App() {
         <Route path="/todos" element={<TodoPage />} />
         <Route path="/leaderboard" element={<LeaderboardPage />} />
         <Route path="/profile" element={<ProfilePage />} />
-        <Route path="/shop" element={<ShopPage />} />
+        <Route path="/shop" element={<ShopAccess role="STUDENT"><ShopPage /></ShopAccess>} />
+        <Route path="/admin/shop/items" element={<ShopAccess role="ADMIN"><AdminShopCatalogPage /></ShopAccess>} />
+        <Route path="/admin/shop/redemptions" element={<ShopAccess role="ADMIN"><AdminShopRedemptionsPage /></ShopAccess>} />
         <Route path="/war-mode" element={<WarModePage />} />
+        <Route element={<QuestionAccess />}>
+          <Route path="/teacher/questions" element={<TeacherQuestionListPage />} />
+          <Route path="/teacher/questions/:id" element={<TeacherQuestionEditPage />} />
+        </Route>
+        <Route element={<QuestionAccess only="TEACHER" />}>
+          <Route path="/teacher/questions/new" element={<TeacherQuestionEditPage />} />
+        </Route>
+        <Route element={<QuestionAccess only="ADMIN" />}>
+          <Route path="/teacher/questions/review" element={<TeacherQuestionReviewPage />} />
+        </Route>
       </Route>
 
       <Route path="/bosses/:bossId" element={<ProtectedRoute><BossBattlePage /></ProtectedRoute>} />

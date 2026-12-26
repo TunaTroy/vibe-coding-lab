@@ -1,4 +1,4 @@
-const FEATURES = ["Cửa hàng", "Chế độ Chiến"];
+const FEATURES = ["Chế độ Chiến"];
 
 export default function UpcomingFeatures() {
   return (

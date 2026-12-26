@@ -11,6 +11,14 @@ datasource db {
 enum Role {
   STUDENT
   ADMIN
+  TEACHER
+}
+
+enum QuestionStatus {
+  DRAFT
+  IN_REVIEW
+  PUBLISHED
+  ARCHIVED
 }
 
 enum QuestionType {
@@ -62,6 +70,10 @@ model User {
   dailyActivities DailyActivity[]
   streakState StreakState?
   milestones UserMilestone[]
+  authoredQuestions Question[] @relation("QuestionAuthor")
+  reviewedQuestions Question[] @relation("QuestionReviewer")
+  shopRedemptions ShopRedemption[] @relation("ShopRequester")
+  decidedShopRedemptions ShopRedemption[] @relation("ShopDecider")
 
   @@map("users")
 }
@@ -181,13 +193,28 @@ model Question {
   difficulty  QuestionDifficulty @default(EASY)
   reviewedAt  DateTime? @map("reviewed_at")
   published   Boolean @default(false)
+  status      QuestionStatus?
+  createdById String? @map("created_by_id")
+  reviewedById String? @map("reviewed_by_id")
+  archivedAt  DateTime? @map("archived_at")
+  reviewNote  String? @map("review_note")
+  version     Int @default(0)
+  supersedesId String? @map("supersedes_id")
   createdAt   DateTime     @default(now()) @map("created_at")
   updatedAt   DateTime     @updatedAt @map("updated_at")
   level       Level        @relation(fields: [levelId], references: [id], onDelete: Cascade)
   attemptQuestions LevelAttemptQuestion[]
+  createdBy User? @relation("QuestionAuthor", fields: [createdById], references: [id], onDelete: Restrict)
+  reviewedBy User? @relation("QuestionReviewer", fields: [reviewedById], references: [id], onDelete: Restrict)
+  supersedes Question? @relation("QuestionRevision", fields: [supersedesId], references: [id], onDelete: Restrict)
+  revisions Question[] @relation("QuestionRevision")
 
   @@unique([levelId, code])
   @@index([levelId, published, difficulty])
+  @@index([createdById, status, updatedAt])
+  @@index([status, updatedAt])
+  @@index([reviewedById])
+  @@index([supersedesId])
 
   @@map("questions")
 }
@@ -378,4 +405,91 @@ model BossAttemptQuestion {
   @@unique([attemptId, position])
   @@unique([attemptId, bossQuestionId])
   @@map("boss_attempt_questions")
+}
+
+enum ShopTier {
+  WEEK
+  MONTH
+  QUARTER
+  YEAR
+}
+
+enum ShopRedemptionStatus {
+  REQUESTED
+  APPROVED
+  FULFILLED
+  REJECTED
+  CANCELLED
+}
+
+model ShopSettings {
+  id              Int @id @default(1)
+  coinsPer1000Vnd Int @map("coins_per_1000_vnd")
+
+  @@map("shop_settings")
+}
+
+model ShopTierPolicy {
+  tier         ShopTier @id
+  minVnd       Int      @map("min_vnd")
+  maxVnd       Int      @map("max_vnd")
+  maxPerPeriod Int      @default(1) @map("max_per_period")
+
+  @@map("shop_tier_policies")
+}
+
+model ShopItem {
+  id          String   @id @default(cuid())
+  tier        ShopTier
+  title       String
+  description String
+  emoji       String?
+  iconKey     String?  @map("icon_key")
+  priceVnd    Int      @map("price_vnd")
+  priceCoins  Int      @map("price_coins")
+  active      Boolean  @default(false)
+  sortOrder   Int      @default(0) @map("sort_order")
+  version     Int      @default(0)
+  sampleKey   String?  @unique @map("sample_key")
+  createdAt   DateTime @default(now()) @db.Timestamptz(3) @map("created_at")
+  updatedAt   DateTime @updatedAt @db.Timestamptz(3) @map("updated_at")
+  redemptions ShopRedemption[]
+
+  @@index([tier, active, sortOrder, id])
+  @@map("shop_items")
+}
+
+model ShopRedemption {
+  id                   String               @id @default(cuid())
+  userId               String               @map("user_id")
+  itemId               String               @map("item_id")
+  status               ShopRedemptionStatus @default(REQUESTED)
+  tier                 ShopTier
+  periodKey            String               @map("period_key")
+  coinsSpent           Int                  @map("coins_spent")
+  priceVndAtRequest    Int                  @map("price_vnd_at_request")
+  itemSnapshot         Json                 @map("item_snapshot")
+  requestId            String               @db.Uuid @map("request_id")
+  itemVersionAtRequest Int                  @map("item_version_at_request")
+  requestedAt          DateTime             @default(now()) @db.Timestamptz(3) @map("requested_at")
+  approvedAt           DateTime?            @db.Timestamptz(3) @map("approved_at")
+  rejectedAt           DateTime?            @db.Timestamptz(3) @map("rejected_at")
+  cancelledAt          DateTime?            @db.Timestamptz(3) @map("cancelled_at")
+  fulfilledAt          DateTime?            @db.Timestamptz(3) @map("fulfilled_at")
+  decidedAt            DateTime?            @db.Timestamptz(3) @map("decided_at")
+  decidedById          String?              @map("decided_by_id")
+  rejectionReason      String?              @map("rejection_reason")
+  spendRewardKey       String               @unique @map("spend_reward_key")
+  refundRewardKey      String?              @unique @map("refund_reward_key")
+  user                 User                 @relation("ShopRequester", fields: [userId], references: [id], onDelete: Restrict)
+  decidedBy            User?                @relation("ShopDecider", fields: [decidedById], references: [id], onDelete: Restrict)
+  item                 ShopItem             @relation(fields: [itemId], references: [id], onDelete: Restrict)
+
+  @@unique([userId, requestId])
+  @@index([userId, tier, periodKey, status])
+  @@index([tier, periodKey, status])
+  @@index([status, requestedAt, id])
+  @@index([userId, requestedAt, id])
+  @@index([requestedAt, id])
+  @@map("shop_redemptions")
 }

@@ -1,4 +1,4 @@
-import { Prisma, PrismaClient } from '@prisma/client';
+import { Prisma, PrismaClient, QuestionType } from '@prisma/client';
 import { prisma } from '../config/prisma';
 
 export type DatabaseClient = PrismaClient | Prisma.TransactionClient;
@@ -6,7 +6,7 @@ export type DatabaseClient = PrismaClient | Prisma.TransactionClient;
 export interface QuestionRecord {
   id: string;
   levelId: string;
-  type: string;
+  type: QuestionType;
   prompt: string;
   payload: any;
   correctAnswer: any;
@@ -48,7 +48,7 @@ export class LevelRepository {
 
   async findQuestionsByLevelId(levelId: string): Promise<QuestionRecord[]> {
     return this.db.question.findMany({
-      where: { levelId },
+      where: { levelId, status: null },
       orderBy: { order: 'asc' },
     });
   }

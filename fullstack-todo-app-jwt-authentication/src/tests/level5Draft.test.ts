@@ -2,7 +2,10 @@ import { loadLevel5Draft, level5DraftSchema } from '../curriculum/presentSimpleL
 import { isLevelAnswerCorrect } from '../services/fillBlankGrading';
 import { reviewedBankReady, snapshotQuestion } from '../services/levelAttemptService';
 import { Question } from '@prisma/client';
-const rows = (): Question[] => loadLevel5Draft().questions.map((q, i) => ({ ...q, id: q.code, levelId: 'draft', order: i + 1, createdAt: new Date(), updatedAt: new Date() }));
+const rows = (): Question[] => loadLevel5Draft().questions.map((q, i) => ({
+  ...q, id: q.code, levelId: 'draft', order: i + 1, createdAt: new Date(), updatedAt: new Date(),
+  status: null, createdById: null, reviewedById: null, archivedAt: null, reviewNote: null, version: 0, supersedesId: null,
+}));
 
 describe('unapproved Level 5 draft structural checks (not linguistic proof)', () => {
   it('has 40 unpublished unique records, 4/12/24 proposed tiers, and 14/13/13 labels', () => {

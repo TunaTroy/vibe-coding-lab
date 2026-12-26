@@ -11,6 +11,9 @@ import todoRoutes from './routes/todoRoutes';
 import tenseRoutes from './routes/tenseRoutes'; 
 import { bossRoutes } from './routes/bossRoutes';
 import { dashboardRoutes } from './routes/dashboardRoutes';
+import { teacherQuestionRoutes } from './routes/teacherQuestionRoutes';
+import { shopRoutes } from './routes/shopRoutes';
+import { adminShopRoutes } from './routes/adminShopRoutes';
 
 export const app = express();
 // Vercel terminates HTTPS in front of the Node function.
@@ -43,7 +46,10 @@ app.get('/health', (_req, res) => {
 
 app.use('/auth', authRoutes);
 app.use('/todos', todoRoutes);
+app.use('/api/admin/shop', adminShopRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/shop', shopRoutes);
+app.use('/api/teacher', teacherQuestionRoutes);
 app.use('/api/levels', levelRoutes);
 app.use('/api/leaderboard', leaderboardRoutes);
 app.use('/api/tenses', tenseRoutes);

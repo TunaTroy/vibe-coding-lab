@@ -2,7 +2,6 @@ import { NextFunction, Request, Response } from 'express';
 import { z } from 'zod';
 import { AuthService } from '../services/authService';
 import { googleLoginSchema, loginSchema, registerSchema } from '../validators/authValidators';
-import { Role } from '@prisma/client';
 import { env } from '../config/env';
 
 export class AuthController {

@@ -9,6 +9,7 @@ const { PrismaClient } = require(path.join(back, 'node_modules/@prisma/client'))
 const { captureDatabaseState, canonical, digest, publicTables } = require(path.join(back, 'src/curriculum/presentSimpleLevel2Publication'));
 const { assertLocalPublicationUrl, assertLocalDatabaseIdentity } = require(path.join(back, 'src/curriculum/localPublicationSafety'));
 const { verifyMigrationBytes } = require(path.join(back, 'src/curriculum/migrationIntegrity'));
+const { isPublishedQuestion } = require(path.join(back, 'src/services/questionBankPolicy'));
 const { reviewedBankReady, LEVEL_QUOTAS, snapshotQuestion, sampleLevelQuestions } = require(path.join(back, 'src/services/levelAttemptService'));
 const { isLevelAnswerCorrect } = require(path.join(back, 'src/services/fillBlankGrading'));
 const { conquestAmount } = require(path.join(back, 'src/services/coinRewardService'));
@@ -69,7 +70,7 @@ async function inspect(client, levelId) {
   assert.equal(level.order, 4); assert.equal(level.isBoss, false); assert.equal(level.tense.code, 'PRESENT_SIMPLE');
   const existing = await client.question.findMany({ where: { levelId }, orderBy: { id: 'asc' } });
   const codes = bank.questions.map(q => q.code);
-  const coded = await client.question.findMany({ where: { code: { in: codes } } });
+  const coded = await client.question.findMany({ where: { code: { in: codes }, status: null } });
   assert.equal(new Set(coded.map(q => q.code)).size, coded.length, 'Duplicate stable code');
   for (const row of coded) {
     assert.equal(row.levelId, levelId, 'Foreign stable code');
@@ -78,7 +79,7 @@ async function inspect(client, levelId) {
   return { levelId, bankHash: digest(bank), existing,
     inserts: codes.filter(code => !coded.some(q => q.code === code)),
     updates: coded.filter(q => !q.published || !q.reviewedAt).map(q => q.id).sort(),
-    unpublishes: existing.filter(q => q.published && !codes.includes(q.code)).map(q => q.id).sort() };
+    unpublishes: existing.filter(q => q.status === null && q.published && !codes.includes(q.code)).map(q => q.id).sort() };
 }
 async function snapshot() {
   return db.$transaction(async tx => {
@@ -101,7 +102,7 @@ function verifyDelta(before, after, plan) {
     } else same(current, old, 'Historical question changed: ' + old.id);
   }
   same(after.questions.filter(q => !before.questions.some(o => o.id === q.id)).map(q => q.code).sort(), [...plan.inserts].sort());
-  const pool = after.questions.filter(q => q.levelId === plan.levelId && q.published);
+  const pool = after.questions.filter(q => q.levelId === plan.levelId && q.status === null && isPublishedQuestion(q));
   assert.equal(pool.length, 40); assert(reviewedBankReady(pool, 4)); same(counts(pool), { EASY: 8, MEDIUM: 16, HARD: 16 });
   for (const q of pool) same(content(q), content(bank.questions.find(b => b.code === q.code)), 'Published content');
 }

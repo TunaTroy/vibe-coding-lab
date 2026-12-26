@@ -10,31 +10,32 @@ function pageLabel(path) {
   if (path === "/home") return "Sảnh học tập";
   if (path === "/leaderboard") return "Bảng xếp hạng";
   if (path.startsWith("/tenses") || path.startsWith("/play") || path === "/levels") return "Học tập";
-  if (path === "/shop") return "Cửa hàng";
+  if (path === "/shop" || path.startsWith("/admin/shop/")) return "Cửa hàng";
   if (path === "/war-mode") return "Chế độ Chiến";
   if (path === "/profile") return "Hồ sơ";
   return "Học viện";
 }
 
-export default function TopBar({ onMenuToggle, isMenuOpen, dashboardCoins }) {
+export default function TopBar({ onMenuToggle, isMenuOpen, dashboardCoins, shopCoins }) {
   const { user } = useAuth();
   const location = useLocation();
   const onDashboard = location.pathname === "/home";
+  const onShop = location.pathname === "/shop" && user?.role === "STUDENT";
   const [wallet, setWallet] = useState({ owner: null, value: null, loading: true });
   useEffect(() => {
     let active = true;
     setWallet({ owner: user?.id, value: null, loading: true });
-    if (user && !onDashboard) fetchLeaderboard()
+    if (user && !onDashboard && !onShop) fetchLeaderboard()
       .then(({ players }) => {
         const coins = players.find((player) => player.isCurrentUser)?.coins;
         if (active) setWallet({ owner: user.id, value: Number.isFinite(coins) ? coins : null, loading: false });
       })
       .catch(() => { if (active) setWallet({ owner: user.id, value: null, loading: false }); });
     return () => { active = false; };
-  }, [user?.id, user?.coinBalance, location.pathname, onDashboard]);
+  }, [user?.id, user?.coinBalance, location.pathname, onDashboard, onShop]);
   if (!user) return null;
-  const balance = onDashboard ? dashboardCoins : wallet.owner === user.id ? wallet.value : null;
-  const walletLoading = !onDashboard && wallet.loading;
+  const balance = onDashboard ? dashboardCoins : onShop ? shopCoins : wallet.owner === user.id ? wallet.value : null;
+  const walletLoading = !onDashboard && !onShop && wallet.loading;
   return (
     <header className="academy-topbar">
       <div className="flex min-w-0 items-center gap-3">
@@ -47,7 +48,7 @@ export default function TopBar({ onMenuToggle, isMenuOpen, dashboardCoins }) {
       <div className="topbar-account">
         <div className="topbar-wallet" aria-busy={walletLoading} title={walletLoading ? "Đang tải Coin" : balance == null ? "Chưa tải được số dư Coin" : "Coin chinh phục"}>
           <AcademyIcon name="coin" />
-          <span><span className="topbar-wallet__label">{onDashboard ? "Đô la Đạt" : "Coin"}</span><strong>{balance == null ? "—" : balance.toLocaleString("vi-VN")}</strong></span>
+          <span><span className="topbar-wallet__label">{(onDashboard || onShop) ? "Đô la Đạt" : "Coin"}</span><strong>{balance == null ? "—" : balance.toLocaleString("vi-VN")}</strong></span>
         </div>
         <div className="topbar-user" title={displayName(user)}>
           <span className="topbar-avatar">{displayName(user).charAt(0).toUpperCase()}</span>

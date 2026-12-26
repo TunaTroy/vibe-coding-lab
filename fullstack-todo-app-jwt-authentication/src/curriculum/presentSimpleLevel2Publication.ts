@@ -1,3 +1,4 @@
+import { isPublishedQuestion } from '../services/questionBankPolicy';
 import { createHash } from 'crypto';
 import { Prisma, PrismaClient, Question } from '@prisma/client';
 import { level2DraftSchema, Level2Draft } from './presentSimpleLevel2Draft';
@@ -69,7 +70,7 @@ export async function inspectLevel2Publication(db: Db, levelId: string, bank: Le
   if (level.order !== 2 || level.isBoss) throw new Error('Target must be a normal Level 2.');
   const existing = await db.question.findMany({ where: { levelId }, orderBy: { id: 'asc' } });
   const codes = bank.questions.map(q => q.code);
-  const globallyCoded = await db.question.findMany({ where: { code: { in: codes } } });
+  const globallyCoded = await db.question.findMany({ where: { code: { in: codes }, status: null } });
   for (const row of globallyCoded) {
     if (row.levelId !== levelId) throw new Error(`Foreign stable code: ${row.code}. Refusing reassignment.`);
     requireSame(content(row), content(bank.questions.find(q => q.code === row.code)!),
@@ -78,7 +79,7 @@ export async function inspectLevel2Publication(db: Db, levelId: string, bank: Le
   const inserts = bank.questions.filter(q => !existing.some(row => row.code === q.code)).map(q => q.code);
   const updates = existing.filter(q => codes.includes(q.code ?? '') && (!q.published || !q.reviewedAt))
     .map(q => ({ id: q.id, code: q.code! }));
-  const unpublishes = existing.filter(q => q.published && !codes.includes(q.code ?? ''))
+  const unpublishes = existing.filter(q => q.status === null && q.published && !codes.includes(q.code ?? ''))
     .map(q => ({ id: q.id, code: q.code }));
   const attempts = await db.levelAttempt.findMany({ where: { levelId }, orderBy: { id: 'asc' },
     select: { id: true, status: true, teachingFallback: true, _count: { select: { questions: true } } } });
@@ -109,7 +110,7 @@ export function verifyPublicationDelta(before: DatabaseState, after: DatabaseSta
   }
   const inserted = after.questions.filter(q => !before.questions.some(old => old.id === q.id));
   requireSame(inserted.map(q => q.code).sort(), [...plan.inserts].sort(), 'Inserted codes differ from plan.');
-  const pool = after.questions.filter(q => q.levelId === plan.levelId && q.published);
+  const pool = after.questions.filter(q => q.levelId === plan.levelId && q.status === null && isPublishedQuestion(q));
   if (pool.length !== 40 || !reviewedBankReady(pool, 2)) throw new Error('Published bank is not ready.');
   requireSame(['EASY', 'MEDIUM', 'HARD'].map(tier => pool.filter(q => q.difficulty === tier).length), [20, 16, 4], 'Wrong difficulty counts.');
   for (const q of pool) {

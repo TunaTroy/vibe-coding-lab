@@ -1,0 +1,14 @@
+[
+  {"key":"football-stickers","title":"Bộ sticker bóng đá","tier":"WEEK","emoji":"⚽","description":"Một vỉ sticker bóng, áo đấu và cúp để trang trí sổ học.","background":"#f4e8d8"},
+  {"key":"yoyo","title":"Yo-yo dây cuốn","tier":"WEEK","emoji":"🪀","description":"Yo-yo màu cam, kèm dây để tập những động tác đầu tiên.","background":"#f9ddd3"},
+  {"key":"puzzle-cube","title":"Khối xoay 3×3","tier":"WEEK","emoji":"🧩","description":"Khối xoay sáu màu, vừa tay để luyện giải từng mặt.","background":"#e1d4f2"},
+  {"key":"football","title":"Bóng đá size 4","tier":"MONTH","emoji":"⚽","description":"Quả bóng cỡ thiếu nhi để chuyền và sút cùng bạn ở sân khu phố.","background":"#d8eee0"},
+  {"key":"lake-puzzle","title":"Tranh ghép hồ Gươm 200 mảnh","tier":"MONTH","emoji":"🧩","description":"Ghép cảnh cầu đỏ bên hồ cùng người nhà. Có hình mẫu để đối chiếu.","background":"#cce5f6"},
+  {"key":"badminton","title":"Bộ cầu lông thiếu nhi","tier":"MONTH","emoji":"🏸","description":"Hai vợt cán ngắn và ba quả cầu để chơi đôi ở sân nhà hoặc công viên.","background":"#f6e6ba"},
+  {"key":"marble-run","title":"Bộ lắp đường bi tay quay","tier":"QUARTER","emoji":"⚙️","description":"Lắp mô hình gỗ rồi quay tay để đưa viên bi lên đầu máng.","background":"#cedfee"},
+  {"key":"microscope","title":"Kính hiển vi học sinh","tier":"QUARTER","emoji":"🔬","description":"Kính có đèn và bộ lam mẫu để xem lá cây hoặc sợi vải gần hơn.","background":"#d3eadf"},
+  {"key":"telescope","title":"Kính thiên văn để bàn","tier":"QUARTER","emoji":"🔭","description":"Kính có chân đế thấp để cùng người lớn quan sát Mặt Trăng.","background":"#e3d8f1"},
+  {"key":"bicycle","title":"Xe đạp thiếu nhi 20 inch","tier":"YEAR","emoji":"🚲","description":"Xe đạp hai bánh cho những buổi đạp xe cuối tuần cùng gia đình. Phụ huynh chọn cỡ theo chiều cao.","background":"#e1ebca"},
+  {"key":"keyboard","title":"Đàn phím điện tử 61 phím","tier":"YEAR","emoji":"🎹","description":"Đàn cho người mới bắt đầu, có loa để tập những giai điệu đơn giản.","background":"#f5dbe2"},
+  {"key":"tablet","title":"Máy tính bảng học tập 10 inch","tier":"YEAR","emoji":"💻","description":"Máy tính bảng kèm bút để đọc truyện, vẽ và luyện tiếng Anh cùng phụ huynh.","background":"#d2e6f8"}
+]
