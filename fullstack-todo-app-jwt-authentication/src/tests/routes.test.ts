@@ -117,7 +117,7 @@ describe('HTTP routes', () => {
 
     const initialUserCount = await prisma.user.count({ where: { email } });
 
-    const res = await request(app)
+    await request(app)
       .post('/auth/google')
       .send({ idToken: 'invalid-token-for-link-test' })
       .expect(401);

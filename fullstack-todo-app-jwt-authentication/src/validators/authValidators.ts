@@ -28,15 +28,6 @@ export const updateTodoSchema = z
   });
 
 // fail Payload Validation: nếu thiếu field answer hoặc answer = null/undefined thì Zod sẽ reject luôn khi parse, không cần check thủ công nữa
-// export const submitLevelSchema = z.object({
-//   levelId: z.string().min(1, 'Level ID is required.'),
-//   answers: z.array(
-//     z.object({
-//       questionId: z.string().min(1, 'Question ID is required.'),
-//       answer: z.any(),
-//     })
-//   ),
-// });
 
 export const submitLevelSchema = z.object({
   levelId: z.string(),

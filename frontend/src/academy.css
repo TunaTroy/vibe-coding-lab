@@ -15,7 +15,6 @@
 .training-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 32%); align-items: center; gap: 24px; padding: 32px; border: 2px solid #bed5b8; border-radius: 20px; background: #f0f8ec; box-shadow: 0 4px 0 #c9ddc1; }
 .training-hero__copy { min-width: 0; }
 .training-hero h1 { font-size: clamp(28px, 2.7vw, 36px); font-weight: 800; line-height: 1.2; letter-spacing: -.025em; margin-top: 12px; }
-.training-hero__lead { color: var(--color-muted); font-size: 16px; margin-top: 12px; max-width: 46ch; }
 .training-hero__lesson { margin-block: 24px 20px; min-height: 72px; padding-left: 16px; border-left: 3px solid #98bd8c; }
 .training-hero__lesson h2 { font-size: 22px; line-height: 1.4; font-weight: 700; margin-top: 4px; }
 .training-hero__cta { min-width: 200px; }
@@ -23,7 +22,6 @@
 .training-hero__art { position: relative; min-width: 0; height: 300px; display: flex; align-items: center; justify-content: center; }
 .training-hero__art img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; }
 .training-hero__pitch { position: absolute; inset: 20% 0 6%; border-radius: 50%; background: #dcecd2; border: 2px solid #c9dfbd; }
-.training-hero__caption { position: absolute; bottom: 0; z-index: 2; padding: 5px 12px; border: 1px solid #bed5b8; border-radius: 10px; background: white; color: var(--color-accent); font-size: 12px; font-weight: 600; }
 .home-learning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .home-learning-grid .achievement-panel { padding: 24px; }
 .home-learning-grid .achievement-panel > div:last-child { flex-direction: column; align-items: stretch; gap: 20px; }
@@ -88,7 +86,6 @@
   .topbar-page-label { font-size: 14px; }
   .training-hero { padding: 24px; grid-template-columns: minmax(0, 1fr) 120px; gap: 8px; }
   .training-hero__art { height: 180px; }
-  .training-hero__caption { display: none; }
   .training-hero__lesson h2 { font-size: 20px; }
   .home-learning-grid { grid-template-columns: 1fr; gap: 24px; }
   .journey-header { padding: 20px; grid-template-columns: minmax(0, 1fr) 100px; gap: 12px; }
@@ -101,7 +98,6 @@
   .training-hero__pitch { display: none; }
   .training-hero .academy-eyebrow { padding-right: 76px; }
   .training-hero h1 { padding-right: 70px; font-size: 26px; }
-  .training-hero__lead { margin-top: 20px; }
   .training-hero__cta { width: 100%; min-width: 0; }
   .journey-header { grid-template-columns: minmax(0, 1fr); position: relative; }
   .journey-coach { display: none; }
